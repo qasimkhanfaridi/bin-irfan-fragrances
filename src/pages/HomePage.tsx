@@ -1,15 +1,11 @@
 import React, { useEffect } from 'react';
 import { HeroSection } from '../components/home/HeroSection';
-import { CategoryPillsSection } from '../components/home/CategoryPillsSection';
-import { BundlesShowcaseSection } from '../components/home/BundlesShowcaseSection';
-import { BestSellersCarousel } from '../components/home/BestSellersCarousel';
-import { BrandStatement } from '../components/home/BrandStatement';
-import { FeaturedCollection } from '../components/home/FeaturedCollection';
-import { PackagingShowcaseSection } from '../components/home/PackagingShowcaseSection';
-import { WhyBinIrfan } from '../components/home/WhyBinIrfan';
+import { ShopCatalogue } from '../components/shop/ShopCatalogue';
 import { CustomerReviews } from '../components/home/CustomerReviews';
-import { InstagramSection } from '../components/home/InstagramSection';
+import { WhyBinIrfan } from '../components/home/WhyBinIrfan';
+import { PackagingShowcaseSection } from '../components/home/PackagingShowcaseSection';
 import { GuidesPreviewSection } from '../components/home/GuidesPreviewSection';
+import { InstagramSection } from '../components/home/InstagramSection';
 import { SEOHead } from '../components/common/SEOHead';
 import { getStoreSchema } from '../config/seo';
 
@@ -26,16 +22,31 @@ export const HomePage: React.FC = () => {
         canonicalPath="/"
         schema={getStoreSchema()}
       />
+
+      {/* 1. Sleek Brand Hero Section with Direct Scroll to Catalogue */}
       <HeroSection />
-      <CategoryPillsSection />
-      <BundlesShowcaseSection />
-      <BestSellersCarousel />
-      <BrandStatement />
-      <FeaturedCollection />
-      <PackagingShowcaseSection />
-      <WhyBinIrfan />
-      <GuidesPreviewSection />
+
+      {/* 2. Direct E-Commerce Catalogue (Matching /shop directly with all filter pills, search & 21 products) */}
+      <ShopCatalogue
+        showHeading={true}
+        title="Artisanal Fragrance Collection"
+        subtitle="Explore our complete catalogue of 35% Extrait De Parfum creations, physical atelier flacons, and gift sets."
+        badgeText="Shop Directly"
+      />
+
+      {/* 3. Social Proof & Customer Reviews */}
       <CustomerReviews />
+
+      {/* 4. Why Bin Irfan Artisanal Standard */}
+      <WhyBinIrfan />
+
+      {/* 5. Luxury Bottle & Presentation Box Showcase */}
+      <PackagingShowcaseSection />
+
+      {/* 6. Fragrance Buyer Guides & Knowledge Base */}
+      <GuidesPreviewSection />
+
+      {/* 7. Instagram & Community Proof */}
       <InstagramSection />
     </div>
   );
