@@ -14,7 +14,7 @@
       <g:additional_image_link>https://www.binirfanfragrances.com/products/box_packaging.jpg</g:additional_image_link>
       <g:additional_image_link>https://www.binirfanfragrances.com/products/prestige_couples_duo.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>3850 PKR</g:price>
+      <g:price>3000 PKR</g:price>
       <g:brand>Bin Irfan Fragrances</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
@@ -38,12 +38,334 @@
       <g:additional_image_link>https://www.binirfanfragrances.com/products/box_packaging.jpg</g:additional_image_link>
       <g:additional_image_link>https://www.binirfanfragrances.com/products/prestige_couples_duo.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>5950 PKR</g:price>
+      <g:price>4800 PKR</g:price>
       <g:brand>Bin Irfan Fragrances</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
       <g:product_type>Fragrance &gt; Extrait De Parfum &gt; Woody &amp; Oud</g:product_type>
       <g:gender>male</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping>
+        <g:country>PK</g:country>
+        <g:service>Same-Day Twin Cities / Tracked Courier Pakistan</g:service>
+        <g:price>0 PKR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>green-oud-50ml</g:id>
+      <g:item_group_id>green-oud</g:item_group_id>
+      <g:title>Green Oud — 35% Extrait De Parfum (50ml)</g:title>
+      <g:description>An invigorating, verdant interpretation of traditional oud infused with crisp cypress needles, bergamot, and rich woods. Handcrafted luxury 35% Extrait De Parfum formulation by Bin Irfan Fragrances. Formulated for long-lasting sillage in Pakistan&apos;s subcontinental climate. Same-day delivery in Rawalpindi &amp; Islamabad; tracked courier nationwide across Pakistan. 100% advance payment via Bank Transfer, JazzCash, EasyPaisa, or Raast.</g:description>
+      <g:link>https://www.binirfanfragrances.com/product/green-oud</g:link>
+      <g:image_link>https://www.binirfanfragrances.com/products/green_oud.jpg</g:image_link>
+      <g:additional_image_link>https://www.binirfanfragrances.com/products/box_packaging.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>3000 PKR</g:price>
+      <g:brand>Bin Irfan Fragrances</g:brand>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
+      <g:product_type>Fragrance &gt; Extrait De Parfum &gt; Woody &amp; Oud</g:product_type>
+      <g:gender>unisex</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping>
+        <g:country>PK</g:country>
+        <g:service>Same-Day Twin Cities / Tracked Courier Pakistan</g:service>
+        <g:price>0 PKR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>green-oud-100ml</g:id>
+      <g:item_group_id>green-oud</g:item_group_id>
+      <g:title>Green Oud — 35% Extrait De Parfum (100ml)</g:title>
+      <g:description>An invigorating, verdant interpretation of traditional oud infused with crisp cypress needles, bergamot, and rich woods. Handcrafted luxury 35% Extrait De Parfum formulation by Bin Irfan Fragrances. Formulated for long-lasting sillage in Pakistan&apos;s subcontinental climate. Same-day delivery in Rawalpindi &amp; Islamabad; tracked courier nationwide across Pakistan. 100% advance payment via Bank Transfer, JazzCash, EasyPaisa, or Raast.</g:description>
+      <g:link>https://www.binirfanfragrances.com/product/green-oud</g:link>
+      <g:image_link>https://www.binirfanfragrances.com/products/green_oud.jpg</g:image_link>
+      <g:additional_image_link>https://www.binirfanfragrances.com/products/box_packaging.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>4800 PKR</g:price>
+      <g:brand>Bin Irfan Fragrances</g:brand>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
+      <g:product_type>Fragrance &gt; Extrait De Parfum &gt; Woody &amp; Oud</g:product_type>
+      <g:gender>unisex</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping>
+        <g:country>PK</g:country>
+        <g:service>Same-Day Twin Cities / Tracked Courier Pakistan</g:service>
+        <g:price>0 PKR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>dream-elixir-50ml</g:id>
+      <g:item_group_id>dream-elixir</g:item_group_id>
+      <g:title>Dream Elixir — 35% Extrait De Parfum (50ml)</g:title>
+      <g:description>A luxurious, luminous elixir of honeyed amber crystals, rich bourbon vanilla, and creamy tonka. Handcrafted luxury 35% Extrait De Parfum formulation by Bin Irfan Fragrances. Formulated for long-lasting sillage in Pakistan&apos;s subcontinental climate. Same-day delivery in Rawalpindi &amp; Islamabad; tracked courier nationwide across Pakistan. 100% advance payment via Bank Transfer, JazzCash, EasyPaisa, or Raast.</g:description>
+      <g:link>https://www.binirfanfragrances.com/product/dream-elixir</g:link>
+      <g:image_link>https://www.binirfanfragrances.com/products/dream_elixir.jpg</g:image_link>
+      <g:additional_image_link>https://www.binirfanfragrances.com/products/box_packaging.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>2200 PKR</g:price>
+      <g:brand>Bin Irfan Fragrances</g:brand>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
+      <g:product_type>Fragrance &gt; Extrait De Parfum &gt; Oriental &amp; Amber</g:product_type>
+      <g:gender>unisex</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping>
+        <g:country>PK</g:country>
+        <g:service>Same-Day Twin Cities / Tracked Courier Pakistan</g:service>
+        <g:price>0 PKR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>dream-elixir-100ml</g:id>
+      <g:item_group_id>dream-elixir</g:item_group_id>
+      <g:title>Dream Elixir — 35% Extrait De Parfum (100ml)</g:title>
+      <g:description>A luxurious, luminous elixir of honeyed amber crystals, rich bourbon vanilla, and creamy tonka. Handcrafted luxury 35% Extrait De Parfum formulation by Bin Irfan Fragrances. Formulated for long-lasting sillage in Pakistan&apos;s subcontinental climate. Same-day delivery in Rawalpindi &amp; Islamabad; tracked courier nationwide across Pakistan. 100% advance payment via Bank Transfer, JazzCash, EasyPaisa, or Raast.</g:description>
+      <g:link>https://www.binirfanfragrances.com/product/dream-elixir</g:link>
+      <g:image_link>https://www.binirfanfragrances.com/products/dream_elixir.jpg</g:image_link>
+      <g:additional_image_link>https://www.binirfanfragrances.com/products/box_packaging.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>3800 PKR</g:price>
+      <g:brand>Bin Irfan Fragrances</g:brand>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
+      <g:product_type>Fragrance &gt; Extrait De Parfum &gt; Oriental &amp; Amber</g:product_type>
+      <g:gender>unisex</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping>
+        <g:country>PK</g:country>
+        <g:service>Same-Day Twin Cities / Tracked Courier Pakistan</g:service>
+        <g:price>0 PKR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>black-stone-50ml</g:id>
+      <g:item_group_id>black-stone</g:item_group_id>
+      <g:title>Black Stone — 35% Extrait De Parfum (50ml)</g:title>
+      <g:description>A deeply spiritual, contemplative blend of sacred frankincense, smoky cedarwood, and mineral darkness. Handcrafted luxury 35% Extrait De Parfum formulation by Bin Irfan Fragrances. Formulated for long-lasting sillage in Pakistan&apos;s subcontinental climate. Same-day delivery in Rawalpindi &amp; Islamabad; tracked courier nationwide across Pakistan. 100% advance payment via Bank Transfer, JazzCash, EasyPaisa, or Raast.</g:description>
+      <g:link>https://www.binirfanfragrances.com/product/black-stone</g:link>
+      <g:image_link>https://www.binirfanfragrances.com/products/black_stone.jpg</g:image_link>
+      <g:additional_image_link>https://www.binirfanfragrances.com/products/box_packaging.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>2200 PKR</g:price>
+      <g:brand>Bin Irfan Fragrances</g:brand>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
+      <g:product_type>Fragrance &gt; Extrait De Parfum &gt; Woody &amp; Oud</g:product_type>
+      <g:gender>male</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping>
+        <g:country>PK</g:country>
+        <g:service>Same-Day Twin Cities / Tracked Courier Pakistan</g:service>
+        <g:price>0 PKR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>black-stone-100ml</g:id>
+      <g:item_group_id>black-stone</g:item_group_id>
+      <g:title>Black Stone — 35% Extrait De Parfum (100ml)</g:title>
+      <g:description>A deeply spiritual, contemplative blend of sacred frankincense, smoky cedarwood, and mineral darkness. Handcrafted luxury 35% Extrait De Parfum formulation by Bin Irfan Fragrances. Formulated for long-lasting sillage in Pakistan&apos;s subcontinental climate. Same-day delivery in Rawalpindi &amp; Islamabad; tracked courier nationwide across Pakistan. 100% advance payment via Bank Transfer, JazzCash, EasyPaisa, or Raast.</g:description>
+      <g:link>https://www.binirfanfragrances.com/product/black-stone</g:link>
+      <g:image_link>https://www.binirfanfragrances.com/products/black_stone.jpg</g:image_link>
+      <g:additional_image_link>https://www.binirfanfragrances.com/products/box_packaging.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>3800 PKR</g:price>
+      <g:brand>Bin Irfan Fragrances</g:brand>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
+      <g:product_type>Fragrance &gt; Extrait De Parfum &gt; Woody &amp; Oud</g:product_type>
+      <g:gender>male</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping>
+        <g:country>PK</g:country>
+        <g:service>Same-Day Twin Cities / Tracked Courier Pakistan</g:service>
+        <g:price>0 PKR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>dream-noir-50ml</g:id>
+      <g:item_group_id>dream-noir</g:item_group_id>
+      <g:title>Dream Noir — 35% Extrait De Parfum (50ml)</g:title>
+      <g:description>An enchanting nocturnal fragrance featuring black orchids, dark roasted cocoa, and sensual patchouli. Handcrafted luxury 35% Extrait De Parfum formulation by Bin Irfan Fragrances. Formulated for long-lasting sillage in Pakistan&apos;s subcontinental climate. Same-day delivery in Rawalpindi &amp; Islamabad; tracked courier nationwide across Pakistan. 100% advance payment via Bank Transfer, JazzCash, EasyPaisa, or Raast.</g:description>
+      <g:link>https://www.binirfanfragrances.com/product/dream-noir</g:link>
+      <g:image_link>https://www.binirfanfragrances.com/products/dream_noir.jpg</g:image_link>
+      <g:additional_image_link>https://www.binirfanfragrances.com/products/box_packaging.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>2500 PKR</g:price>
+      <g:brand>Bin Irfan Fragrances</g:brand>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
+      <g:product_type>Fragrance &gt; Extrait De Parfum &gt; Oriental &amp; Amber</g:product_type>
+      <g:gender>unisex</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping>
+        <g:country>PK</g:country>
+        <g:service>Same-Day Twin Cities / Tracked Courier Pakistan</g:service>
+        <g:price>0 PKR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>dream-noir-100ml</g:id>
+      <g:item_group_id>dream-noir</g:item_group_id>
+      <g:title>Dream Noir — 35% Extrait De Parfum (100ml)</g:title>
+      <g:description>An enchanting nocturnal fragrance featuring black orchids, dark roasted cocoa, and sensual patchouli. Handcrafted luxury 35% Extrait De Parfum formulation by Bin Irfan Fragrances. Formulated for long-lasting sillage in Pakistan&apos;s subcontinental climate. Same-day delivery in Rawalpindi &amp; Islamabad; tracked courier nationwide across Pakistan. 100% advance payment via Bank Transfer, JazzCash, EasyPaisa, or Raast.</g:description>
+      <g:link>https://www.binirfanfragrances.com/product/dream-noir</g:link>
+      <g:image_link>https://www.binirfanfragrances.com/products/dream_noir.jpg</g:image_link>
+      <g:additional_image_link>https://www.binirfanfragrances.com/products/box_packaging.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>4200 PKR</g:price>
+      <g:brand>Bin Irfan Fragrances</g:brand>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
+      <g:product_type>Fragrance &gt; Extrait De Parfum &gt; Oriental &amp; Amber</g:product_type>
+      <g:gender>unisex</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping>
+        <g:country>PK</g:country>
+        <g:service>Same-Day Twin Cities / Tracked Courier Pakistan</g:service>
+        <g:price>0 PKR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>black-and-silver-50ml</g:id>
+      <g:item_group_id>black-and-silver</g:item_group_id>
+      <g:title>Black &amp; Silver — 35% Extrait De Parfum (50ml)</g:title>
+      <g:description>A contemporary masterpiece balancing chilled silver lavender, cardamom, and smoky birch wood. Handcrafted luxury 35% Extrait De Parfum formulation by Bin Irfan Fragrances. Formulated for long-lasting sillage in Pakistan&apos;s subcontinental climate. Same-day delivery in Rawalpindi &amp; Islamabad; tracked courier nationwide across Pakistan. 100% advance payment via Bank Transfer, JazzCash, EasyPaisa, or Raast.</g:description>
+      <g:link>https://www.binirfanfragrances.com/product/black-and-silver</g:link>
+      <g:image_link>https://www.binirfanfragrances.com/products/black_and_silver.jpg</g:image_link>
+      <g:additional_image_link>https://www.binirfanfragrances.com/products/box_packaging.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>2500 PKR</g:price>
+      <g:brand>Bin Irfan Fragrances</g:brand>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
+      <g:product_type>Fragrance &gt; Extrait De Parfum &gt; Aromatic Fougere</g:product_type>
+      <g:gender>male</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping>
+        <g:country>PK</g:country>
+        <g:service>Same-Day Twin Cities / Tracked Courier Pakistan</g:service>
+        <g:price>0 PKR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>black-and-silver-100ml</g:id>
+      <g:item_group_id>black-and-silver</g:item_group_id>
+      <g:title>Black &amp; Silver — 35% Extrait De Parfum (100ml)</g:title>
+      <g:description>A contemporary masterpiece balancing chilled silver lavender, cardamom, and smoky birch wood. Handcrafted luxury 35% Extrait De Parfum formulation by Bin Irfan Fragrances. Formulated for long-lasting sillage in Pakistan&apos;s subcontinental climate. Same-day delivery in Rawalpindi &amp; Islamabad; tracked courier nationwide across Pakistan. 100% advance payment via Bank Transfer, JazzCash, EasyPaisa, or Raast.</g:description>
+      <g:link>https://www.binirfanfragrances.com/product/black-and-silver</g:link>
+      <g:image_link>https://www.binirfanfragrances.com/products/black_and_silver.jpg</g:image_link>
+      <g:additional_image_link>https://www.binirfanfragrances.com/products/box_packaging.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>4200 PKR</g:price>
+      <g:brand>Bin Irfan Fragrances</g:brand>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
+      <g:product_type>Fragrance &gt; Extrait De Parfum &gt; Aromatic Fougere</g:product_type>
+      <g:gender>male</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping>
+        <g:country>PK</g:country>
+        <g:service>Same-Day Twin Cities / Tracked Courier Pakistan</g:service>
+        <g:price>0 PKR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>velzora-50ml</g:id>
+      <g:item_group_id>velzora</g:item_group_id>
+      <g:title>Velzora — 35% Extrait De Parfum (50ml)</g:title>
+      <g:description>An opulent symphony of golden saffron threads, romantic peony petals, and creamy Mysore sandalwood. Handcrafted luxury 35% Extrait De Parfum formulation by Bin Irfan Fragrances. Formulated for long-lasting sillage in Pakistan&apos;s subcontinental climate. Same-day delivery in Rawalpindi &amp; Islamabad; tracked courier nationwide across Pakistan. 100% advance payment via Bank Transfer, JazzCash, EasyPaisa, or Raast.</g:description>
+      <g:link>https://www.binirfanfragrances.com/product/velzora</g:link>
+      <g:image_link>https://www.binirfanfragrances.com/products/velzora.jpg</g:image_link>
+      <g:additional_image_link>https://www.binirfanfragrances.com/products/box_packaging.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>2500 PKR</g:price>
+      <g:brand>Bin Irfan Fragrances</g:brand>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
+      <g:product_type>Fragrance &gt; Extrait De Parfum &gt; Floral Oriental</g:product_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping>
+        <g:country>PK</g:country>
+        <g:service>Same-Day Twin Cities / Tracked Courier Pakistan</g:service>
+        <g:price>0 PKR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>velzora-100ml</g:id>
+      <g:item_group_id>velzora</g:item_group_id>
+      <g:title>Velzora — 35% Extrait De Parfum (100ml)</g:title>
+      <g:description>An opulent symphony of golden saffron threads, romantic peony petals, and creamy Mysore sandalwood. Handcrafted luxury 35% Extrait De Parfum formulation by Bin Irfan Fragrances. Formulated for long-lasting sillage in Pakistan&apos;s subcontinental climate. Same-day delivery in Rawalpindi &amp; Islamabad; tracked courier nationwide across Pakistan. 100% advance payment via Bank Transfer, JazzCash, EasyPaisa, or Raast.</g:description>
+      <g:link>https://www.binirfanfragrances.com/product/velzora</g:link>
+      <g:image_link>https://www.binirfanfragrances.com/products/velzora.jpg</g:image_link>
+      <g:additional_image_link>https://www.binirfanfragrances.com/products/box_packaging.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>4200 PKR</g:price>
+      <g:brand>Bin Irfan Fragrances</g:brand>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
+      <g:product_type>Fragrance &gt; Extrait De Parfum &gt; Floral Oriental</g:product_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping>
+        <g:country>PK</g:country>
+        <g:service>Same-Day Twin Cities / Tracked Courier Pakistan</g:service>
+        <g:price>0 PKR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>aurevia-50ml</g:id>
+      <g:item_group_id>aurevia</g:item_group_id>
+      <g:title>Aurevia — 35% Extrait De Parfum (50ml)</g:title>
+      <g:description>A bright, golden Mediterranean radiance composed of dew-kissed bergamot, sparkling neroli, and sunlit amber. Handcrafted luxury 35% Extrait De Parfum formulation by Bin Irfan Fragrances. Formulated for long-lasting sillage in Pakistan&apos;s subcontinental climate. Same-day delivery in Rawalpindi &amp; Islamabad; tracked courier nationwide across Pakistan. 100% advance payment via Bank Transfer, JazzCash, EasyPaisa, or Raast.</g:description>
+      <g:link>https://www.binirfanfragrances.com/product/aurevia</g:link>
+      <g:image_link>https://www.binirfanfragrances.com/products/aurevia.jpg</g:image_link>
+      <g:additional_image_link>https://www.binirfanfragrances.com/products/box_packaging.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>2500 PKR</g:price>
+      <g:brand>Bin Irfan Fragrances</g:brand>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
+      <g:product_type>Fragrance &gt; Extrait De Parfum &gt; Fresh &amp; Citrus</g:product_type>
+      <g:gender>unisex</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping>
+        <g:country>PK</g:country>
+        <g:service>Same-Day Twin Cities / Tracked Courier Pakistan</g:service>
+        <g:price>0 PKR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>aurevia-100ml</g:id>
+      <g:item_group_id>aurevia</g:item_group_id>
+      <g:title>Aurevia — 35% Extrait De Parfum (100ml)</g:title>
+      <g:description>A bright, golden Mediterranean radiance composed of dew-kissed bergamot, sparkling neroli, and sunlit amber. Handcrafted luxury 35% Extrait De Parfum formulation by Bin Irfan Fragrances. Formulated for long-lasting sillage in Pakistan&apos;s subcontinental climate. Same-day delivery in Rawalpindi &amp; Islamabad; tracked courier nationwide across Pakistan. 100% advance payment via Bank Transfer, JazzCash, EasyPaisa, or Raast.</g:description>
+      <g:link>https://www.binirfanfragrances.com/product/aurevia</g:link>
+      <g:image_link>https://www.binirfanfragrances.com/products/aurevia.jpg</g:image_link>
+      <g:additional_image_link>https://www.binirfanfragrances.com/products/box_packaging.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>4200 PKR</g:price>
+      <g:brand>Bin Irfan Fragrances</g:brand>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
+      <g:product_type>Fragrance &gt; Extrait De Parfum &gt; Fresh &amp; Citrus</g:product_type>
+      <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:identifier_exists>no</g:identifier_exists>
       <g:shipping>
@@ -62,7 +384,7 @@
       <g:additional_image_link>https://www.binirfanfragrances.com/products/box_packaging.jpg</g:additional_image_link>
       <g:additional_image_link>https://www.binirfanfragrances.com/products/black_oud.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>3450 PKR</g:price>
+      <g:price>2800 PKR</g:price>
       <g:brand>Bin Irfan Fragrances</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
@@ -86,7 +408,7 @@
       <g:additional_image_link>https://www.binirfanfragrances.com/products/box_packaging.jpg</g:additional_image_link>
       <g:additional_image_link>https://www.binirfanfragrances.com/products/black_oud.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>5250 PKR</g:price>
+      <g:price>4500 PKR</g:price>
       <g:brand>Bin Irfan Fragrances</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
@@ -110,7 +432,7 @@
       <g:additional_image_link>https://www.binirfanfragrances.com/products/lifestyle_spritz.jpg</g:additional_image_link>
       <g:additional_image_link>https://www.binirfanfragrances.com/products/blue_night.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>3250 PKR</g:price>
+      <g:price>2800 PKR</g:price>
       <g:brand>Bin Irfan Fragrances</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
@@ -134,7 +456,7 @@
       <g:additional_image_link>https://www.binirfanfragrances.com/products/lifestyle_spritz.jpg</g:additional_image_link>
       <g:additional_image_link>https://www.binirfanfragrances.com/products/blue_night.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>4950 PKR</g:price>
+      <g:price>4500 PKR</g:price>
       <g:brand>Bin Irfan Fragrances</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
@@ -158,7 +480,7 @@
       <g:additional_image_link>https://www.binirfanfragrances.com/products/box_packaging.jpg</g:additional_image_link>
       <g:additional_image_link>https://www.binirfanfragrances.com/products/black_oud.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>3950 PKR</g:price>
+      <g:price>3500 PKR</g:price>
       <g:brand>Bin Irfan Fragrances</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
@@ -182,7 +504,7 @@
       <g:additional_image_link>https://www.binirfanfragrances.com/products/box_packaging.jpg</g:additional_image_link>
       <g:additional_image_link>https://www.binirfanfragrances.com/products/black_oud.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>6250 PKR</g:price>
+      <g:price>5500 PKR</g:price>
       <g:brand>Bin Irfan Fragrances</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
@@ -206,7 +528,7 @@
       <g:additional_image_link>https://www.binirfanfragrances.com/products/lifestyle_spritz.jpg</g:additional_image_link>
       <g:additional_image_link>https://www.binirfanfragrances.com/products/box_packaging.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>3950 PKR</g:price>
+      <g:price>3500 PKR</g:price>
       <g:brand>Bin Irfan Fragrances</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
@@ -230,7 +552,7 @@
       <g:additional_image_link>https://www.binirfanfragrances.com/products/lifestyle_spritz.jpg</g:additional_image_link>
       <g:additional_image_link>https://www.binirfanfragrances.com/products/box_packaging.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>6250 PKR</g:price>
+      <g:price>5500 PKR</g:price>
       <g:brand>Bin Irfan Fragrances</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
@@ -253,7 +575,7 @@
       <g:image_link>https://www.binirfanfragrances.com/products/sauvage.jpg</g:image_link>
       <g:additional_image_link>https://www.binirfanfragrances.com/products/box_packaging.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>3450 PKR</g:price>
+      <g:price>2800 PKR</g:price>
       <g:brand>Bin Irfan Fragrances</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
@@ -276,7 +598,7 @@
       <g:image_link>https://www.binirfanfragrances.com/products/sauvage.jpg</g:image_link>
       <g:additional_image_link>https://www.binirfanfragrances.com/products/box_packaging.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>5250 PKR</g:price>
+      <g:price>4500 PKR</g:price>
       <g:brand>Bin Irfan Fragrances</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
@@ -299,7 +621,7 @@
       <g:image_link>https://www.binirfanfragrances.com/products/tobacco_vanille.jpg</g:image_link>
       <g:additional_image_link>https://www.binirfanfragrances.com/products/box_packaging.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>3850 PKR</g:price>
+      <g:price>3500 PKR</g:price>
       <g:brand>Bin Irfan Fragrances</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
@@ -322,7 +644,7 @@
       <g:image_link>https://www.binirfanfragrances.com/products/tobacco_vanille.jpg</g:image_link>
       <g:additional_image_link>https://www.binirfanfragrances.com/products/box_packaging.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>5950 PKR</g:price>
+      <g:price>5500 PKR</g:price>
       <g:brand>Bin Irfan Fragrances</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
@@ -345,7 +667,7 @@
       <g:image_link>https://www.binirfanfragrances.com/products/blue_night.jpg</g:image_link>
       <g:additional_image_link>https://www.binirfanfragrances.com/products/paradise_sapphire.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>3450 PKR</g:price>
+      <g:price>2800 PKR</g:price>
       <g:brand>Bin Irfan Fragrances</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
@@ -368,7 +690,7 @@
       <g:image_link>https://www.binirfanfragrances.com/products/blue_night.jpg</g:image_link>
       <g:additional_image_link>https://www.binirfanfragrances.com/products/paradise_sapphire.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>5250 PKR</g:price>
+      <g:price>4500 PKR</g:price>
       <g:brand>Bin Irfan Fragrances</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
@@ -391,7 +713,7 @@
       <g:image_link>https://www.binirfanfragrances.com/products/imperial_musk.jpg</g:image_link>
       <g:additional_image_link>https://www.binirfanfragrances.com/products/box_packaging.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>3350 PKR</g:price>
+      <g:price>2800 PKR</g:price>
       <g:brand>Bin Irfan Fragrances</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
@@ -414,7 +736,7 @@
       <g:image_link>https://www.binirfanfragrances.com/products/imperial_musk.jpg</g:image_link>
       <g:additional_image_link>https://www.binirfanfragrances.com/products/box_packaging.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>5150 PKR</g:price>
+      <g:price>4500 PKR</g:price>
       <g:brand>Bin Irfan Fragrances</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
@@ -437,7 +759,7 @@
       <g:image_link>https://www.binirfanfragrances.com/products/velvet_rose.jpg</g:image_link>
       <g:additional_image_link>https://www.binirfanfragrances.com/products/box_packaging.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>3750 PKR</g:price>
+      <g:price>3200 PKR</g:price>
       <g:brand>Bin Irfan Fragrances</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
@@ -460,7 +782,7 @@
       <g:image_link>https://www.binirfanfragrances.com/products/velvet_rose.jpg</g:image_link>
       <g:additional_image_link>https://www.binirfanfragrances.com/products/box_packaging.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>5850 PKR</g:price>
+      <g:price>5200 PKR</g:price>
       <g:brand>Bin Irfan Fragrances</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
@@ -484,7 +806,7 @@
       <g:additional_image_link>https://www.binirfanfragrances.com/products/box_packaging.jpg</g:additional_image_link>
       <g:additional_image_link>https://www.binirfanfragrances.com/products/lifestyle_spritz.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>14850 PKR</g:price>
+      <g:price>12500 PKR</g:price>
       <g:brand>Bin Irfan Fragrances</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
@@ -508,7 +830,7 @@
       <g:additional_image_link>https://www.binirfanfragrances.com/products/paradise_sapphire.jpg</g:additional_image_link>
       <g:additional_image_link>https://www.binirfanfragrances.com/products/box_packaging.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>3450 PKR</g:price>
+      <g:price>2800 PKR</g:price>
       <g:brand>Bin Irfan Fragrances</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
@@ -531,7 +853,7 @@
       <g:image_link>https://www.binirfanfragrances.com/products/prestige_couples_duo.jpg</g:image_link>
       <g:additional_image_link>https://www.binirfanfragrances.com/products/box_packaging.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>6950 PKR</g:price>
+      <g:price>5800 PKR</g:price>
       <g:brand>Bin Irfan Fragrances</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>
@@ -549,12 +871,12 @@
       <g:id>summer-aquatic-duo-2 x 50ml</g:id>
       <g:item_group_id>summer-aquatic-duo</g:item_group_id>
       <g:title>Summer Fresh Aquatic Duo (2 × 50ml) — 35% Extrait De Parfum (2 x 50ml)</g:title>
-      <g:description>Two ultra-fresh, sparkling aquatic extracts designed to beat the subcontinental heat with 10+ hour radiance. Handcrafted luxury 35% Extrait De Parfum formulation by Bin Irfan Fragrances. Formulated for long-lasting sillage in Pakistan&apos;s subcontinental climate. Same-day delivery in Rawalpindi &amp; Islamabad; tracked courier nationwide across Pakistan. 100% advance payment via Bank Transfer, JazzCash, EasyPaisa, or Raast.</g:description>
+      <g:description>Two ultra-fresh, sparkling aquatic extracts designed to beat the subcontinental heat with all-day radiance. Handcrafted luxury 35% Extrait De Parfum formulation by Bin Irfan Fragrances. Formulated for long-lasting sillage in Pakistan&apos;s subcontinental climate. Same-day delivery in Rawalpindi &amp; Islamabad; tracked courier nationwide across Pakistan. 100% advance payment via Bank Transfer, JazzCash, EasyPaisa, or Raast.</g:description>
       <g:link>https://www.binirfanfragrances.com/product/summer-aquatic-duo</g:link>
       <g:image_link>https://www.binirfanfragrances.com/products/summer_fresh_duo.jpg</g:image_link>
       <g:additional_image_link>https://www.binirfanfragrances.com/products/box_packaging.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>5950 PKR</g:price>
+      <g:price>5000 PKR</g:price>
       <g:brand>Bin Irfan Fragrances</g:brand>
       <g:condition>new</g:condition>
       <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfumes &amp; Colognes</g:google_product_category>

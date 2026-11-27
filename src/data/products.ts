@@ -1,7 +1,7 @@
 import { Product } from '../types/product';
 
 export const PRODUCTS: Product[] = [
-  // 1. Black Oud
+  // 1. Black Oud (Verified Physical Atelier Creation)
   {
     id: 'black-oud',
     name: 'Black Oud',
@@ -13,15 +13,15 @@ export const PRODUCTS: Product[] = [
     description: 'Black Oud is the crown jewel of Bin Irfan Fragrances. Brewed with high-potency agarwood from Assam and infused with velvety Turkish rose, toasted spices, and rich leather, this fragrance envelops the wearer in an aura of undeniable authority and quiet luxury.',
     scentCharacter: 'Smoky, Balsamic, Opulent, Commanding',
     bestFor: ['Evening Galas', 'Formal Gatherings', 'Winter & Autumn', 'Signature Nights'],
-    longevity: '14 - 18 Hours',
+    longevity: '10 - 14 Hours (Extrait de Parfum)',
     projection: 'Heavy / Room Filler',
     topNotes: ['Saffron of Kashmir', 'Crisp Bergamot', 'Indonesian Nutmeg'],
     heartNotes: ['Turkish Rose Absolute', 'Smoked Birch', 'Patchouli'],
     baseNotes: ['Aged Cambodian Oud', 'Dark Leather', 'Amber Resin', 'Cistus Labdanum'],
     defaultSize: '50ml',
     variants: [
-      { size: '50ml', pricePKR: 3850, compareAtPKR: 4500, sku: 'BIF-BO-50' },
-      { size: '100ml', pricePKR: 5950, compareAtPKR: 7000, sku: 'BIF-BO-100' }
+      { size: '50ml', pricePKR: 3000, compareAtPKR: 3500, sku: 'BIF-BO-50' },
+      { size: '100ml', pricePKR: 4800, compareAtPKR: 5600, sku: 'BIF-BO-100' }
     ],
     image: '/products/black_oud.jpg',
     gallery: ['/products/black_oud.jpg', '/products/box_packaging.jpg', '/products/prestige_couples_duo.jpg'],
@@ -36,7 +36,247 @@ export const PRODUCTS: Product[] = [
     category: 'perfume'
   },
 
-  // 2. Dunhill Desire
+  // 2. Green Oud (Verified Physical Atelier Creation)
+  {
+    id: 'green-oud',
+    name: 'Green Oud',
+    arabicName: 'العود الأخضر',
+    slug: 'green-oud',
+    tagline: 'Crisp cypress, earthy vetiver & noble Assam agarwood',
+    fragranceFamily: 'Woody & Oud',
+    shortDescription: 'An invigorating, verdant interpretation of traditional oud infused with crisp cypress needles, bergamot, and rich woods.',
+    description: 'Green Oud brings an exhilarating breath of nature into the world of luxury agarwood. Blending deep, smoky Assam oud with uplifting Mediterranean cypress, earthy Haitian vetiver, and crisp bergamot foliage, it delivers a fresh yet profoundly commanding scent profile.',
+    scentCharacter: 'Verdant, Woody, Crisp, Noble',
+    bestFor: ['Morning Meetings', 'Day-to-Evening Transitions', 'Spring & Autumn', 'Executive Signatures'],
+    longevity: '10 - 12 Hours (Extrait de Parfum)',
+    projection: 'Moderate to Heavy',
+    topNotes: ['Calabrian Bergamot', 'Crisp Cypress Needles', 'Green Galbanum'],
+    heartNotes: ['Haitian Vetiver', 'Cedarwood Flakes', 'Crushed Juniper'],
+    baseNotes: ['Assam Agarwood (Oud)', 'Smoked Patchouli', 'Clean White Amber'],
+    defaultSize: '50ml',
+    variants: [
+      { size: '50ml', pricePKR: 3000, compareAtPKR: 3500, sku: 'BIF-GO-50' },
+      { size: '100ml', pricePKR: 4800, compareAtPKR: 5600, sku: 'BIF-GO-100' }
+    ],
+    image: '/products/green_oud.jpg',
+    gallery: ['/products/green_oud.jpg', '/products/box_packaging.jpg'],
+    rating: 4.9,
+    reviewsCount: 47,
+    isBestSeller: true,
+    isNew: true,
+    inStock: true,
+    accentColor: '#2D4B39',
+    collectionId: 'oud-collection',
+    gender: 'unisex',
+    category: 'perfume'
+  },
+
+  // 3. Dream Elixir (Verified Physical Atelier Creation)
+  {
+    id: 'dream-elixir',
+    name: 'Dream Elixir',
+    arabicName: 'إكسير الأحلام',
+    slug: 'dream-elixir',
+    tagline: 'Gilded amber, bourbon vanilla & roasted tonka bliss',
+    fragranceFamily: 'Oriental & Amber',
+    shortDescription: 'A luxurious, luminous elixir of honeyed amber crystals, rich bourbon vanilla, and creamy tonka.',
+    description: 'Dream Elixir is a radiant, comforting composition of glowing golden resins and gourmand warmth. Opening with sweet spiced mandarin and white jasmine, it blooms into a heart of rich Madagascar vanilla pods and roasted tonka bean, settling onto an opulent bed of benzoin and warm amber.',
+    scentCharacter: 'Luminous, Warm, Gourmand, Enveloping',
+    bestFor: ['Evening Dates', 'Cozy Winter Evenings', 'Celebrations', 'Social Gatherings'],
+    longevity: '8 - 12 Hours (Extrait de Parfum)',
+    projection: 'Strong & Warm',
+    topNotes: ['Spiced Mandarin', 'White Jasmine Blossom', 'Golden Honey'],
+    heartNotes: ['Madagascar Bourbon Vanilla', 'Roasted Tonka Bean', 'Cinnamon Bark'],
+    baseNotes: ['Golden Amber Crystals', 'Siam Benzoin', 'Velvet Cashmere Musk'],
+    defaultSize: '50ml',
+    variants: [
+      { size: '50ml', pricePKR: 2200, compareAtPKR: 2700, sku: 'BIF-DE-50' },
+      { size: '100ml', pricePKR: 3800, compareAtPKR: 4500, sku: 'BIF-DE-100' }
+    ],
+    image: '/products/dream_elixir.jpg',
+    gallery: ['/products/dream_elixir.jpg', '/products/box_packaging.jpg'],
+    rating: 4.8,
+    reviewsCount: 36,
+    isNew: true,
+    inStock: true,
+    accentColor: '#C48427',
+    collectionId: 'signature-collection',
+    gender: 'unisex',
+    category: 'perfume'
+  },
+
+  // 4. Black Stone (Verified Physical Atelier Creation)
+  {
+    id: 'black-stone',
+    name: 'Black Stone',
+    arabicName: 'الحجر الأسود',
+    slug: 'black-stone',
+    tagline: 'Sacred resins, dark basalt & smoky incense majesty',
+    fragranceFamily: 'Woody & Oud',
+    shortDescription: 'A deeply spiritual, contemplative blend of sacred frankincense, smoky cedarwood, and mineral darkness.',
+    description: 'Inspired by the reverence of ancient sacred traditions and elemental strength. Black Stone fuses rich frankincense tears with dark cracked black pepper, burnt cedarwood, and mineral basalt accords, creating an unforgettable aura of calm dignity and timeless presence.',
+    scentCharacter: 'Mystical, Deep, Resinous, Meditative',
+    bestFor: ['Friday Prayers & Spiritual Occasions', 'Formal Events', 'Winter Evenings', 'Personal Contemplation'],
+    longevity: '10 - 12 Hours (Extrait de Parfum)',
+    projection: 'Commanding / Dignified',
+    topNotes: ['Crushed Black Pepper', 'Smoked Bergamot', 'Elemi Resin'],
+    heartNotes: ['Sacred Hojari Frankincense', 'Smoked Cedarwood', 'Dry Myrrh'],
+    baseNotes: ['Mineral Basalt Accord', 'Dark Leather', 'Sandalwood', 'Cistus Labdanum'],
+    defaultSize: '50ml',
+    variants: [
+      { size: '50ml', pricePKR: 2200, compareAtPKR: 2700, sku: 'BIF-BS-50' },
+      { size: '100ml', pricePKR: 3800, compareAtPKR: 4500, sku: 'BIF-BS-100' }
+    ],
+    image: '/products/black_stone.jpg',
+    gallery: ['/products/black_stone.jpg', '/products/box_packaging.jpg'],
+    rating: 4.9,
+    reviewsCount: 52,
+    isBestSeller: true,
+    isNew: true,
+    inStock: true,
+    accentColor: '#1A1D20',
+    collectionId: 'signature-collection',
+    gender: 'men',
+    category: 'perfume'
+  },
+
+  // 5. Dream Noir (Verified Physical Atelier Creation)
+  {
+    id: 'dream-noir',
+    name: 'Dream Noir',
+    arabicName: 'الحلم الأسود',
+    slug: 'dream-noir',
+    tagline: 'Midnight florals, roasted cacao & velvety dark sillage',
+    fragranceFamily: 'Oriental & Amber',
+    shortDescription: 'An enchanting nocturnal fragrance featuring black orchids, dark roasted cocoa, and sensual patchouli.',
+    description: 'Dream Noir captures the hypnotic mystery of the midnight hour. Lush night-blooming orchids and dark spiced plum dissolve into bitter roasted cocoa beans, rich aged patchouli, and smoky bourbon vanilla, weaving an intoxicating magnetic presence.',
+    scentCharacter: 'Sensual, Mysterious, Intoxicating, Velvety',
+    bestFor: ['Intimate Evenings', 'Red Carpet Events', 'Late Nights', 'Autumn & Winter'],
+    longevity: '10 - 12 Hours (Extrait de Parfum)',
+    projection: 'Intimate to Strong',
+    topNotes: ['Dark Spiced Plum', 'Black Truffle Accord', 'Bitter Almond'],
+    heartNotes: ['Night-Blooming Orchid', 'Roasted Cacao Pods', 'Smoked Incense'],
+    baseNotes: ['Dark Patchouli', 'Bourbon Vanilla Bean', 'Vetiver', 'Balsamic Amber'],
+    defaultSize: '50ml',
+    variants: [
+      { size: '50ml', pricePKR: 2500, compareAtPKR: 3000, sku: 'BIF-DN-50' },
+      { size: '100ml', pricePKR: 4200, compareAtPKR: 4900, sku: 'BIF-DN-100' }
+    ],
+    image: '/products/dream_noir.jpg',
+    gallery: ['/products/dream_noir.jpg', '/products/box_packaging.jpg'],
+    rating: 4.9,
+    reviewsCount: 41,
+    isNew: true,
+    inStock: true,
+    accentColor: '#2C1E30',
+    collectionId: 'signature-collection',
+    gender: 'unisex',
+    category: 'perfume'
+  },
+
+  // 6. Black & Silver (Verified Physical Atelier Creation)
+  {
+    id: 'black-and-silver',
+    name: 'Black & Silver',
+    arabicName: 'الأسود والفضي',
+    slug: 'black-and-silver',
+    tagline: 'Metallic crispness meets aromatic lavender & smoky woods',
+    fragranceFamily: 'Aromatic Fougere',
+    shortDescription: 'A contemporary masterpiece balancing chilled silver lavender, cardamom, and smoky birch wood.',
+    description: 'Black & Silver strikes a perfect equilibrium between icy metallic freshness and warm shadowy depth. Crisp frosty lavender, green cardamom pods, and crushed herbs open with modern vitality, anchored by silver birch bark, clean cedar, and smoky vetiver.',
+    scentCharacter: 'Refined, Crisp, Architectural, Versatile',
+    bestFor: ['Corporate Boardrooms', 'Signature Daily Wear', 'All Seasons', 'Smart Casual'],
+    longevity: '8 - 11 Hours (Extrait de Parfum)',
+    projection: 'Clean & Crisp (Arm’s Length)',
+    topNotes: ['Frosted French Lavender', 'Cracked Green Cardamom', 'Italian Lemon'],
+    heartNotes: ['Silver Birch Bark', 'Clary Sage', 'Geranium Leaf'],
+    baseNotes: ['Smoked Vetiver', 'Virginia Cedarwood', 'Grey Ambergris Accord', 'White Musk'],
+    defaultSize: '50ml',
+    variants: [
+      { size: '50ml', pricePKR: 2500, compareAtPKR: 3000, sku: 'BIF-BAS-50' },
+      { size: '100ml', pricePKR: 4200, compareAtPKR: 4900, sku: 'BIF-BAS-100' }
+    ],
+    image: '/products/black_and_silver.jpg',
+    gallery: ['/products/black_and_silver.jpg', '/products/box_packaging.jpg'],
+    rating: 4.8,
+    reviewsCount: 29,
+    isNew: true,
+    inStock: true,
+    accentColor: '#3A444E',
+    collectionId: 'signature-collection',
+    gender: 'men',
+    category: 'perfume'
+  },
+
+  // 7. Velzora (Verified Physical Atelier Creation)
+  {
+    id: 'velzora',
+    name: 'Velzora',
+    arabicName: 'فيلزورا الفاخرة',
+    slug: 'velzora',
+    tagline: 'Persian saffron, velvety peony & warm creamy sandalwood',
+    fragranceFamily: 'Floral Oriental',
+    shortDescription: 'An opulent symphony of golden saffron threads, romantic peony petals, and creamy Mysore sandalwood.',
+    description: 'Velzora is the quintessence of modern elegance. It intertwines precious crimson Persian saffron with blooming pink peonies and vibrant pink peppercorns, resting upon a velvety foundation of creamy sandalwood, amberwood, and soft skin musk.',
+    scentCharacter: 'Romantic, Opulent, Silky, Radiant',
+    bestFor: ['Weddings & Receptions', 'Romantic Dinners', 'Spring Festivities', 'Luxury Gifting'],
+    longevity: '9 - 12 Hours (Extrait de Parfum)',
+    projection: 'Radiant & Elegant',
+    topNotes: ['Persian Saffron', 'Pink Peppercorn', 'Sparkling Mandarin'],
+    heartNotes: ['Velvet Peony Petals', 'Bulgarian Rosewater', 'Jasmine Sambac'],
+    baseNotes: ['Creamy Mysore Sandalwood', 'Amberwood', 'Cashmere Musk', 'Dry Vanilla'],
+    defaultSize: '50ml',
+    variants: [
+      { size: '50ml', pricePKR: 2500, compareAtPKR: 3000, sku: 'BIF-VZ-50' },
+      { size: '100ml', pricePKR: 4200, compareAtPKR: 4900, sku: 'BIF-VZ-100' }
+    ],
+    image: '/products/velzora.jpg',
+    gallery: ['/products/velzora.jpg', '/products/box_packaging.jpg'],
+    rating: 4.9,
+    reviewsCount: 38,
+    isNew: true,
+    inStock: true,
+    accentColor: '#6F3647',
+    collectionId: 'luxury-collection',
+    gender: 'women',
+    category: 'perfume'
+  },
+
+  // 8. Aurevia (Verified Physical Atelier Creation)
+  {
+    id: 'aurevia',
+    name: 'Aurevia',
+    arabicName: 'أوريفيا الذهبية',
+    slug: 'aurevia',
+    tagline: 'Sunlit Calabrian bergamot, neroli blossoms & golden musk',
+    fragranceFamily: 'Fresh & Citrus',
+    shortDescription: 'A bright, golden Mediterranean radiance composed of dew-kissed bergamot, sparkling neroli, and sunlit amber.',
+    description: 'Aurevia celebrates the golden warmth of the sun. It bursts open with glistening Calabrian bergamot and delicate white neroli blossoms, seamlessly transitioning into an uplifting heart of white flowers and crystalline musk, anchored by smooth golden amber and cedar.',
+    scentCharacter: 'Effervescent, Sunlit, Crisp, Joyful',
+    bestFor: ['Summer Days', 'Brunch & Outings', 'Daily Signature', 'Gym & High Energy'],
+    longevity: '8 - 10 Hours (Extrait de Parfum)',
+    projection: 'Bright & Breezy',
+    topNotes: ['Calabrian Bergamot', 'Sunlit Orange Blossom', 'Petitgrain'],
+    heartNotes: ['Tunisian Neroli', 'White Freesia', 'Fresh Water Lily'],
+    baseNotes: ['Sunlit Golden Amber', 'Crystal White Musk', 'Virginian Cedarwood'],
+    defaultSize: '50ml',
+    variants: [
+      { size: '50ml', pricePKR: 2500, compareAtPKR: 3000, sku: 'BIF-AV-50' },
+      { size: '100ml', pricePKR: 4200, compareAtPKR: 4900, sku: 'BIF-AV-100' }
+    ],
+    image: '/products/aurevia.jpg',
+    gallery: ['/products/aurevia.jpg', '/products/box_packaging.jpg'],
+    rating: 4.8,
+    reviewsCount: 34,
+    isNew: true,
+    inStock: true,
+    accentColor: '#9E742C',
+    collectionId: 'fresh-collection',
+    gender: 'unisex',
+    category: 'perfume'
+  },
+
+  // 9. Dunhill Desire (Inspired Creation)
   {
     id: 'dunhill-desire',
     name: 'Dunhill Desire',
@@ -55,8 +295,8 @@ export const PRODUCTS: Product[] = [
     baseNotes: ['Madagascar Vanilla', 'Warm Musk', 'Golden Amber'],
     defaultSize: '50ml',
     variants: [
-      { size: '50ml', pricePKR: 3450, compareAtPKR: 4200, sku: 'BIF-DD-50' },
-      { size: '100ml', pricePKR: 5250, compareAtPKR: 6400, sku: 'BIF-DD-100' }
+      { size: '50ml', pricePKR: 2800, compareAtPKR: 3400, sku: 'BIF-DD-50' },
+      { size: '100ml', pricePKR: 4500, compareAtPKR: 5400, sku: 'BIF-DD-100' }
     ],
     image: '/products/dunhill_desire.jpg',
     gallery: ['/products/dunhill_desire.jpg', '/products/box_packaging.jpg', '/products/black_oud.jpg'],
@@ -71,7 +311,7 @@ export const PRODUCTS: Product[] = [
     impressionNote: 'Independent artisanal impression handcrafted by Bin Irfan Fragrances. Inspired by the olfactory style of classic red aromatics. Bin Irfan Fragrances is not affiliated with, endorsed by, or associated with third-party trademark holders.'
   },
 
-  // 3. Paradise (Featuring new crystal sapphire photography)
+  // 10. Paradise (Signature Fresh Aquatic)
   {
     id: 'paradise',
     name: 'Paradise',
@@ -83,15 +323,15 @@ export const PRODUCTS: Product[] = [
     description: 'Paradise captures the sensation of an untouched island paradise at sunrise. Clean, refreshing, and deeply revitalizing, this perfume marries glistening aquatic chords with soft white florals and an airy cashmere musk base that stays clean all day.',
     scentCharacter: 'Fresh, Uplifting, Dewy, Heavenly',
     bestFor: ['Summer Heat', 'Morning Gym', 'Weekend Brunches', 'Everyday Wear'],
-    longevity: '9 - 11 Hours',
+    longevity: '8 - 11 Hours',
     projection: 'Moderate & Radiating',
     topNotes: ['Sea Salt Breeze', 'Calabrian Lemon', 'Water Lily'],
     heartNotes: ['Dewy Lotus Flower', 'Jasmine Sambac', 'Peony'],
     baseNotes: ['White Cashmere Musk', 'Blonde Cedar', 'Clean Driftwood'],
     defaultSize: '50ml',
     variants: [
-      { size: '50ml', pricePKR: 3250, compareAtPKR: 3900, sku: 'BIF-PAR-50' },
-      { size: '100ml', pricePKR: 4950, compareAtPKR: 5800, sku: 'BIF-PAR-100' }
+      { size: '50ml', pricePKR: 2800, compareAtPKR: 3400, sku: 'BIF-PAR-50' },
+      { size: '100ml', pricePKR: 4500, compareAtPKR: 5400, sku: 'BIF-PAR-100' }
     ],
     image: '/products/paradise_sapphire.jpg',
     gallery: ['/products/paradise_sapphire.jpg', '/products/lifestyle_spritz.jpg', '/products/blue_night.jpg'],
@@ -106,7 +346,7 @@ export const PRODUCTS: Product[] = [
     category: 'perfume'
   },
 
-  // 4. Creed Aventus
+  // 11. Creed Aventus (Inspired Impression)
   {
     id: 'creed-aventus',
     name: 'Creed Aventus',
@@ -118,15 +358,15 @@ export const PRODUCTS: Product[] = [
     description: 'Bin Irfan’s artisanal mastery brings you this celebrated profile, crafted with high-percentage natural extracts. Featuring sparkling top notes of blackcurrant and bergamot transitioning into a smoky birch and dry oakmoss heart that leaves an unforgettable signature trail.',
     scentCharacter: 'Dominant, Sophisticated, Fruity-Smoky, Regal',
     bestFor: ['Executive Boardrooms', 'Black-Tie Events', 'Confidence Boost', 'All Seasons'],
-    longevity: '12 - 15 Hours',
+    longevity: '10 - 13 Hours',
     projection: 'Heavy & Authoritative',
     topNotes: ['Blackcurrant', 'Sparkling Bergamot', 'Crisp Apple', 'French Pineapple'],
     heartNotes: ['Smoked Birchwood', 'Moroccan Jasmine', 'Patchouli Leaves'],
     baseNotes: ['Oakmoss', 'Grey Ambergris', 'Spanish Musk', 'Vanilla Touch'],
     defaultSize: '50ml',
     variants: [
-      { size: '50ml', pricePKR: 3950, compareAtPKR: 4800, sku: 'BIF-AV-50' },
-      { size: '100ml', pricePKR: 6250, compareAtPKR: 7500, sku: 'BIF-AV-100' }
+      { size: '50ml', pricePKR: 3500, compareAtPKR: 4200, sku: 'BIF-AV-50' },
+      { size: '100ml', pricePKR: 5500, compareAtPKR: 6500, sku: 'BIF-AV-100' }
     ],
     image: '/products/creed_aventus.jpg',
     gallery: ['/products/creed_aventus.jpg', '/products/box_packaging.jpg', '/products/black_oud.jpg'],
@@ -142,7 +382,7 @@ export const PRODUCTS: Product[] = [
     impressionNote: 'Independent artisanal impression handcrafted by Bin Irfan Fragrances. Inspired by the chypre-fruity character of Creed Aventus. Bin Irfan Fragrances has no commercial affiliation with, authorization from, or endorsement by the original trademark owner.'
   },
 
-  // 5. Baccarat Rouge 540
+  // 12. Baccarat Rouge 540 (Inspired Impression)
   {
     id: 'baccarat-rouge-540',
     name: 'Baccarat Rouge 540',
@@ -154,15 +394,15 @@ export const PRODUCTS: Product[] = [
     description: 'An ethereal creation that floats around the wearer like a golden halo. Bin Irfan’s impression delivers the hypnotic sweetness of caramelized amberwood, Egyptian grandiflorum jasmine, and precious saffron, resulting in an intoxicating trail that turns heads endlessly.',
     scentCharacter: 'Ethereal, Luminous, Sweet Amber, Magnetic',
     bestFor: ['Luxury Soirees', 'Romantic Dinners', 'Special Occasions', 'All Seasons'],
-    longevity: '12 - 16 Hours',
+    longevity: '10 - 14 Hours',
     projection: 'Heavy & Luminous Sillage',
     topNotes: ['Saffron Blossom', 'Bitter Almond from Morocco', 'Blood Orange Zest'],
     heartNotes: ['Egyptian Jasmine Grandiflorum', 'Warm Cedarwood'],
     baseNotes: ['Ambergris Resin', 'Mineral Woods', 'Spun Sugar', 'Cashmere Musk'],
     defaultSize: '50ml',
     variants: [
-      { size: '50ml', pricePKR: 3950, compareAtPKR: 4800, sku: 'BIF-BR-50' },
-      { size: '100ml', pricePKR: 6250, compareAtPKR: 7500, sku: 'BIF-BR-100' }
+      { size: '50ml', pricePKR: 3500, compareAtPKR: 4200, sku: 'BIF-BR-50' },
+      { size: '100ml', pricePKR: 5500, compareAtPKR: 6500, sku: 'BIF-BR-100' }
     ],
     image: '/products/baccarat_rouge.jpg',
     gallery: ['/products/baccarat_rouge.jpg', '/products/lifestyle_spritz.jpg', '/products/box_packaging.jpg'],
@@ -178,7 +418,7 @@ export const PRODUCTS: Product[] = [
     impressionNote: 'Independent artisanal impression handcrafted by Bin Irfan Fragrances. Inspired by the amber-floral character of Baccarat Rouge 540. Not affiliated with, sponsored by, or endorsed by Maison Francis Kurkdjian.'
   },
 
-  // 6. Sauvage
+  // 13. Sauvage (Inspired Impression)
   {
     id: 'sauvage-dior',
     name: 'Sauvage',
@@ -190,15 +430,15 @@ export const PRODUCTS: Product[] = [
     description: 'The epitome of raw masculine allure. Begins with crisp, sun-drenched Calabrian bergamot infused with spicy Sichuan pepper, before giving way to a noble heart of lavender, geranium, and a powerful, magnetic ambroxan trail.',
     scentCharacter: 'Crisp, Spicy, Modern, Irresistible',
     bestFor: ['Daily Wear', 'Gym & Sports', 'Office Executive', 'Club & Nights Out'],
-    longevity: '11 - 14 Hours',
+    longevity: '10 - 12 Hours',
     projection: 'Heavy & Radiating',
     topNotes: ['Calabrian Bergamot', 'Spicy Sichuan Pepper', 'Reggio Mandarin'],
     heartNotes: ['Provence Lavender', 'Pink Pepper', 'Elemi Resin', 'Geranium'],
     baseNotes: ['Precious Ambroxan', 'Cedarwood', 'Labdanum', 'Vetiver'],
     defaultSize: '50ml',
     variants: [
-      { size: '50ml', pricePKR: 3450, compareAtPKR: 4200, sku: 'BIF-SV-50' },
-      { size: '100ml', pricePKR: 5250, compareAtPKR: 6400, sku: 'BIF-SV-100' }
+      { size: '50ml', pricePKR: 2800, compareAtPKR: 3400, sku: 'BIF-SV-50' },
+      { size: '100ml', pricePKR: 4500, compareAtPKR: 5400, sku: 'BIF-SV-100' }
     ],
     image: '/products/sauvage.jpg',
     gallery: ['/products/sauvage.jpg', '/products/box_packaging.jpg'],
@@ -213,7 +453,7 @@ export const PRODUCTS: Product[] = [
     impressionNote: 'Independent artisanal impression handcrafted by Bin Irfan Fragrances. Inspired by the fresh-spicy aromatic profile of Dior Sauvage. Not affiliated with, endorsed by, or sponsored by Parfums Christian Dior.'
   },
 
-  // 7. Tobacco Vanille
+  // 14. Tobacco Vanille (Inspired Impression)
   {
     id: 'tobacco-vanille',
     name: 'Tobacco Vanille',
@@ -225,15 +465,15 @@ export const PRODUCTS: Product[] = [
     description: 'Evoking the cozy grandeur of a private gentleman’s club in London. This decadent scent combines cured tobacco leaf with aromatic spices, rich cocoa, tonka bean, and velvety vanilla, drying down into sweet wood sap and dried fruit accords.',
     scentCharacter: 'Opulent, Warm, Decadent, Aristocratic',
     bestFor: ['Winter Nights', 'Formal Dinners', 'Chilly Evenings', 'Intimate Gatherings'],
-    longevity: '14 - 18 Hours',
+    longevity: '10 - 14 Hours',
     projection: 'Heavy & Enveloping',
     topNotes: ['Aromatic Tobacco Leaf', 'Spiced Cinnamon Bark', 'Star Anise'],
     heartNotes: ['Tonka Bean', 'Tobacco Blossom', 'Bourbon Vanilla', 'Rich Cacao'],
     baseNotes: ['Dried Sweet Fruit Accord', 'Sweet Wood Sap', 'Ambergris'],
     defaultSize: '50ml',
     variants: [
-      { size: '50ml', pricePKR: 3850, compareAtPKR: 4600, sku: 'BIF-TV-50' },
-      { size: '100ml', pricePKR: 5950, compareAtPKR: 7200, sku: 'BIF-TV-100' }
+      { size: '50ml', pricePKR: 3500, compareAtPKR: 4200, sku: 'BIF-TV-50' },
+      { size: '100ml', pricePKR: 5500, compareAtPKR: 6500, sku: 'BIF-TV-100' }
     ],
     image: '/products/tobacco_vanille.jpg',
     gallery: ['/products/tobacco_vanille.jpg', '/products/box_packaging.jpg'],
@@ -248,7 +488,7 @@ export const PRODUCTS: Product[] = [
     impressionNote: 'Independent artisanal impression handcrafted by Bin Irfan Fragrances. Inspired by the warm tobacco-vanilla profile of Tom Ford Tobacco Vanille. Bin Irfan Fragrances has no association, authorization, or affiliation with Tom Ford Beauty.'
   },
 
-  // 8. Blue Night
+  // 15. Blue Night
   {
     id: 'blue-night',
     name: 'Blue Night',
@@ -260,15 +500,15 @@ export const PRODUCTS: Product[] = [
     description: 'Blue Night evokes the silent elegance of an midnight sky over desert dunes. Opens with crystalline spearmint and pink pepper, deepening into smoky frankincense, dark cedarwood, and rich labdanum.',
     scentCharacter: 'Seductive, Cool-Smoky, Modern, Mysterious',
     bestFor: ['Night Out', 'Special Occasions', 'Dinner Dates', 'All Seasons'],
-    longevity: '11 - 13 Hours',
+    longevity: '9 - 12 Hours',
     projection: 'Strong & Alluring',
     topNotes: ['Frosted Peppermint', 'Grapefruit Zest', 'Pink Pepper'],
     heartNotes: ['Spicy Ginger', 'Nutmeg', 'Jasmine Flower'],
     baseNotes: ['Smoky Labdanum', 'Olibanum Incense', 'Cedarwood', 'Patchouli'],
     defaultSize: '50ml',
     variants: [
-      { size: '50ml', pricePKR: 3450, compareAtPKR: 4100, sku: 'BIF-BN-50' },
-      { size: '100ml', pricePKR: 5250, compareAtPKR: 6300, sku: 'BIF-BN-100' }
+      { size: '50ml', pricePKR: 2800, compareAtPKR: 3400, sku: 'BIF-BN-50' },
+      { size: '100ml', pricePKR: 4500, compareAtPKR: 5400, sku: 'BIF-BN-100' }
     ],
     image: '/products/blue_night.jpg',
     gallery: ['/products/blue_night.jpg', '/products/paradise_sapphire.jpg'],
@@ -282,7 +522,7 @@ export const PRODUCTS: Product[] = [
     category: 'perfume'
   },
 
-  // 9. Imperial Musk
+  // 16. Imperial Musk
   {
     id: 'imperial-musk',
     name: 'Imperial Musk',
@@ -294,15 +534,15 @@ export const PRODUCTS: Product[] = [
     description: 'Imperial Musk radiates cleanliness, luxury, and understated wealth. Designed around the purest crystalline white musk, softened by buttery Florentine orris root and creamy sandalwood, it creates a second-skin scent aura that smells impeccably refined.',
     scentCharacter: 'Clean, Powdery, Royal, Comforting',
     bestFor: ['Daily Signature', 'Religious Gatherings (Jummah & Eid)', 'Office Wear', 'All Day Freshness'],
-    longevity: '12 - 14 Hours',
+    longevity: '10 - 13 Hours',
     projection: 'Subtle yet Long-Lasting',
     topNotes: ['White Peach', 'Aldehydic Breeze', 'Bergamot'],
     heartNotes: ['Florentine Orris Root', 'Lily of the Valley', 'Cotton Flower'],
     baseNotes: ['Pure White Musk', 'Ambrette Seed', 'Creamy Sandalwood'],
     defaultSize: '50ml',
     variants: [
-      { size: '50ml', pricePKR: 3350, compareAtPKR: 4000, sku: 'BIF-IM-50' },
-      { size: '100ml', pricePKR: 5150, compareAtPKR: 6200, sku: 'BIF-IM-100' }
+      { size: '50ml', pricePKR: 2800, compareAtPKR: 3400, sku: 'BIF-IM-50' },
+      { size: '100ml', pricePKR: 4500, compareAtPKR: 5400, sku: 'BIF-IM-100' }
     ],
     image: '/products/imperial_musk.jpg',
     gallery: ['/products/imperial_musk.jpg', '/products/box_packaging.jpg'],
@@ -315,7 +555,7 @@ export const PRODUCTS: Product[] = [
     category: 'perfume'
   },
 
-  // 10. Velvet Rose
+  // 17. Velvet Rose (Inspired Impression)
   {
     id: 'velvet-rose',
     name: 'Velvet Rose',
@@ -327,15 +567,15 @@ export const PRODUCTS: Product[] = [
     description: 'Velvet Rose redefines the rose genre. Far from a simple garden flower, this is a nocturnal, gothic, decadent rose steeped in roasted sweet praline, warm spicy cloves, and smoldering agarwood. A feminine and unisex masterpiece that turns heads wherever you step.',
     scentCharacter: 'Hypnotic, Sweet-Spicy, Dark Floral, Magnetic',
     bestFor: ['Evening Parties', 'Weddings', 'Cooler Weather', 'Daring Connoisseurs'],
-    longevity: '13 - 17 Hours',
+    longevity: '10 - 14 Hours',
     projection: 'Heavy & Intoxicating',
     topNotes: ['Spicy Clove Bud', 'Bergamot Zest', 'Pink Pepper'],
     heartNotes: ['Damask Rose Absolute', 'Smoked Praline', 'Violet Petals'],
     baseNotes: ['Warm Agarwood (Oud)', 'Ambergris', 'Bourbon Vanilla', 'Sandalwood'],
     defaultSize: '50ml',
     variants: [
-      { size: '50ml', pricePKR: 3750, compareAtPKR: 4500, sku: 'BIF-VR-50' },
-      { size: '100ml', pricePKR: 5850, compareAtPKR: 6900, sku: 'BIF-VR-100' }
+      { size: '50ml', pricePKR: 3200, compareAtPKR: 3800, sku: 'BIF-VR-50' },
+      { size: '100ml', pricePKR: 5200, compareAtPKR: 6200, sku: 'BIF-VR-100' }
     ],
     image: '/products/velvet_rose.jpg',
     gallery: ['/products/velvet_rose.jpg', '/products/box_packaging.jpg'],
@@ -351,10 +591,10 @@ export const PRODUCTS: Product[] = [
   },
 
   // ----------------------------------------------------
-  // HIGH-CONVERTING BUNDLES & DISCOVERY SETS (Fumer Labs Inspired)
+  // HIGH-CONVERTING BUNDLES & DISCOVERY SETS
   // ----------------------------------------------------
 
-  // 11. The Royal Trio Bundle
+  // 18. The Royal Trio Bundle
   {
     id: 'royal-trio-bundle',
     name: 'The Royal Trio (Pack of 3 × 100ml)',
@@ -363,17 +603,17 @@ export const PRODUCTS: Product[] = [
     tagline: 'Three full-size 100ml flacons of Bin Irfan top masterpieces',
     fragranceFamily: 'Woody & Oud',
     shortDescription: 'The ultimate luxury collector pack. 3 full-size 100ml Extrait De Parfum flacons: Black Oud, Creed Aventus & Dunhill Desire in a presentation gift box.',
-    description: 'Curated for fragrance connoisseurs and discerning gift-givers, The Royal Trio gathers our three most requested signature flacons into an exquisite presentation box. Each 100ml bottle delivers 35% pure Extrait De Parfum concentration for all-day projection and luxury sillage.',
+    description: 'Curated for fragrance connoisseurs and discerning gift-givers, The Royal Trio gathers our three most requested signature flacons into an exquisite presentation box. Each 100ml bottle delivers pure Extrait De Parfum concentration for all-day projection and luxury sillage.',
     scentCharacter: 'Commanding, Versatile, Regal, Irresistible',
     bestFor: ['Gifting', 'Collector Rotation', 'Wedding Presents', 'Signature Year-Round Wardrobe'],
-    longevity: '14 - 18 Hours',
+    longevity: '12 - 14 Hours',
     projection: 'Heavy / Room Filler',
     topNotes: ['Assam Agarwood', 'French Pineapple', 'Red Apple & Saffron'],
     heartNotes: ['Turkish Rose', 'Smoked Birch', 'Patchouli & Teakwood'],
     baseNotes: ['Cambodian Oud', 'Oakmoss', 'Golden Amber & Vanilla'],
     defaultSize: '3 x 100ml',
     variants: [
-      { size: '3 x 100ml', pricePKR: 14850, compareAtPKR: 18500, sku: 'BIF-BUN-TRIO' }
+      { size: '3 x 100ml', pricePKR: 12500, compareAtPKR: 15500, sku: 'BIF-BUN-TRIO' }
     ],
     image: '/products/royal_trio_bundle.jpg',
     gallery: ['/products/royal_trio_bundle.jpg', '/products/box_packaging.jpg', '/products/lifestyle_spritz.jpg'],
@@ -388,11 +628,11 @@ export const PRODUCTS: Product[] = [
     category: 'bundle',
     bundleItems: ['Black Oud (100ml)', 'Creed Aventus (100ml)', 'Dunhill Desire (100ml)'],
     savingsPercentage: 20,
-    badge: 'Save Rs. 3,650 • Best Value',
-    impressionNote: 'Curated collector bundle of Bin Irfan handcrafted 35% Extrait flacons. Independent artisanal impressions.'
+    badge: 'Save Rs. 3,000 • Best Value',
+    impressionNote: 'Curated collector bundle of Bin Irfan handcrafted Extrait flacons. Independent artisanal impressions.'
   },
 
-  // 12. Explorer Discovery Kit
+  // 19. Explorer Discovery Kit
   {
     id: 'explorer-discovery-kit',
     name: 'Explorer Discovery Kit (5 × 10ml)',
@@ -401,17 +641,17 @@ export const PRODUCTS: Product[] = [
     tagline: '5 travel-ready atomizers in a luxury slide-drawer presentation box',
     fragranceFamily: 'Fresh & Citrus',
     shortDescription: 'Explore the art of scent before committing to a full flacon. 5 x 10ml deluxe spray atomizers nestled in a soft-blue & gold velvet drawer.',
-    description: 'Discover your signature scent with Bin Irfan Fragrances Explorer Kit. Featuring 5 x 10ml travel-size atomizers crafted with the identical 35% Extrait De Parfum concentration. Includes Black Oud, Paradise, Dunhill Desire, Creed Aventus, and Imperial Musk.',
+    description: 'Discover your signature scent with Bin Irfan Fragrances Explorer Kit. Featuring 5 x 10ml travel-size atomizers crafted with the identical Extrait De Parfum concentration. Includes Black Oud, Paradise, Dunhill Desire, Creed Aventus, and Imperial Musk.',
     scentCharacter: 'Discovery, Multi-faceted, Travel-Friendly, Sublime',
     bestFor: ['First Time Buyers', 'Travel & Pocket Carry', 'Luxury Gift', 'Scent Layering'],
-    longevity: '12 - 16 Hours',
+    longevity: '10 - 12 Hours',
     projection: 'All-Day Projection',
     topNotes: ['Crisp Bergamot', 'Sea Salt', 'Blackcurrant', 'Saffron'],
     heartNotes: ['Turkish Rose', 'Lotus Flower', 'Birchwood', 'Orris Root'],
     baseNotes: ['Oud Wood', 'Cashmere Musk', 'Amber Resin', 'Sandalwood'],
     defaultSize: '5 x 10ml',
     variants: [
-      { size: '5 x 10ml', pricePKR: 3450, compareAtPKR: 4500, sku: 'BIF-BUN-EXP5' }
+      { size: '5 x 10ml', pricePKR: 2800, compareAtPKR: 3500, sku: 'BIF-BUN-EXP5' }
     ],
     image: '/products/discovery_explorer_kit.jpg',
     gallery: ['/products/discovery_explorer_kit.jpg', '/products/paradise_sapphire.jpg', '/products/box_packaging.jpg'],
@@ -425,11 +665,11 @@ export const PRODUCTS: Product[] = [
     gender: 'unisex',
     category: 'discovery-set',
     bundleItems: ['Black Oud (10ml)', 'Paradise (10ml)', 'Dunhill Desire (10ml)', 'Creed Aventus (10ml)', 'Imperial Musk (10ml)'],
-    savingsPercentage: 23,
-    badge: 'Top Gift Pick • Save 23%'
+    savingsPercentage: 20,
+    badge: 'Top Gift Pick • Save 20%'
   },
 
-  // 13. Prestige His & Hers Duo
+  // 20. Prestige His & Hers Duo
   {
     id: 'prestige-his-hers-duo',
     name: 'Prestige His & Hers Duo (2 × 50ml)',
@@ -441,14 +681,14 @@ export const PRODUCTS: Product[] = [
     description: 'A masterfully paired luxury gift set for the sophisticated couple. Contains 1 x 50ml Black Oud (rich Assam agarwood, Turkish rose, and leather) and 1 x 50ml Baccarat Rouge 540 (luminous saffron, jasmine, and caramelized amberwood).',
     scentCharacter: 'Complementary, Luxurious, Sensual, Unforgettable',
     bestFor: ['Anniversary Gifts', 'Couples', 'Festive Celebrations', 'Special Moments'],
-    longevity: '14 - 18 Hours',
+    longevity: '10 - 14 Hours',
     projection: 'Heavy & Long Lasting',
     topNotes: ['Assam Agarwood', 'Blood Orange', 'Precious Saffron'],
     heartNotes: ['Turkish Rose', 'Egyptian Jasmine', 'Cedarwood'],
     baseNotes: ['Amber Resin', 'Spun Sugar', 'Cashmere Musk'],
     defaultSize: '2 x 50ml',
     variants: [
-      { size: '2 x 50ml', pricePKR: 6950, compareAtPKR: 8500, sku: 'BIF-BUN-HH2' }
+      { size: '2 x 50ml', pricePKR: 5800, compareAtPKR: 7000, sku: 'BIF-BUN-HH2' }
     ],
     image: '/products/prestige_couples_duo.jpg',
     gallery: ['/products/prestige_couples_duo.jpg', '/products/box_packaging.jpg'],
@@ -460,11 +700,11 @@ export const PRODUCTS: Product[] = [
     gender: 'unisex',
     category: 'bundle',
     bundleItems: ['Black Oud (50ml)', 'Baccarat Rouge 540 (50ml)'],
-    savingsPercentage: 18,
-    badge: 'Save Rs. 1,550 • Couples Choice'
+    savingsPercentage: 17,
+    badge: 'Save Rs. 1,200 • Couples Choice'
   },
 
-  // 14. Summer Fresh Aquatic Duo
+  // 21. Summer Fresh Aquatic Duo
   {
     id: 'summer-aquatic-duo',
     name: 'Summer Fresh Aquatic Duo (2 × 50ml)',
@@ -472,18 +712,18 @@ export const PRODUCTS: Product[] = [
     slug: 'summer-aquatic-duo',
     tagline: 'The ultimate cool, refreshing heatwave defense — Paradise & Blue Night',
     fragranceFamily: 'Fresh & Citrus',
-    shortDescription: 'Two ultra-fresh, sparkling aquatic extracts designed to beat the subcontinental heat with 10+ hour radiance.',
+    shortDescription: 'Two ultra-fresh, sparkling aquatic extracts designed to beat the subcontinental heat with all-day radiance.',
     description: 'Engineered specifically for warm days and humid evenings. This duo combines the oceanic sea salt and lotus blossom of Paradise with the frosted peppermint and smoked incense of Blue Night for all-day crisp elegance.',
     scentCharacter: 'Invigorating, Crisp, Oceanic, Uplifting',
     bestFor: ['Daily Summer Wear', 'Gym & Outdoors', 'Office Days', 'Weekend Getaways'],
-    longevity: '10 - 13 Hours',
+    longevity: '9 - 12 Hours',
     projection: 'Radiant & Energizing',
     topNotes: ['Sea Salt Breeze', 'Calabrian Lemon', 'Frosted Peppermint'],
     heartNotes: ['Dewy Lotus Flower', 'Jasmine', 'Pink Pepper'],
     baseNotes: ['White Cashmere Musk', 'Cedarwood', 'Clean Driftwood'],
     defaultSize: '2 x 50ml',
     variants: [
-      { size: '2 x 50ml', pricePKR: 5950, compareAtPKR: 7500, sku: 'BIF-BUN-SUM2' }
+      { size: '2 x 50ml', pricePKR: 5000, compareAtPKR: 6200, sku: 'BIF-BUN-SUM2' }
     ],
     image: '/products/summer_fresh_duo.jpg',
     gallery: ['/products/summer_fresh_duo.jpg', '/products/box_packaging.jpg'],
@@ -494,7 +734,7 @@ export const PRODUCTS: Product[] = [
     gender: 'unisex',
     category: 'bundle',
     bundleItems: ['Paradise (50ml)', 'Blue Night (50ml)'],
-    savingsPercentage: 20,
-    badge: 'Save Rs. 1,550 • Summer Special'
+    savingsPercentage: 19,
+    badge: 'Save Rs. 1,200 • Summer Special'
   }
 ];
