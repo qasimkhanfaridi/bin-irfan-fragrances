@@ -1,6 +1,122 @@
 import { Product } from '../types/product';
 
 export const PRODUCTS: Product[] = [
+  // WEEKLY DEAL 0: Signature Trio Deal (Invictus Victory + Erba Pura + Gucci Flora)
+  {
+    id: 'weekly-signature-trio-deal',
+    name: 'Weekly Signature Trio Deal (Pack of 3)',
+    arabicName: 'عرض الثلاثي الفاخر',
+    slug: 'weekly-signature-trio-deal',
+    tagline: 'Invictus Victory + Erba Pura + Gucci Flora — Save Rs. 900 to Rs. 1,800 this week!',
+    fragranceFamily: 'Oriental & Amber',
+    shortDescription: 'This week only: Get all 3 hit scents (Invictus Victory, Erba Pura & Gucci Flora) together! Rs. 4,500 for 3 × 50ml or Rs. 9,000 for 3 × 100ml.',
+    description: 'Take advantage of our Weekly Signature Trio Deal combining three of our most requested impressions: Invictus Victory (spicy lavender & vanilla power), Erba Pura (radiant citrus & white musk fruity radiance), and Gucci Flora (peony, osmanthus & sandalwood). Single 50ml is Rs. 1,800 (get all 3 for Rs. 4,500 — only Rs. 1,500 each!). Single 100ml is Rs. 3,600 (get all 3 for Rs. 9,000 — only Rs. 3,000 each!).',
+    scentCharacter: 'Versatile, Crowd-Pleasing, His & Hers Trio, High Value',
+    bestFor: ['Weekly Deal Lovers', 'His & Hers Combo', 'Gifting', 'Full Scent Wardrobe'],
+    longevity: '10 - 12 Hours (Extrait de Parfum)',
+    projection: 'Strong & Radiating',
+    topNotes: ['Calabrian Bergamot', 'Pink Peony', 'Lemon & Pink Pepper'],
+    heartNotes: ['Lavender & Incense', 'Mediterranean Fruits', 'Osmanthus & Rose'],
+    baseNotes: ['Madagascar Vanilla', 'White Musk', 'Sandalwood & Amber'],
+    defaultSize: '3 × 50ml',
+    variants: [
+      { size: '3 × 50ml', pricePKR: 4500, compareAtPKR: 5400, sku: 'BIF-WTD-50' },
+      { size: '3 × 100ml', pricePKR: 9000, compareAtPKR: 10800, sku: 'BIF-WTD-100' }
+    ],
+    image: '/products/weekly_trio_deal.jpg',
+    gallery: ['/products/weekly_trio_deal.jpg', '/products/invictus_victory.jpg', '/products/erba_pura.jpg', '/products/gucci_flora.jpg'],
+    rating: 4.9,
+    reviewsCount: 92,
+    isBestSeller: true,
+    isFeatured: true,
+    isNew: true,
+    inStock: true,
+    accentColor: '#1E3A5F',
+    collectionId: 'bundles-collection',
+    gender: 'unisex',
+    category: 'bundle',
+    bundleItems: ['Invictus Victory', 'Erba Pura', 'Gucci Flora'],
+    savingsPercentage: 17,
+    badge: 'Weekly Deal • Save Rs. 900+',
+    impressionNote: 'Weekly bundle deal of 3 independent artisanal impressions handcrafted by Bin Irfan Fragrances (Invictus Victory, Erba Pura, Gucci Flora styles).'
+  },
+
+  // WEEKLY ARTICLE 1: Invictus Victory
+  {
+    id: 'invictus-victory',
+    name: 'Invictus Victory',
+    arabicName: 'إنفيكتوس فيكتوري',
+    slug: 'invictus-victory',
+    tagline: 'Fresh lemon sharpness meets smoky incense & rich vanilla power',
+    fragranceFamily: 'Oriental & Amber',
+    shortDescription: 'A powerful contrast of crisp lemon and pink pepper over soothing lavender, smoked incense, vanilla, and tonka bean. Weekly Deal: Single 50ml Rs. 1,800 (3 for Rs. 4,500) | 100ml Rs. 3,600 (3 for Rs. 9,000).',
+    description: 'Invictus Victory delivers an intense showdown between crisp freshness and magnetic warmth. Opening with luminous lemon and spicy pink pepper, it builds into aromatic lavender and smoky incense before resting on a deep base of Madagascar vanilla, tonka bean, and warm amber.',
+    scentCharacter: 'Bold, Spicy-Amber, Masculine, Athletic Luxury',
+    bestFor: ['Night Out', 'Winter & Autumn', 'Gym to Dinner', 'Statement Confidence'],
+    longevity: '10 - 12 Hours (Extrait de Parfum)',
+    projection: 'Strong & Commanding',
+    topNotes: ['Crisp Lemon', 'Pink Pepper'],
+    heartNotes: ['Aromatic Lavender', 'Smoky Incense'],
+    baseNotes: ['Vanilla Bean', 'Tonka Bean', 'Warm Amber'],
+    defaultSize: '50ml',
+    variants: [
+      { size: '50ml', pricePKR: 1800, compareAtPKR: 2200, sku: 'BIF-IV-50' },
+      { size: '100ml', pricePKR: 3600, compareAtPKR: 4200, sku: 'BIF-IV-100' }
+    ],
+    image: '/products/invictus_victory.jpg',
+    gallery: ['/products/invictus_victory.jpg', '/products/weekly_trio_deal.jpg', '/products/box_packaging.jpg'],
+    rating: 4.9,
+    reviewsCount: 58,
+    isBestSeller: true,
+    isFeatured: true,
+    isNew: true,
+    inStock: true,
+    accentColor: '#1E293B',
+    collectionId: 'signature-collection',
+    gender: 'men',
+    category: 'perfume',
+    badge: 'Weekly Deal • Rs. 1,800',
+    impressionNote: 'Independent artisanal impression handcrafted by Bin Irfan Fragrances. Inspired by the sweet-spicy ambery style of Invictus Victory. Bin Irfan Fragrances is not affiliated with, endorsed by, or associated with third-party trademark holders.'
+  },
+
+  // WEEKLY ARTICLE 2: Erba Pura
+  {
+    id: 'erba-pura',
+    name: 'Erba Pura',
+    arabicName: 'إيربا بورا',
+    slug: 'erba-pura',
+    tagline: 'Radiant Mediterranean citrus, velvety fruits & sunlit white musk',
+    fragranceFamily: 'Fresh & Citrus',
+    shortDescription: 'A euphoric burst of Sicilian orange, Calabrian bergamot, and Mediterranean fruits layered over luminous white musk and vanilla. Weekly Deal: Single 50ml Rs. 1,800 (3 for Rs. 4,500) | 100ml Rs. 3,600 (3 for Rs. 9,000).',
+    description: 'Erba Pura is pure joy in a bottle — bright, Mediterranean, and unmistakably room-filling. Crisp Sicilian citrus and lush basket fruits glow over clean velvety white musk, Madagascar vanilla, and warm amber for an uplifting unisex trail.',
+    scentCharacter: 'Fruity, Vibrant, Long-Lasting, Head-Turning',
+    bestFor: ['Sunny Days', 'Weddings & Events', 'Unisex Compliments', 'All Seasons'],
+    longevity: '10 - 14 Hours (Extrait de Parfum)',
+    projection: 'Heavy & Radiant',
+    topNotes: ['Sicilian Orange', 'Calabrian Bergamot', 'Fresh Lemon'],
+    heartNotes: ['Mediterranean Basket Fruits', 'Velvet Peach'],
+    baseNotes: ['Pure White Musk', 'Madagascar Vanilla', 'Golden Amber'],
+    defaultSize: '50ml',
+    variants: [
+      { size: '50ml', pricePKR: 1800, compareAtPKR: 2200, sku: 'BIF-EP-50' },
+      { size: '100ml', pricePKR: 3600, compareAtPKR: 4200, sku: 'BIF-EP-100' }
+    ],
+    image: '/products/erba_pura.jpg',
+    gallery: ['/products/erba_pura.jpg', '/products/weekly_trio_deal.jpg', '/products/box_packaging.jpg'],
+    rating: 4.9,
+    reviewsCount: 74,
+    isBestSeller: true,
+    isFeatured: true,
+    isNew: true,
+    inStock: true,
+    accentColor: '#0E7490',
+    collectionId: 'fresh-collection',
+    gender: 'unisex',
+    category: 'perfume',
+    badge: 'Weekly Deal • Rs. 1,800',
+    impressionNote: 'Independent artisanal impression handcrafted by Bin Irfan Fragrances. Inspired by the bright fruity-musk character of Erba Pura. Bin Irfan Fragrances is not affiliated with, endorsed by, or associated with third-party trademark holders.'
+  },
+
   // 1. Black Oud (Verified Physical Atelier Creation)
   {
     id: 'black-oud',
@@ -53,13 +169,13 @@ export const PRODUCTS: Product[] = [
     topNotes: ['Pink Peony', 'Fresh Citrus', 'Mandarin Orange'],
     heartNotes: ['Sweet Osmanthus', 'Rose Petals'],
     baseNotes: ['Sandalwood', 'Patchouli', 'Pink Pepper'],
-    defaultSize: '50ml Perfume',
+    defaultSize: '50ml',
     variants: [
-      { size: '12ml Attar', pricePKR: 1200, compareAtPKR: 1500, sku: 'BIF-GF-12A' },
-      { size: '50ml Perfume', pricePKR: 2500, compareAtPKR: 3000, sku: 'BIF-GF-50' }
+      { size: '50ml', pricePKR: 1800, compareAtPKR: 2200, sku: 'BIF-GF-50' },
+      { size: '100ml', pricePKR: 3600, compareAtPKR: 4200, sku: 'BIF-GF-100' }
     ],
     image: '/products/gucci_flora.jpg',
-    gallery: ['/products/gucci_flora.jpg', '/products/velzora.jpg', '/products/box_packaging.jpg'],
+    gallery: ['/products/gucci_flora.jpg', '/products/weekly_trio_deal.jpg', '/products/velzora.jpg'],
     rating: 4.9,
     reviewsCount: 64,
     isBestSeller: true,
@@ -70,7 +186,7 @@ export const PRODUCTS: Product[] = [
     collectionId: 'luxury-collection',
     gender: 'women',
     category: 'perfume',
-    badge: '12ml Attar & 50ml Perfume',
+    badge: 'Weekly Deal • Rs. 1,800',
     impressionNote: 'Independent artisanal impression handcrafted by Bin Irfan Fragrances. Inspired by the classic floral character of Gucci Flora. Bin Irfan Fragrances is not affiliated with, endorsed by, or associated with third-party trademark holders.'
   },
 

@@ -15,8 +15,8 @@ export const AnnouncementBar: React.FC = () => {
         <div className="flex items-center gap-2 overflow-hidden text-[10px] sm:text-xs truncate">
           <span className="flex items-center gap-1.5 font-medium tracking-wide truncate">
             <Sparkles className="w-3.5 h-3.5 text-brand-gold flex-shrink-0" />
-            <span className="hidden sm:inline truncate">⚡ Same-Day Express Delivery in Rawalpindi &amp; Islamabad • Advance Payment Only • Free Shipping over Rs. 5,000</span>
-            <span className="sm:hidden truncate">⚡ Same-Day Delivery (Rwp / Isb) • Advance Payment</span>
+            <span className="hidden sm:inline truncate">🔥 Weekly Deal: Invictus Victory, Erba Pura &amp; Gucci Flora — 50ml Rs. 1,800 | All 3 (50ml) Rs. 4,500 • Free Shipping over Rs. 5,000</span>
+            <span className="sm:hidden truncate">🔥 Weekly Trio: 3×50ml Rs. 4,500 | 3×100ml Rs. 9,000</span>
           </span>
           <span className="hidden lg:inline-block text-white/40">•</span>
           <span className="hidden lg:flex items-center gap-1 text-brand-blue-light text-[11px]">

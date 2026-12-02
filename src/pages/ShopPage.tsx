@@ -1,5 +1,6 @@
 import React, { useEffect } from 'react';
 import { ShopCatalogue } from '../components/shop/ShopCatalogue';
+import { WeeklyTrioDealSection } from '../components/home/WeeklyTrioDealSection';
 import { SEOHead } from '../components/common/SEOHead';
 
 export const ShopPage: React.FC = () => {
@@ -9,7 +10,7 @@ export const ShopPage: React.FC = () => {
   }, []);
 
   return (
-    <div className="min-h-screen py-4 sm:py-8">
+    <div className="min-h-screen py-2 sm:py-4">
       <SEOHead
         title="Shop All Luxury Fragrances & Extrait De Parfum"
         description="Browse the complete Bin Irfan Fragrances collection. Handcrafted 35% concentration Extrait de Parfum flacons with Same-Day Delivery in Rawalpindi & Islamabad on 100% Advance Payment."
@@ -17,10 +18,12 @@ export const ShopPage: React.FC = () => {
         canonicalPath="/shop"
       />
       
+      <WeeklyTrioDealSection />
+
       <ShopCatalogue
         showHeading={true}
         title="Artisanal Fragrance Collection"
-        subtitle="Explore our collection of pure 35% Extrait De Parfum formulations, verified atelier creations, and curated gift bundles."
+        subtitle="Explore our collection of pure 35% Extrait De Parfum formulations, weekly trio deals, physical atelier creations, and gift bundles."
         badgeText="The Complete Catalogue"
       />
     </div>
