@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { PRODUCTS } from '../src/data/products';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const distDir = path.join(__dirname, '..', 'dist');
@@ -80,11 +81,14 @@ for (const pSlug of productDirs) {
   if (!html.includes('shippingDetails') && !html.includes('OfferShippingDetails')) {
     throw new Error(`FAIL: Missing shippingDetails in product/${pSlug}`);
   }
-  if (!html.includes('"@type": "Review"') && !html.includes('"@type":"Review"')) {
-    throw new Error(`FAIL: Missing Review schema in product/${pSlug}`);
-  }
-  if (!html.includes('aggregateRating') && !html.includes('AggregateRating')) {
-    throw new Error(`FAIL: Missing aggregateRating in product/${pSlug}`);
+  // Products with no reviews yet must not carry rating markup; reviewed ones must.
+  const reviewed = (PRODUCTS.find(p => p.slug === pSlug)?.reviewsCount ?? 0) > 0;
+  const hasReview = html.includes('"@type": "Review"') || html.includes('"@type":"Review"');
+  const hasRating = html.includes('aggregateRating') || html.includes('AggregateRating');
+  if (reviewed && !hasReview) throw new Error(`FAIL: Missing Review schema in product/${pSlug}`);
+  if (reviewed && !hasRating) throw new Error(`FAIL: Missing aggregateRating in product/${pSlug}`);
+  if (!reviewed && (hasReview || hasRating)) {
+    throw new Error(`FAIL: product/${pSlug} has no reviews but carries rating markup`);
   }
   if (!html.includes(`<link rel="canonical" href="https://www.binirfanfragrances.com/product/${pSlug}"`)) {
     throw new Error(`FAIL: Missing canonical link in product/${pSlug}`);

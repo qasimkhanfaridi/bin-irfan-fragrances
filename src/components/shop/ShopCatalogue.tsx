@@ -135,7 +135,7 @@ export const ShopCatalogue: React.FC<ShopCatalogueProps> = ({
       <div className="flex flex-wrap items-center justify-between gap-3 mb-6 pb-4 border-b border-brand-blue-soft">
         
         {/* Filter Pills with Horizontal Scroll on Mobile */}
-        <div className="flex items-center gap-2 overflow-x-auto no-scrollbar py-1 w-full lg:w-auto">
+        <div className="flex items-center gap-2 overflow-x-auto no-scrollbar fade-right py-1 w-full lg:w-auto">
           {/* All Products */}
           <button
             onClick={() => { setSelectedGender('All'); setSelectedCategory('All'); setSelectedCollection('All'); setMaxPrice(null); }}
@@ -249,7 +249,7 @@ export const ShopCatalogue: React.FC<ShopCatalogueProps> = ({
         </div>
 
         {/* Desktop Quick Family Chips */}
-        <div className="hidden md:flex items-center gap-1.5 overflow-x-auto max-w-xl pb-1">
+        <div className="hidden md:flex items-center gap-1.5 overflow-x-auto no-scrollbar fade-right max-w-xl pb-1">
           {families.slice(0, 5).map(f => (
             <button
               key={f}

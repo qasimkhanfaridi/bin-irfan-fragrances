@@ -43,6 +43,16 @@ export const WeeklyTrioDealSection: React.FC = () => {
             
             {/* Left: Visual Trio Preview Grid of the 3 Deal Articles */}
             <div className="lg:col-span-6 space-y-4">
+              <Link
+                to={`/product/${trioBundle.slug}`}
+                className="hidden lg:block rounded-2xl overflow-hidden border border-slate-200 bg-white hover:border-brand-gold transition-colors"
+              >
+                <img
+                  src={trioBundle.image}
+                  alt="Invictus Victory, Erba Pura and Gucci Flora bottles"
+                  className="w-full aspect-[16/10] object-cover object-[center_78%]"
+                />
+              </Link>
               <div className="grid grid-cols-3 gap-2.5 sm:gap-4">
                 {dealArticles.map((item) => (
                   <Link
@@ -57,7 +67,7 @@ export const WeeklyTrioDealSection: React.FC = () => {
                         className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
                       />
                     </div>
-                    <h3 className="font-serif text-[11px] sm:text-xs font-bold text-brand-blue-deep line-clamp-1">
+                    <h3 className="font-serif text-[11px] sm:text-xs font-bold text-brand-blue-deep leading-tight line-clamp-2 min-h-[2.5em] flex items-center">
                       {item.name}
                     </h3>
                     <span className="text-[10px] sm:text-[11px] text-slate-500 font-medium mt-0.5">
@@ -67,7 +77,7 @@ export const WeeklyTrioDealSection: React.FC = () => {
                 ))}
               </div>
               <p className="text-[11px] sm:text-xs text-slate-500 text-center">
-                Tap any fragrance above to inspect full notes &amp; details, or grab all 3 in the bundle deal on the right.
+                Tap a bottle to see its notes, or grab all 3 in the bundle deal.
               </p>
             </div>
 
@@ -87,24 +97,24 @@ export const WeeklyTrioDealSection: React.FC = () => {
               </div>
 
               {/* Clean Single vs Bundle Comparison Boxes */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2 gap-3.5">
                 
                 {/* Option 1: 50ml Trio Deal */}
                 <div className="rounded-2xl border-2 border-brand-blue-dark/20 bg-brand-blue-soft/40 p-4 flex flex-col justify-between space-y-3">
                   <div>
                     <div className="flex items-center justify-between">
-                      <span className="text-[11px] font-bold uppercase tracking-wider text-brand-blue-dark">
+                      <span className="text-[11px] font-bold uppercase tracking-wider text-brand-blue-dark whitespace-nowrap">
                         50ml Trio Pack
                       </span>
-                      <span className="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-bold">
+                      <span className="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-bold whitespace-nowrap">
                         Save Rs. 900
                       </span>
                     </div>
-                    <div className="mt-1.5 flex items-baseline gap-2">
-                      <span className="font-serif text-2xl font-bold text-brand-blue-deep">
+                    <div className="mt-1.5 flex flex-wrap items-baseline gap-x-2">
+                      <span className="font-serif text-2xl font-bold text-brand-blue-deep whitespace-nowrap">
                         {formatPrice(4500)}
                       </span>
-                      <span className="text-xs text-slate-400 line-through">
+                      <span className="text-xs text-slate-400 line-through whitespace-nowrap">
                         {formatPrice(5400)}
                       </span>
                     </div>
@@ -125,7 +135,7 @@ export const WeeklyTrioDealSection: React.FC = () => {
                     className="w-full py-2.5 px-3 rounded-xl bg-brand-blue-dark hover:bg-brand-blue-navy text-white text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-1.5 transition-all shadow-xs"
                   >
                     <ShoppingBag className="w-3.5 h-3.5 text-brand-gold" />
-                    <span>Add 3×50ml Deal</span>
+                    <span className="whitespace-nowrap">Add 3×50ml Deal</span>
                   </button>
                 </div>
 
@@ -133,18 +143,18 @@ export const WeeklyTrioDealSection: React.FC = () => {
                 <div className="rounded-2xl border-2 border-brand-gold/60 bg-brand-gold-light/30 p-4 flex flex-col justify-between space-y-3">
                   <div>
                     <div className="flex items-center justify-between">
-                      <span className="text-[11px] font-bold uppercase tracking-wider text-brand-gold-dark">
+                      <span className="text-[11px] font-bold uppercase tracking-wider text-brand-gold-dark whitespace-nowrap">
                         100ml Trio Pack
                       </span>
-                      <span className="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-bold">
+                      <span className="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-bold whitespace-nowrap">
                         Save Rs. 1,800
                       </span>
                     </div>
-                    <div className="mt-1.5 flex items-baseline gap-2">
-                      <span className="font-serif text-2xl font-bold text-brand-blue-deep">
+                    <div className="mt-1.5 flex flex-wrap items-baseline gap-x-2">
+                      <span className="font-serif text-2xl font-bold text-brand-blue-deep whitespace-nowrap">
                         {formatPrice(9000)}
                       </span>
-                      <span className="text-xs text-slate-400 line-through">
+                      <span className="text-xs text-slate-400 line-through whitespace-nowrap">
                         {formatPrice(10800)}
                       </span>
                     </div>
@@ -165,7 +175,7 @@ export const WeeklyTrioDealSection: React.FC = () => {
                     className="w-full py-2.5 px-3 rounded-xl bg-brand-blue-deep hover:bg-slate-900 text-white text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-1.5 transition-all shadow-xs border border-brand-gold/40"
                   >
                     <ShoppingBag className="w-3.5 h-3.5 text-brand-gold" />
-                    <span>Add 3×100ml Deal</span>
+                    <span className="whitespace-nowrap">Add 3×100ml Deal</span>
                   </button>
                 </div>
 

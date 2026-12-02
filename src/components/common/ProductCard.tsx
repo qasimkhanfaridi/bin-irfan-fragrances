@@ -18,6 +18,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
 
   const selectedVariant = product.variants.find(v => v.size === selectedSize) || product.variants[0];
   const isWishlisted = isInWishlist(product.id);
+  const isBundle = product.category === 'bundle' && !!product.bundleItems?.length;
 
   // Show at most one clean primary badge to keep the bottle presentation uncluttered
   const primaryBadge = product.badge
@@ -87,13 +88,15 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
             {/* Fragrance Family & Rating */}
             <div className="flex items-center justify-between gap-1 mb-1 text-xs">
               <span className="text-brand-gold-dark font-bold tracking-wider uppercase text-[9px] sm:text-[10px] truncate max-w-[105px] xs:max-w-none">
-                {product.fragranceFamily}
+                {isBundle ? `Bundle · ${product.bundleItems!.length} scents` : product.fragranceFamily}
               </span>
-              <div className="flex items-center gap-1 text-amber-500 text-[10px] sm:text-[11px] shrink-0">
-                <Star className="w-3 h-3 fill-current" />
-                <span className="font-bold text-slate-800">{product.rating}</span>
-                <span className="text-slate-400 hidden xs:inline">({product.reviewsCount})</span>
-              </div>
+              {product.reviewsCount > 0 && (
+                <div className="flex items-center gap-1 text-amber-500 text-[10px] sm:text-[11px] shrink-0">
+                  <Star className="w-3 h-3 fill-current" />
+                  <span className="font-bold text-slate-800">{product.rating}</span>
+                  <span className="text-slate-400 hidden xs:inline">({product.reviewsCount})</span>
+                </div>
+              )}
             </div>
 
             {/* Product Title */}
@@ -105,7 +108,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
 
             {/* Short notes preview */}
             <p className="text-[11px] sm:text-xs text-slate-500 line-clamp-1 mt-0.5 font-normal">
-              {product.topNotes.slice(0, 2).join(' • ')}
+              {isBundle ? product.bundleItems!.join(' • ') : product.topNotes.slice(0, 2).join(' • ')}
             </p>
           </div>
 

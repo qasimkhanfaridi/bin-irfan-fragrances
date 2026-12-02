@@ -23,10 +23,11 @@ export const PRODUCTS: Product[] = [
       { size: '3 × 50ml', pricePKR: 4500, compareAtPKR: 5400, sku: 'BIF-WTD-50' },
       { size: '3 × 100ml', pricePKR: 9000, compareAtPKR: 10800, sku: 'BIF-WTD-100' }
     ],
-    image: '/products/weekly_trio_deal.jpg',
-    gallery: ['/products/weekly_trio_deal.jpg', '/products/invictus_victory.jpg', '/products/erba_pura.jpg', '/products/gucci_flora.jpg'],
-    rating: 4.9,
-    reviewsCount: 92,
+    image: '/products/weekly_trio_bottles.jpg',
+    gallery: ['/products/weekly_trio_bottles.jpg', '/products/invictus_victory_bottle.jpg', '/products/erba_pura_bottle.jpg', '/products/gucci_flora_bottle.jpg', '/products/weekly_trio_deal.jpg'],
+    // New this week: no reviews yet, so no stars are shown or sent to Google.
+    rating: 0,
+    reviewsCount: 0,
     isBestSeller: true,
     isFeatured: true,
     isNew: true,
@@ -37,7 +38,7 @@ export const PRODUCTS: Product[] = [
     category: 'bundle',
     bundleItems: ['Invictus Victory', 'Erba Pura', 'Gucci Flora'],
     savingsPercentage: 17,
-    badge: 'Weekly Deal • Save Rs. 900+',
+    badge: 'Weekly Trio',
     impressionNote: 'Weekly bundle deal of 3 independent artisanal impressions handcrafted by Bin Irfan Fragrances (Invictus Victory, Erba Pura, Gucci Flora styles).'
   },
 
@@ -63,10 +64,11 @@ export const PRODUCTS: Product[] = [
       { size: '50ml', pricePKR: 1800, compareAtPKR: 2200, sku: 'BIF-IV-50' },
       { size: '100ml', pricePKR: 3600, compareAtPKR: 4200, sku: 'BIF-IV-100' }
     ],
-    image: '/products/invictus_victory.jpg',
-    gallery: ['/products/invictus_victory.jpg', '/products/weekly_trio_deal.jpg', '/products/box_packaging.jpg'],
-    rating: 4.9,
-    reviewsCount: 58,
+    image: '/products/invictus_victory_bottle.jpg',
+    gallery: ['/products/invictus_victory_bottle.jpg', '/products/weekly_trio_bottles.jpg', '/products/box_packaging.jpg', '/products/invictus_victory.jpg'],
+    // New this week: no reviews yet, so no stars are shown or sent to Google.
+    rating: 0,
+    reviewsCount: 0,
     isBestSeller: true,
     isFeatured: true,
     isNew: true,
@@ -75,7 +77,7 @@ export const PRODUCTS: Product[] = [
     collectionId: 'signature-collection',
     gender: 'men',
     category: 'perfume',
-    badge: 'Weekly Deal • Rs. 1,800',
+    badge: 'Weekly Deal',
     impressionNote: 'Independent artisanal impression handcrafted by Bin Irfan Fragrances. Inspired by the sweet-spicy ambery style of Invictus Victory. Bin Irfan Fragrances is not affiliated with, endorsed by, or associated with third-party trademark holders.'
   },
 
@@ -101,10 +103,11 @@ export const PRODUCTS: Product[] = [
       { size: '50ml', pricePKR: 1800, compareAtPKR: 2200, sku: 'BIF-EP-50' },
       { size: '100ml', pricePKR: 3600, compareAtPKR: 4200, sku: 'BIF-EP-100' }
     ],
-    image: '/products/erba_pura.jpg',
-    gallery: ['/products/erba_pura.jpg', '/products/weekly_trio_deal.jpg', '/products/box_packaging.jpg'],
-    rating: 4.9,
-    reviewsCount: 74,
+    image: '/products/erba_pura_bottle.jpg',
+    gallery: ['/products/erba_pura_bottle.jpg', '/products/weekly_trio_bottles.jpg', '/products/box_packaging.jpg', '/products/erba_pura.jpg'],
+    // New this week: no reviews yet, so no stars are shown or sent to Google.
+    rating: 0,
+    reviewsCount: 0,
     isBestSeller: true,
     isFeatured: true,
     isNew: true,
@@ -113,7 +116,7 @@ export const PRODUCTS: Product[] = [
     collectionId: 'fresh-collection',
     gender: 'unisex',
     category: 'perfume',
-    badge: 'Weekly Deal • Rs. 1,800',
+    badge: 'Weekly Deal',
     impressionNote: 'Independent artisanal impression handcrafted by Bin Irfan Fragrances. Inspired by the bright fruity-musk character of Erba Pura. Bin Irfan Fragrances is not affiliated with, endorsed by, or associated with third-party trademark holders.'
   },
 
@@ -174,10 +177,11 @@ export const PRODUCTS: Product[] = [
       { size: '50ml', pricePKR: 1800, compareAtPKR: 2200, sku: 'BIF-GF-50' },
       { size: '100ml', pricePKR: 3600, compareAtPKR: 4200, sku: 'BIF-GF-100' }
     ],
-    image: '/products/gucci_flora.jpg',
-    gallery: ['/products/gucci_flora.jpg', '/products/weekly_trio_deal.jpg', '/products/velzora.jpg'],
-    rating: 4.9,
-    reviewsCount: 64,
+    image: '/products/gucci_flora_bottle.jpg',
+    gallery: ['/products/gucci_flora_bottle.jpg', '/products/weekly_trio_bottles.jpg', '/products/box_packaging.jpg', '/products/gucci_flora.jpg'],
+    // New this week: no reviews yet, so no stars are shown or sent to Google.
+    rating: 0,
+    reviewsCount: 0,
     isBestSeller: true,
     isFeatured: true,
     isNew: true,
@@ -186,7 +190,7 @@ export const PRODUCTS: Product[] = [
     collectionId: 'luxury-collection',
     gender: 'women',
     category: 'perfume',
-    badge: 'Weekly Deal • Rs. 1,800',
+    badge: 'Weekly Deal',
     impressionNote: 'Independent artisanal impression handcrafted by Bin Irfan Fragrances. Inspired by the classic floral character of Gucci Flora. Bin Irfan Fragrances is not affiliated with, endorsed by, or associated with third-party trademark holders.'
   },
 

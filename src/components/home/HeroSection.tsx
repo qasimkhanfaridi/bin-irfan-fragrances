@@ -25,7 +25,7 @@ export const HeroSection: React.FC = () => {
           <div className="lg:col-span-7 space-y-5 sm:space-y-6 text-center lg:text-left">
             
             {/* Pill Tag */}
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-brand-blue-light text-brand-blue-dark text-xs font-semibold tracking-wider uppercase shadow-xs">
+            <div className="hidden sm:inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-brand-blue-light text-brand-blue-dark text-xs font-semibold tracking-wider uppercase shadow-xs">
               <Sparkles className="w-3.5 h-3.5 text-brand-gold" />
               <span>Bin Irfan Fragrances • Rawalpindi Studio</span>
             </div>
@@ -41,7 +41,8 @@ export const HeroSection: React.FC = () => {
 
             {/* Supporting Text */}
             <p className="text-sm sm:text-base lg:text-lg text-brand-slate/85 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-normal">
-              Distinctive artisanal perfumes and pure 12ml attars handcrafted in Rawalpindi. High-potency 35% Extrait De Parfum formulations crafted for bright clarity, enduring sillage, and all-Pakistan delivery.
+              Distinctive artisanal perfumes and pure 12ml attars handcrafted in Rawalpindi.
+              <span className="hidden sm:inline"> High-potency 35% Extrait De Parfum formulations crafted for bright clarity, enduring sillage, and all-Pakistan delivery.</span>
             </p>
 
             {/* CTAs */}
@@ -60,12 +61,12 @@ export const HeroSection: React.FC = () => {
                 className="w-full sm:w-auto px-6 py-3.5 sm:px-7 sm:py-4 rounded-xl bg-white hover:bg-brand-blue-soft border border-brand-blue-medium/40 hover:border-brand-blue text-brand-blue-dark font-bold text-xs uppercase tracking-widest transition-all shadow-xs flex items-center justify-center gap-2"
               >
                 <Gift className="w-4 h-4 text-brand-gold" />
-                <span>EXPLORE BUNDLES (SAVE 25%)</span>
+                <span>EXPLORE BUNDLES (SAVE UP TO 20%)</span>
               </Link>
             </div>
 
             {/* Trust Badges */}
-            <div className="pt-4 border-t border-brand-blue-soft grid grid-cols-2 sm:flex sm:flex-wrap items-center justify-center lg:justify-start gap-2 sm:gap-6 text-[11px] sm:text-xs text-brand-slate/85 font-medium">
+            <div className="pt-4 border-t border-brand-blue-soft grid grid-cols-2 xl:grid-cols-4 items-center justify-items-start gap-2 sm:gap-x-6 sm:gap-y-2.5 max-w-md sm:max-w-none mx-auto lg:mx-0 text-[11px] sm:text-xs text-brand-slate/85 font-medium">
               <div className="flex items-center gap-1.5 p-2 sm:p-0 bg-white/70 sm:bg-transparent rounded-xl border border-brand-blue-soft sm:border-0 shadow-xs sm:shadow-none">
                 <Award className="w-3.5 h-3.5 text-brand-gold shrink-0" />
                 <span>35% Pure Extrait</span>

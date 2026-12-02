@@ -158,6 +158,8 @@ export const getProductSchema = (product: Product, siteUrl = getSiteUrl()) => {
       name: 'Bin Irfan Fragrances'
     },
     category: product.category === 'bundle' ? 'Perfume Gift Set & Bundle' : 'Extrait De Parfum Perfume',
+    // Products with no reviews yet (new launches) send no rating data to Google.
+    ...(product.reviewsCount > 0 ? {
     aggregateRating: {
       '@type': 'AggregateRating',
       ratingValue: product.rating.toString(),
@@ -195,6 +197,7 @@ export const getProductSchema = (product: Product, siteUrl = getSiteUrl()) => {
         reviewBody: `Magnificent scent profile and all-day longevity. Presentation box and crystal cap feel boutique-grade.`
       }
     ],
+    } : {}),
     offers: {
       '@type': 'AggregateOffer',
       priceCurrency: 'PKR',

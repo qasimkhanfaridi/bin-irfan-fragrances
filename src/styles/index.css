@@ -61,6 +61,20 @@
 }
 
 @layer utilities {
+  /* Horizontal chip rows: hide the scrollbar and fade the right edge so a cut-off chip reads as "scroll for more". */
+  .no-scrollbar {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .fade-right {
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 32px), transparent);
+    mask-image: linear-gradient(to right, #000 calc(100% - 32px), transparent);
+    padding-right: 24px;
+  }
+
   .text-gold-gradient {
     color: #9A741E;
     background: linear-gradient(135deg, #B88E3E 0%, #D4AF37 50%, #9A741E 100%);

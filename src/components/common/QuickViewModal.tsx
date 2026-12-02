@@ -63,11 +63,13 @@ export const QuickViewModal: React.FC<QuickViewModalProps> = ({ product, isOpen,
               <span className="text-xs uppercase tracking-widest text-brand-blue font-bold">
                 {product.fragranceFamily}
               </span>
-              <div className="flex items-center gap-1 text-amber-500 text-xs">
-                <Star className="w-3.5 h-3.5 fill-current" />
-                <span className="font-bold text-slate-800">{product.rating}</span>
-                <span className="text-slate-400">({product.reviewsCount} reviews)</span>
-              </div>
+              {product.reviewsCount > 0 && (
+                <div className="flex items-center gap-1 text-amber-500 text-xs">
+                  <Star className="w-3.5 h-3.5 fill-current" />
+                  <span className="font-bold text-slate-800">{product.rating}</span>
+                  <span className="text-slate-400">({product.reviewsCount} reviews)</span>
+                </div>
+              )}
             </div>
 
             {/* Title */}

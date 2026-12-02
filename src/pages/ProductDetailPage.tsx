@@ -232,15 +232,17 @@ const ProductDetailView: React.FC<{ product: Product }> = ({ product }) => {
                   </span>
                 )}
               </div>
-              <div className="flex items-center gap-1.5 text-amber-500 text-xs">
-                <div className="flex">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="w-3.5 h-3.5 fill-current" />
-                  ))}
+              {product.reviewsCount > 0 && (
+                <div className="flex items-center gap-1.5 text-amber-500 text-xs">
+                  <div className="flex">
+                    {[...Array(5)].map((_, i) => (
+                      <Star key={i} className="w-3.5 h-3.5 fill-current" />
+                    ))}
+                  </div>
+                  <span className="font-bold text-brand-slate-900">{product.rating}</span>
+                  <span className="text-brand-slate-400">({product.reviewsCount})</span>
                 </div>
-                <span className="font-bold text-brand-slate-900">{product.rating}</span>
-                <span className="text-brand-slate-400">({product.reviewsCount})</span>
-              </div>
+              )}
             </div>
 
             <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-brand-slate-900 leading-tight">
@@ -493,16 +495,22 @@ const ProductDetailView: React.FC<{ product: Product }> = ({ product }) => {
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-4">
-            <div className="flex items-center gap-2">
-              <div className="flex items-center gap-1 text-amber-400">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="w-4 h-4 fill-current" />
-                ))}
+            {product.reviewsCount > 0 ? (
+              <div className="flex items-center gap-2">
+                <div className="flex items-center gap-1 text-amber-400">
+                  {[...Array(5)].map((_, i) => (
+                    <Star key={i} className="w-4 h-4 fill-current" />
+                  ))}
+                </div>
+                <span className="text-sm font-bold text-brand-slate-900">
+                  {product.rating} / 5.0 ({product.reviewsCount + userReviews.length} reviews)
+                </span>
               </div>
-              <span className="text-sm font-bold text-brand-slate-900">
-                {product.rating} / 5.0 ({product.reviewsCount + userReviews.length} reviews)
+            ) : (
+              <span className="text-sm text-brand-slate-500">
+                {userReviews.length > 0 ? `${userReviews.length} review${userReviews.length > 1 ? 's' : ''}` : 'New this week: be the first to review'}
               </span>
-            </div>
+            )}
 
             <button
               onClick={() => setIsReviewModalOpen(true)}
