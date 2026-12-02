@@ -36,7 +36,45 @@ export const PRODUCTS: Product[] = [
     category: 'perfume'
   },
 
-  // 2. Green Oud (Verified Physical Atelier Creation)
+  // 2. Gucci Flora (Artisanal Impression Floral Classic - 12ml Attar & 50ml Perfume)
+  {
+    id: 'gucci-flora',
+    name: 'Gucci Flora',
+    arabicName: 'غوتشي فلورا',
+    slug: 'gucci-flora',
+    tagline: 'Radiant peony petals, fresh mandarin & warm sandalwood grace',
+    fragranceFamily: 'Floral Oriental',
+    shortDescription: 'A luminous bouquet of fresh pink peony, sweet osmanthus, and velvet roses balanced by warm sandalwood and pink pepper. Available in 12ml Attar & 50ml Perfume.',
+    description: 'Crafted by Bin Irfan Fragrances for lovers of vibrant, uplifting floral elegance. Opens with sparkling mandarin orange, crisp citrus, and blooming pink peony petals before settling into a sensual heart of osmanthus and rose over silky sandalwood, patchouli, and pink pepper.',
+    scentCharacter: 'Radiant, Feminine, Fresh-Floral, Elegant',
+    bestFor: ['Daytime Elegance', 'Spring & Summer', 'Bridal & Festive Gifts', 'Daily Signature'],
+    longevity: '10 - 12 Hours (Extrait / Pure Attar)',
+    projection: 'Radiant & Long Lasting',
+    topNotes: ['Pink Peony', 'Fresh Citrus', 'Mandarin Orange'],
+    heartNotes: ['Sweet Osmanthus', 'Rose Petals'],
+    baseNotes: ['Sandalwood', 'Patchouli', 'Pink Pepper'],
+    defaultSize: '50ml Perfume',
+    variants: [
+      { size: '12ml Attar', pricePKR: 1200, compareAtPKR: 1500, sku: 'BIF-GF-12A' },
+      { size: '50ml Perfume', pricePKR: 2500, compareAtPKR: 3000, sku: 'BIF-GF-50' }
+    ],
+    image: '/products/gucci_flora.jpg',
+    gallery: ['/products/gucci_flora.jpg', '/products/velzora.jpg', '/products/box_packaging.jpg'],
+    rating: 4.9,
+    reviewsCount: 64,
+    isBestSeller: true,
+    isFeatured: true,
+    isNew: true,
+    inStock: true,
+    accentColor: '#BE185D',
+    collectionId: 'luxury-collection',
+    gender: 'women',
+    category: 'perfume',
+    badge: '12ml Attar & 50ml Perfume',
+    impressionNote: 'Independent artisanal impression handcrafted by Bin Irfan Fragrances. Inspired by the classic floral character of Gucci Flora. Bin Irfan Fragrances is not affiliated with, endorsed by, or associated with third-party trademark holders.'
+  },
+
+  // 3. Green Oud (Verified Physical Atelier Creation)
   {
     id: 'green-oud',
     name: 'Green Oud',

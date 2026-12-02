@@ -125,11 +125,11 @@ const ProductDetailView: React.FC<{ product: Product }> = ({ product }) => {
         
         {/* Left Column: Image Gallery */}
         <div className="lg:col-span-6 space-y-4">
-          <div className="relative aspect-square w-full rounded-3xl overflow-hidden bg-white border border-brand-slate-200 shadow-luxury group">
+          <div className="relative aspect-square w-full rounded-3xl overflow-hidden bg-gradient-to-b from-[#FAFBFD] to-[#F3F6FA] border border-brand-slate-200 shadow-luxury group flex items-center justify-center p-2 sm:p-4">
             <img
               src={selectedImage}
               alt={product.name}
-              className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+              className="w-full h-full object-contain transition-transform duration-700 group-hover:scale-105"
             />
 
             {/* Badges Overlay */}
@@ -174,18 +174,6 @@ const ProductDetailView: React.FC<{ product: Product }> = ({ product }) => {
               >
                 <Heart className={`w-4 h-4 ${isWishlisted ? 'fill-current text-rose-600' : ''}`} />
               </button>
-            </div>
-
-            {/* Official Brand Medallion Atelier Seal */}
-            <div className="absolute bottom-4 right-4 z-10 pointer-events-none opacity-90 group-hover:opacity-100 transition-opacity flex items-center gap-2 bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-full border border-brand-gold/60 shadow-md">
-              <img
-                src="/brand/logo_medallion.png"
-                alt="Official Bin Irfan Medallion"
-                className="w-5 h-5 rounded-full object-cover"
-              />
-              <span className="text-[10px] font-serif font-bold text-slate-900 tracking-wider">
-                BIN IRFAN FRAGRANCES
-              </span>
             </div>
           </div>
 

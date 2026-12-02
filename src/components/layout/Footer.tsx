@@ -24,11 +24,11 @@ export const Footer: React.FC = () => {
           {/* Col 1: Brand & Logo */}
           <div className="lg:col-span-2 space-y-5">
             <div className="flex items-center gap-4">
-              <div className="w-14 h-14 rounded-full overflow-hidden border-2 border-brand-gold shadow-md flex-shrink-0 bg-white p-0.5">
+              <div className="w-16 h-16 rounded-2xl overflow-hidden border-2 border-brand-gold shadow-md flex-shrink-0 bg-[#0F2035]">
                 <img
                   src="/brand/logo.jpg"
                   alt="Official Bin Irfan Fragrances Logo"
-                  className="w-full h-full object-cover rounded-full"
+                  className="w-full h-full object-contain"
                 />
               </div>
               <div>

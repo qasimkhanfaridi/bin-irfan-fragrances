@@ -5,12 +5,12 @@ export const BrandStatement: React.FC = () => {
     <section className="py-20 sm:py-28 relative overflow-hidden bg-gradient-to-b from-brand-blue-soft/60 via-white to-brand-blue-soft/40 border-y border-brand-blue-soft">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center space-y-6">
         
-        {/* Brand Medallion Seal */}
-        <div className="w-16 h-16 sm:w-20 sm:h-20 mx-auto rounded-full overflow-hidden border-2 border-brand-gold shadow-md bg-white p-0.5">
+        {/* Brand Crest Seal */}
+        <div className="w-24 h-24 sm:w-28 sm:h-28 mx-auto rounded-2xl overflow-hidden border-2 border-brand-gold shadow-md bg-[#0F2035]">
           <img
             src="/brand/logo.jpg"
             alt="Bin Irfan Fragrances Official Seal"
-            className="w-full h-full object-cover rounded-full"
+            className="w-full h-full object-contain"
           />
         </div>
 

@@ -61,13 +61,13 @@ export const Navbar: React.FC = () => {
                 <Menu className="w-5 h-5 sm:w-6 sm:h-6" />
               </button>
 
-              {/* Official Brand Logo Medallion & Name */}
+              {/* Official Brand Logo Crest & Name */}
               <Link to="/" className="flex items-center gap-2.5 sm:gap-3 group flex-shrink-0">
-                <div className="relative w-10 h-10 sm:w-11 sm:h-11 rounded-full overflow-hidden border-2 border-brand-gold shadow-sm flex-shrink-0 bg-white">
+                <div className="relative w-11 h-11 sm:w-12 sm:h-12 rounded-xl overflow-hidden border border-brand-gold shadow-sm flex-shrink-0 bg-[#0F2035]">
                   <img
                     src="/brand/logo.jpg"
                     alt="Official Bin Irfan Fragrances Logo"
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
                   />
                 </div>
                 <div className="flex flex-col">

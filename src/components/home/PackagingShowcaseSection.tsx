@@ -151,24 +151,27 @@ export const PackagingShowcaseSection: React.FC = () => {
                 {/* Gold Top Flacon Accent */}
                 <div className="w-20 h-3.5 bg-gradient-to-r from-amber-300 via-amber-400 to-amber-300 rounded-t-lg -mt-10 border border-amber-400 shadow-sm" />
 
-                {/* View 2: Bottle Front Label */}
+                {/* View 2: Bottle Front Label (Clean Name-Only Label + Side Logo Placement) */}
                 {activeView === 'bottle-front' && (
-                  <div className="w-full my-auto space-y-6">
-                    <div className="w-20 h-20 mx-auto rounded-full overflow-hidden border-2 border-brand-gold shadow-md bg-white">
-                      <img src="/brand/logo.jpg" alt="Official Logo" className="w-full h-full object-cover" />
+                  <div className="w-full my-auto relative space-y-6">
+                    {/* Official Brand Logo placed neatly on the Top-Left Side */}
+                    <div className="flex items-start justify-start">
+                      <img
+                        src="/brand/logo-light.jpg"
+                        alt="Bin Irfan Fragrances"
+                        className="h-14 w-auto object-contain rounded-lg border border-slate-100 p-1 bg-white shadow-xs"
+                      />
                     </div>
-                    <div className="space-y-1.5">
-                      <span className="text-xs uppercase tracking-[0.3em] text-brand-blue font-bold">
-                        BIN IRFAN FRAGRANCE
-                      </span>
-                      <h4 className="font-serif text-3xl font-bold tracking-wider text-brand-blue-deep uppercase">
+                    <div className="mx-auto max-w-[230px] rounded-xl border-2 border-brand-gold/70 bg-gradient-to-b from-white to-[#FAF7EF] py-8 px-5 shadow-md space-y-2">
+                      <h4 className="font-serif text-2xl sm:text-3xl font-bold tracking-wider text-brand-blue-deep uppercase">
                         {product.name}
                       </h4>
-                      <p className="text-xs uppercase tracking-[0.25em] text-slate-500 font-semibold">
+                      <div className="w-12 h-[1.5px] bg-brand-gold mx-auto" />
+                      <p className="text-[11px] uppercase tracking-[0.25em] text-slate-600 font-semibold">
                         EXTRAIT DE PARFUM
                       </p>
                     </div>
-                    <div className="pt-4 border-t border-brand-blue-soft inline-block">
+                    <div className="pt-2 inline-block">
                       <span className="text-xs uppercase tracking-[0.2em] text-brand-blue-dark font-bold">
                         50 ML • 1.7 FL. OZ. (35% OIL)
                       </span>
@@ -178,11 +181,12 @@ export const PackagingShowcaseSection: React.FC = () => {
 
                 {/* View 3: Outer Box Front */}
                 {activeView === 'box-front' && (
-                  <div className="w-full my-auto space-y-6 bg-brand-blue-soft/50 p-8 rounded-2xl border border-brand-blue-soft">
-                    <div className="w-20 h-20 mx-auto rounded-full overflow-hidden border-2 border-brand-gold shadow-md bg-white">
-                      <img src="/brand/logo.jpg" alt="Official Logo" className="w-full h-full object-cover" />
+                  <div className="w-full my-auto space-y-5 bg-brand-blue-soft/50 p-6 sm:p-8 rounded-2xl border border-brand-blue-soft">
+                    <div className="flex items-center justify-between border-b border-brand-blue-soft pb-3">
+                      <img src="/brand/logo-light.jpg" alt="Bin Irfan Fragrances" className="h-12 w-auto object-contain rounded-lg bg-white p-1 border border-slate-100" />
+                      <span className="text-[10px] font-bold uppercase tracking-widest text-brand-gold-dark">Luxury Edition</span>
                     </div>
-                    <div className="space-y-1.5">
+                    <div className="space-y-1.5 py-4">
                       <h4 className="font-serif text-2xl font-bold tracking-widest text-brand-blue-deep uppercase">
                         {product.name}
                       </h4>

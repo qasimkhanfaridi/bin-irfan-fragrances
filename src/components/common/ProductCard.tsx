@@ -19,34 +19,28 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
   const selectedVariant = product.variants.find(v => v.size === selectedSize) || product.variants[0];
   const isWishlisted = isInWishlist(product.id);
 
+  // Show at most one clean primary badge to keep the bottle presentation uncluttered
+  const primaryBadge = product.badge
+    ? product.badge
+    : product.isBestSeller
+    ? 'Best Seller'
+    : product.isNew
+    ? 'New Arrival'
+    : null;
+
   return (
     <>
-      <div className="group relative flex flex-col bg-white rounded-2xl sm:rounded-3xl border border-brand-blue-soft hover:border-brand-blue/50 overflow-hidden transition-all duration-500 shadow-luxury-card hover:shadow-luxury-hover">
+      <div className="group relative flex flex-col bg-white rounded-2xl border border-slate-200/80 hover:border-brand-gold/60 overflow-hidden transition-all duration-300 shadow-[0_2px_14px_rgba(15,32,53,0.04)] hover:shadow-[0_14px_30px_rgba(15,32,53,0.10)]">
         
-        {/* Top Badges */}
-        <div className="absolute top-2 left-2 sm:top-3 sm:left-3 z-10 flex flex-col gap-1 pointer-events-none max-w-[calc(100%-48px)]">
-          {product.badge && (
-            <span className="px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full text-[9px] sm:text-[10px] font-bold uppercase tracking-wider bg-brand-blue-dark text-white shadow-xs flex items-center gap-1 truncate">
+        {/* Single Clean Top-Left Badge */}
+        {primaryBadge && (
+          <div className="absolute top-2.5 left-2.5 z-10 pointer-events-none max-w-[calc(100%-52px)]">
+            <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[9px] sm:text-[10px] font-bold uppercase tracking-wider bg-brand-blue-deep/90 backdrop-blur-sm text-white shadow-xs truncate">
               <Sparkles className="w-2.5 h-2.5 text-brand-gold shrink-0" />
-              <span className="truncate">{product.badge}</span>
+              <span className="truncate">{primaryBadge}</span>
             </span>
-          )}
-          {!product.badge && product.isBestSeller && (
-            <span className="px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full text-[9px] sm:text-[10px] font-bold uppercase tracking-wider bg-brand-blue-dark text-white shadow-xs flex items-center gap-1">
-              <Sparkles className="w-2.5 h-2.5 text-brand-gold shrink-0" /> Best Seller
-            </span>
-          )}
-          {product.isNew && (
-            <span className="px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full text-[9px] sm:text-[10px] font-bold uppercase tracking-wider bg-brand-blue-soft text-brand-blue-dark border border-brand-blue-light font-semibold">
-              New Arrival
-            </span>
-          )}
-          {product.gender && (
-            <span className="px-1.5 py-0.5 rounded-full text-[8px] sm:text-[9px] font-bold uppercase tracking-wider bg-white/90 backdrop-blur-sm text-slate-700 border border-slate-200 w-fit">
-              {product.gender}
-            </span>
-          )}
-        </div>
+          </div>
+        )}
 
         {/* Wishlist Button */}
         <button
@@ -55,61 +49,44 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
             toggleWishlist(product.id);
           }}
           aria-label="Toggle Wishlist"
-          className={`absolute top-2 right-2 sm:top-3 sm:right-3 z-10 w-8 h-8 sm:w-9 sm:h-9 rounded-full flex items-center justify-center transition-all ${
+          className={`absolute top-2.5 right-2.5 z-10 w-8 h-8 rounded-full flex items-center justify-center transition-all ${
             isWishlisted
               ? 'bg-brand-blue-dark text-white shadow-xs'
-              : 'bg-white/90 backdrop-blur-sm text-slate-600 hover:text-brand-blue-dark hover:bg-brand-blue-soft border border-brand-blue-soft shadow-xs'
+              : 'bg-white/95 text-slate-500 hover:text-brand-blue-dark border border-slate-200/80 shadow-xs'
           }`}
         >
-          <Heart className={`w-3.5 h-3.5 sm:w-4 sm:h-4 ${isWishlisted ? 'fill-current text-white' : ''}`} />
+          <Heart className={`w-3.5 h-3.5 ${isWishlisted ? 'fill-current text-white' : ''}`} />
         </button>
 
-        {/* Image Container with Hover Quick Actions */}
-        <div className="relative w-full aspect-square bg-brand-blue-soft/30 overflow-hidden flex items-center justify-center">
-          <Link to={`/product/${product.slug}`} className="w-full h-full block">
+        {/* Clean Bright Studio Image Container */}
+        <div className="relative w-full aspect-square bg-gradient-to-b from-[#FAFBFD] to-[#F3F6FA] overflow-hidden flex items-center justify-center border-b border-slate-100">
+          <Link to={`/product/${product.slug}`} className="w-full h-full flex items-center justify-center p-2.5 sm:p-4">
             <img
               src={product.image}
-              alt={product.name}
-              className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-106"
+              alt={`${product.name} - Bin Irfan Fragrances`}
+              className="w-full h-full object-contain transition-transform duration-500 ease-out group-hover:scale-105 drop-shadow-[0_8px_16px_rgba(15,32,53,0.08)]"
               loading="lazy"
             />
           </Link>
 
-          {/* Official Brand Medallion Seal Badge (Desktop/Tablet) */}
-          <div className="absolute top-3 right-14 z-10 pointer-events-none opacity-85 group-hover:opacity-100 transition-opacity hidden sm:block">
-            <img
-              src="/brand/logo_medallion.png"
-              alt="Bin Irfan Authentic Medallion"
-              className="w-7 h-7 drop-shadow-md rounded-full bg-white/40 backdrop-blur-xs p-0.5 border border-brand-gold/70"
-            />
-          </div>
-
-          {/* Quick View Overlay Bar (md+) */}
-          <div className="hidden md:flex absolute inset-x-3 bottom-3 opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0 gap-2">
+          {/* Subtle Quick View Pill on Desktop Hover */}
+          <div className="hidden md:flex absolute inset-x-3 bottom-3 opacity-0 group-hover:opacity-100 transition-all duration-300 translate-y-1.5 group-hover:translate-y-0 gap-2">
             <button
               onClick={() => setIsQuickViewOpen(true)}
-              className="flex-1 py-2 px-3 rounded-xl bg-white/95 backdrop-blur-md border border-brand-blue-light hover:border-brand-blue text-brand-blue-dark text-xs font-semibold flex items-center justify-center gap-1.5 shadow-sm hover:bg-white transition-all"
+              className="flex-1 py-2 px-3 rounded-xl bg-white/95 backdrop-blur-md border border-slate-200 hover:border-brand-blue text-brand-blue-deep text-xs font-semibold flex items-center justify-center gap-1.5 shadow-sm hover:bg-white transition-all"
             >
               <Eye className="w-3.5 h-3.5" />
               <span>Quick View</span>
-            </button>
-            <button
-              onClick={() => addToCart(product, selectedSize, 1)}
-              className="py-2 px-3 rounded-xl bg-brand-blue-dark hover:bg-brand-blue-navy text-white text-xs font-semibold flex items-center justify-center gap-1.5 shadow-xs transition-all"
-              title="Add to Cart"
-            >
-              <ShoppingBag className="w-3.5 h-3.5" />
-              <span>Add</span>
             </button>
           </div>
         </div>
 
         {/* Card Body */}
-        <div className="p-3 sm:p-5 flex flex-col flex-grow justify-between bg-white">
+        <div className="p-3 sm:p-4 flex flex-col flex-grow justify-between bg-white">
           <div>
             {/* Fragrance Family & Rating */}
             <div className="flex items-center justify-between gap-1 mb-1 text-xs">
-              <span className="text-brand-blue font-bold tracking-wider uppercase text-[9px] sm:text-[11px] truncate max-w-[95px] xs:max-w-none">
+              <span className="text-brand-gold-dark font-bold tracking-wider uppercase text-[9px] sm:text-[10px] truncate max-w-[105px] xs:max-w-none">
                 {product.fragranceFamily}
               </span>
               <div className="flex items-center gap-1 text-amber-500 text-[10px] sm:text-[11px] shrink-0">
@@ -121,19 +98,19 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
 
             {/* Product Title */}
             <Link to={`/product/${product.slug}`} className="block group-hover:text-brand-blue transition-colors">
-              <h3 className="font-serif text-sm sm:text-base font-bold text-brand-blue-deep leading-tight line-clamp-1">
+              <h3 className="font-serif text-sm sm:text-base font-bold text-brand-blue-deep leading-snug line-clamp-1">
                 {product.name}
               </h3>
             </Link>
 
             {/* Short notes preview */}
-            <p className="text-[11px] sm:text-xs text-slate-500 line-clamp-1 mt-0.5 sm:mt-1 font-normal">
+            <p className="text-[11px] sm:text-xs text-slate-500 line-clamp-1 mt-0.5 font-normal">
               {product.topNotes.slice(0, 2).join(' • ')}
             </p>
           </div>
 
           {/* Size Selector & Price */}
-          <div className="mt-2.5 sm:mt-4 pt-2 sm:pt-3 border-t border-brand-blue-soft">
+          <div className="mt-3 pt-2.5 border-t border-slate-100">
             <div className="flex flex-col xs:flex-row xs:items-center justify-between gap-1.5 mb-2.5">
               {/* Size Pills */}
               <div className="flex items-center gap-1">
@@ -145,7 +122,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
                     className={`px-2 py-0.5 sm:px-2.5 sm:py-1 text-[9px] sm:text-[10px] font-bold rounded-lg border transition-all ${
                       selectedSize === v.size
                         ? 'bg-brand-blue-dark text-white border-brand-blue-dark shadow-xs'
-                        : 'bg-brand-blue-soft text-slate-700 border-brand-blue-soft hover:border-brand-blue-light'
+                        : 'bg-slate-50 text-slate-700 border-slate-200 hover:border-brand-blue-light'
                     }`}
                   >
                     {v.size}
@@ -154,12 +131,12 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
               </div>
 
               {/* Price */}
-              <div className="xs:text-right">
+              <div className="xs:text-right flex xs:flex-col items-baseline xs:items-end gap-1.5 xs:gap-0">
                 <span className="font-serif text-sm sm:text-base font-bold text-brand-blue-deep whitespace-nowrap">
                   {formatPrice(selectedVariant.pricePKR)}
                 </span>
                 {selectedVariant.compareAtPKR && (
-                  <span className="block text-[10px] sm:text-[11px] text-slate-400 line-through">
+                  <span className="text-[10px] sm:text-[11px] text-slate-400 line-through">
                     {formatPrice(selectedVariant.compareAtPKR)}
                   </span>
                 )}
@@ -169,7 +146,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
             {/* Primary Action Button */}
             <button
               onClick={() => addToCart(product, selectedSize, 1)}
-              className="w-full py-2 sm:py-2.5 px-3 sm:px-4 rounded-xl bg-brand-blue-dark hover:bg-brand-blue-navy text-white text-[11px] sm:text-xs font-bold tracking-wider uppercase transition-all duration-300 flex items-center justify-center gap-1.5 sm:gap-2 shadow-xs group-hover:shadow-soft-blue"
+              className="w-full py-2 sm:py-2.5 px-3 sm:px-4 rounded-xl bg-brand-blue-dark hover:bg-brand-blue-navy text-white text-[11px] sm:text-xs font-bold tracking-wider uppercase transition-all duration-300 flex items-center justify-center gap-1.5 sm:gap-2 shadow-xs"
             >
               <ShoppingBag className="w-3.5 h-3.5 text-brand-gold shrink-0" />
               <span>Add to Bag</span>
