@@ -1,122 +1,152 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Sparkles, ArrowDown, ShieldCheck, Award, Gift, CheckCircle2, Zap } from 'lucide-react';
+import { ArrowRight, ArrowDown } from 'lucide-react';
 import { PRODUCTS } from '../../data/products';
+import { useCart } from '../../context/CartContext';
 
+/**
+ * Home hero: midnight-navy stage with champagne-gold accents.
+ * Mobile: the bottle photograph comes first so the first screen is the product,
+ * then headline, two actions and a three-figure proof row.
+ * Laptop: split layout, text left, lit photograph right with the weekly deal card
+ * floating over its edge.
+ */
 export const HeroSection: React.FC = () => {
+  const { formatPrice } = useCart();
+  const trio = PRODUCTS.find(p => p.id === 'weekly-signature-trio-deal');
+  const trio50 = trio?.variants.find(v => v.size === '3 × 50ml') ?? trio?.variants[0];
+
   const scrollToCatalogue = (e: React.MouseEvent) => {
     e.preventDefault();
-    const el = document.getElementById('shop-catalogue');
-    if (el) {
-      el.scrollIntoView({ behavior: 'smooth' });
-    }
+    document.getElementById('shop-catalogue')?.scrollIntoView({ behavior: 'smooth' });
   };
 
+  const stats = [
+    { value: '35%', label: 'Extrait strength' },
+    { value: '10–14h', label: 'Longevity' },
+    { value: 'Same day', label: 'Rawalpindi & ISB' },
+  ];
+
   return (
-    <section className="relative min-h-[68vh] sm:min-h-[76vh] flex items-center justify-center overflow-hidden py-10 sm:py-16 bg-gradient-to-b from-brand-blue-soft/70 via-white to-brand-blue-soft/30 border-b border-brand-blue-soft">
-      {/* Background soft ambient radial tints */}
-      <div className="absolute -top-32 -left-32 w-[550px] h-[550px] rounded-full bg-brand-blue-light/50 filter blur-[120px] pointer-events-none" />
-      <div className="absolute -bottom-32 -right-32 w-[600px] h-[600px] rounded-full bg-brand-blue-ice/60 filter blur-[130px] pointer-events-none" />
-      
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
-          
-          {/* Left Hero Text Content */}
-          <div className="lg:col-span-7 space-y-5 sm:space-y-6 text-center lg:text-left">
-            
-            {/* Pill Tag */}
-            <div className="hidden sm:inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-brand-blue-light text-brand-blue-dark text-xs font-semibold tracking-wider uppercase shadow-xs">
-              <Sparkles className="w-3.5 h-3.5 text-brand-gold" />
-              <span>Bin Irfan Fragrances • Rawalpindi Studio</span>
-            </div>
+    <section
+      aria-label="Bin Irfan Fragrances"
+      className="relative overflow-hidden bg-brand-blue-deep text-white"
+    >
+      {/* Ambient light: warm gold bloom behind the bottles, cool navy depth on the left */}
+      <div aria-hidden className="pointer-events-none absolute inset-0">
+        <div className="absolute -top-40 right-[-10%] w-[620px] h-[620px] rounded-full bg-brand-gold/25 blur-[140px]" />
+        <div className="absolute bottom-[-30%] left-[-15%] w-[640px] h-[640px] rounded-full bg-brand-blue-500/25 blur-[150px]" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(255,255,255,0.06),transparent_60%)]" />
+        <div className="absolute bottom-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-brand-gold/60 to-transparent" />
+      </div>
 
-            {/* Main Headline */}
-            <h1 className="font-serif text-3xl sm:text-5xl xl:text-6xl font-bold tracking-tight text-brand-blue-deep leading-[1.15]">
-              <span className="block text-xl sm:text-2xl xl:text-3xl font-sans font-bold text-brand-gold uppercase tracking-wider mb-2">
-                Fragrance Beyond the Ordinary
-              </span>
-              A Scent That <br />
-              <span className="text-blue-gradient">Defines You.</span>
-            </h1>
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-10 sm:pt-10 sm:pb-14 lg:py-0 lg:min-h-[min(calc(100vh-112px),760px)] grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-7 lg:gap-12 items-center">
 
-            {/* Supporting Text */}
-            <p className="text-sm sm:text-base lg:text-lg text-brand-slate/85 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-normal">
-              Distinctive artisanal perfumes and pure 12ml attars handcrafted in Rawalpindi.
-              <span className="hidden sm:inline"> High-potency 35% Extrait De Parfum formulations crafted for bright clarity, enduring sillage, and all-Pakistan delivery.</span>
-            </p>
-
-            {/* CTAs */}
-            <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 pt-2">
-              <a
-                href="#shop-catalogue"
-                onClick={scrollToCatalogue}
-                className="w-full sm:w-auto px-6 py-3.5 sm:px-8 sm:py-4 rounded-xl bg-brand-blue-dark hover:bg-brand-blue-navy text-white font-bold text-xs uppercase tracking-widest transition-all shadow-soft-blue flex items-center justify-center gap-2 group cursor-pointer"
-              >
-                <span>SHOP ALL {PRODUCTS.length} FRAGRANCES</span>
-                <ArrowDown className="w-4 h-4 group-hover:translate-y-1 transition-transform" />
-              </a>
-
-              <Link
-                to="/perfume-gift-sets"
-                className="w-full sm:w-auto px-6 py-3.5 sm:px-7 sm:py-4 rounded-xl bg-white hover:bg-brand-blue-soft border border-brand-blue-medium/40 hover:border-brand-blue text-brand-blue-dark font-bold text-xs uppercase tracking-widest transition-all shadow-xs flex items-center justify-center gap-2"
-              >
-                <Gift className="w-4 h-4 text-brand-gold" />
-                <span>EXPLORE BUNDLES (SAVE UP TO 20%)</span>
-              </Link>
-            </div>
-
-            {/* Trust Badges */}
-            <div className="pt-4 border-t border-brand-blue-soft grid grid-cols-2 xl:grid-cols-4 items-center justify-items-start gap-2 sm:gap-x-6 sm:gap-y-2.5 max-w-md sm:max-w-none mx-auto lg:mx-0 text-[11px] sm:text-xs text-brand-slate/85 font-medium">
-              <div className="flex items-center gap-1.5 p-2 sm:p-0 bg-white/70 sm:bg-transparent rounded-xl border border-brand-blue-soft sm:border-0 shadow-xs sm:shadow-none">
-                <Award className="w-3.5 h-3.5 text-brand-gold shrink-0" />
-                <span>35% Pure Extrait</span>
-              </div>
-              <div className="flex items-center gap-1.5 p-2 sm:p-0 bg-white/70 sm:bg-transparent rounded-xl border border-brand-blue-soft sm:border-0 shadow-xs sm:shadow-none">
-                <ShieldCheck className="w-3.5 h-3.5 text-brand-blue-dark shrink-0" />
-                <span>12ml Attar &amp; 50ml Bottles</span>
-              </div>
-              <div className="flex items-center gap-1.5 p-2 sm:p-0 bg-white/70 sm:bg-transparent rounded-xl border border-brand-blue-soft sm:border-0 shadow-xs sm:shadow-none">
-                <Zap className="w-3.5 h-3.5 text-brand-gold shrink-0" />
-                <span>Same-Day RWP &amp; ISB</span>
-              </div>
-              <div className="flex items-center gap-1.5 p-2 sm:p-0 bg-white/70 sm:bg-transparent rounded-xl border border-brand-blue-soft sm:border-0 shadow-xs sm:shadow-none">
-                <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                <span>Advance Payment</span>
-              </div>
-            </div>
-          </div>
-
-          {/* Right Hero Visual — Unobstructed Showcase Card (Caption placed cleanly below image so top-left logo & bottles stay 100% visible) */}
-          <div className="lg:col-span-5 flex flex-col items-center justify-center relative">
-            <div className="w-full max-w-md rounded-3xl p-2 bg-white border border-brand-blue-soft shadow-luxury-card overflow-hidden">
-              <div className="w-full aspect-square rounded-2xl bg-[#FAFBFD] overflow-hidden relative flex items-center justify-center border border-slate-100">
+        {/* Visual (first on mobile) */}
+        <div className="lg:col-span-6 lg:order-last relative">
+          <div className="relative mx-auto w-full max-w-[300px] sm:max-w-[430px] lg:max-w-[540px]">
+            {/* soft gold halo */}
+            <div aria-hidden className="absolute -inset-4 sm:-inset-6 rounded-[36px] bg-gradient-to-br from-brand-gold/35 via-brand-gold/5 to-transparent blur-2xl" />
+            <div className="relative rounded-[28px] p-[1.5px] bg-gradient-to-br from-brand-gold-metallic/80 via-brand-gold/25 to-brand-gold/60 shadow-[0_30px_80px_-20px_rgba(0,0,0,0.6)]">
+              <div className="rounded-[27px] overflow-hidden bg-white aspect-square">
                 <img
                   src="/banners/hero_banner.jpg"
-                  alt="Bin Irfan Fragrances - Signature Crystal Flacon Collection"
-                  className="w-full h-full object-contain transform hover:scale-103 transition-transform duration-700"
+                  alt="Black Oud and Green Oud crystal flacons by Bin Irfan Fragrances"
+                  className="w-full h-full object-cover hero-zoom"
+                  fetchPriority="high"
+                  width={1024}
+                  height={1024}
                 />
               </div>
-
-              {/* Clean Footer Strip Below Artwork */}
-              <div className="px-3.5 pt-3 pb-2 flex items-center justify-between gap-3">
-                <div>
-                  <span className="text-[10px] uppercase tracking-wider text-brand-gold-dark font-bold block">
-                    Flagship Extrait Collection
-                  </span>
-                  <h3 className="font-serif text-sm sm:text-base font-bold text-brand-blue-deep">
-                    Black Oud &amp; Green Oud • From Rs. 2,200
-                  </h3>
-                </div>
-                <Link
-                  to="/product/black-oud"
-                  className="px-4 py-2 rounded-xl bg-brand-blue-dark hover:bg-brand-blue-navy text-white text-[11px] font-bold tracking-wider uppercase transition-colors shadow-xs shrink-0"
-                >
-                  View Scent
-                </Link>
-              </div>
             </div>
+
+            {/* Weekly deal card floating over the photo edge (laptop) */}
+            {trio && trio50 && (
+              <Link
+                to={`/product/${trio.slug}`}
+                className="hidden lg:flex absolute -left-14 bottom-10 items-center gap-3.5 rounded-2xl bg-white/95 backdrop-blur-md text-brand-blue-deep pl-2 pr-5 py-2 shadow-[0_20px_45px_-15px_rgba(0,0,0,0.55)] ring-1 ring-brand-gold/40 hover:-translate-y-0.5 transition-transform hero-rise"
+                style={{ animationDelay: '420ms' }}
+              >
+                <img
+                  src={trio.image}
+                  alt=""
+                  className="w-16 h-16 rounded-xl object-cover object-[center_70%] bg-white"
+                />
+                <span className="flex flex-col">
+                  <span className="text-[10px] font-bold uppercase tracking-widest text-brand-gold-dark">This week only</span>
+                  <span className="font-serif text-sm font-bold leading-tight">Weekly Trio Deal</span>
+                  <span className="text-xs text-slate-500">
+                    3 × 50ml <span className="font-bold text-brand-blue-deep">{formatPrice(trio50.pricePKR)}</span>
+                    {trio50.compareAtPKR && (
+                      <span className="ml-1.5 line-through text-slate-400">{formatPrice(trio50.compareAtPKR)}</span>
+                    )}
+                  </span>
+                </span>
+                <ArrowRight className="w-4 h-4 text-brand-gold-dark ml-1" />
+              </Link>
+            )}
+          </div>
+        </div>
+
+        {/* Copy */}
+        <div className="lg:col-span-6 text-center lg:text-left">
+          <p className="hero-rise inline-flex items-center gap-3 text-[11px] sm:text-xs font-semibold uppercase tracking-ultra text-brand-gold">
+            <span aria-hidden className="h-px w-8 bg-brand-gold/70" />
+            Handcrafted in Rawalpindi
+            <span aria-hidden className="h-px w-8 bg-brand-gold/70 lg:hidden" />
+          </p>
+
+          <h1
+            className="hero-rise mt-3 sm:mt-4 font-serif font-bold tracking-tight leading-[1.08] text-[38px] sm:text-6xl xl:text-7xl"
+            style={{ animationDelay: '120ms' }}
+          >
+            A Scent That
+            <span className="block hero-gold-text">Defines You.</span>
+          </h1>
+
+          <p
+            className="hero-rise mt-3 sm:mt-6 text-[15px] sm:text-lg text-white/75 leading-relaxed max-w-xl mx-auto lg:mx-0"
+            style={{ animationDelay: '200ms' }}
+          >
+            Extrait de parfum made by hand in small batches, built to last all day.
+            <span className="hidden sm:inline"> Delivered the same day across Rawalpindi &amp; Islamabad, and everywhere in Pakistan.</span>
+          </p>
+
+          <div
+            className="hero-rise mt-5 sm:mt-9 flex flex-col sm:flex-row gap-3 justify-center lg:justify-start"
+            style={{ animationDelay: '280ms' }}
+          >
+            <a
+              href="#shop-catalogue"
+              onClick={scrollToCatalogue}
+              className="group inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-brand-gold-metallic to-brand-gold whitespace-nowrap px-6 py-4 text-xs sm:text-[13px] font-bold uppercase tracking-[0.14em] text-brand-blue-deep shadow-[0_12px_30px_-10px_rgba(212,175,55,0.65)] hover:brightness-105 transition"
+            >
+              Shop the collection
+              <ArrowDown className="w-4 h-4 group-hover:translate-y-0.5 transition-transform" />
+            </a>
+            {trio && trio50 && (
+              <Link
+                to={`/product/${trio.slug}`}
+                className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/25 hover:border-brand-gold/70 hover:bg-white/5 whitespace-nowrap px-6 py-4 text-xs sm:text-[13px] font-bold uppercase tracking-[0.14em] text-white transition"
+              >
+                Weekly Trio · {formatPrice(trio50.pricePKR)}
+                <ArrowRight className="w-4 h-4 text-brand-gold" />
+              </Link>
+            )}
           </div>
 
+          <dl
+            className="hero-rise mt-8 sm:mt-10 grid grid-cols-3 max-w-md mx-auto lg:mx-0 divide-x divide-white/15 border-t border-white/15 pt-5"
+            style={{ animationDelay: '360ms' }}
+          >
+            {stats.map(s => (
+              <div key={s.label} className="px-2 first:pl-0 last:pr-0 text-center lg:text-left lg:px-5 lg:first:pl-0">
+                <dt className="sr-only">{s.label}</dt>
+                <dd className="font-serif text-lg sm:text-2xl font-bold text-white whitespace-nowrap">{s.value}</dd>
+                <dd className="mt-0.5 text-[10px] sm:text-[11px] uppercase tracking-wider text-white/55">{s.label}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
       </div>
     </section>
