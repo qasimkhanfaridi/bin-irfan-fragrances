@@ -7,10 +7,10 @@ export const PRODUCTS: Product[] = [
     name: 'Weekly Signature Trio Deal (Pack of 3)',
     arabicName: 'عرض الثلاثي الفاخر',
     slug: 'weekly-signature-trio-deal',
-    tagline: 'Invictus Victory + Erba Pura + Gucci Flora — Save Rs. 900 to Rs. 1,800 this week!',
+    tagline: 'Invictus Victory + Erba Pura + Gucci Flora — 12ml Attar, 50ml & 100ml Deals!',
     fragranceFamily: 'Oriental & Amber',
-    shortDescription: 'This week only: Get all 3 hit scents (Invictus Victory, Erba Pura & Gucci Flora) together! Rs. 4,500 for 3 × 50ml or Rs. 9,000 for 3 × 100ml.',
-    description: 'Take advantage of our Weekly Signature Trio Deal combining three of our most requested impressions: Invictus Victory (spicy lavender & vanilla power), Erba Pura (radiant citrus & white musk fruity radiance), and Gucci Flora (peony, osmanthus & sandalwood). Single 50ml is Rs. 1,800 (get all 3 for Rs. 4,500 — only Rs. 1,500 each!). Single 100ml is Rs. 3,600 (get all 3 for Rs. 9,000 — only Rs. 3,000 each!).',
+    shortDescription: 'This week only: Get all 3 hit scents (Invictus Victory, Erba Pura & Gucci Flora) together! Rs. 3,000 for 3 × 12ml Attar, Rs. 4,500 for 3 × 50ml, or Rs. 9,000 for 3 × 100ml.',
+    description: 'Take advantage of our Weekly Signature Trio Deal combining three of our most requested impressions: Invictus Victory (spicy lavender & vanilla power), Erba Pura (radiant citrus & white musk fruity radiance), and Gucci Flora (peony, osmanthus & sandalwood). Single 12ml Attar (1 Tola) is Rs. 1,200 (get all 3 in a velvet gift box for Rs. 3,000!). Single 50ml Extrait de Parfum spray is Rs. 1,800 (all 3 for Rs. 4,500). Single 100ml is Rs. 3,600 (all 3 for Rs. 9,000).',
     scentCharacter: 'Versatile, Crowd-Pleasing, His & Hers Trio, High Value',
     bestFor: ['Weekly Deal Lovers', 'His & Hers Combo', 'Gifting', 'Full Scent Wardrobe'],
     longevity: '10 - 12 Hours (Extrait de Parfum)',
@@ -20,11 +20,12 @@ export const PRODUCTS: Product[] = [
     baseNotes: ['Madagascar Vanilla', 'White Musk', 'Sandalwood & Amber'],
     defaultSize: '3 × 50ml',
     variants: [
+      { size: '3 × 12ml Attar', pricePKR: 3000, compareAtPKR: 3600, sku: 'BIF-WTD-12A' },
       { size: '3 × 50ml', pricePKR: 4500, compareAtPKR: 5400, sku: 'BIF-WTD-50' },
       { size: '3 × 100ml', pricePKR: 9000, compareAtPKR: 10800, sku: 'BIF-WTD-100' }
     ],
     image: '/products/weekly_trio_bottles.jpg',
-    gallery: ['/products/weekly_trio_bottles.jpg', '/products/invictus_victory_bottle.jpg', '/products/erba_pura_bottle.jpg', '/products/gucci_flora_bottle.jpg', '/products/weekly_trio_deal.jpg'],
+    gallery: ['/products/weekly_trio_bottles.jpg', '/products/attar_trio_12ml.jpg', '/products/invictus_victory_bottle.jpg', '/products/erba_pura_bottle.jpg', '/products/gucci_flora_bottle.jpg', '/products/weekly_trio_deal.jpg'],
     // New this week: no reviews yet, so no stars are shown or sent to Google.
     rating: 0,
     reviewsCount: 0,
@@ -40,6 +41,45 @@ export const PRODUCTS: Product[] = [
     savingsPercentage: 17,
     badge: 'Weekly Trio',
     impressionNote: 'Weekly bundle deal of 3 independent artisanal impressions handcrafted by Bin Irfan Fragrances (Invictus Victory, Erba Pura, Gucci Flora styles).'
+  },
+
+  // WEEKLY ATTAR DEAL 0B: Royal 12ml Attar Trio Velvet Box (Pack of 3 Tolas)
+  {
+    id: 'royal-attar-trio-deal',
+    name: 'Royal 12ml Attar Trio Gift Box (3 × 12ml)',
+    arabicName: 'مجموعة عطور التولا الثلاثية',
+    slug: 'royal-attar-trio-deal',
+    tagline: 'Erba Pura + Gucci Flora + Invictus — 3 Full 12ml (1 Tola) Oil Bottles in Velvet Box!',
+    fragranceFamily: 'Oriental & Amber',
+    shortDescription: 'Weekly Attar Deal: Three ornate 12ml (1 Tola) concentrated perfume oil bottles in a luxury crimson silk presentation box for Rs. 3,000 (Single 12ml: Rs. 1,200).',
+    description: 'Handcrafted non-alcoholic Extrait De Parfum strength oil attars presented in a velvet silk presentation box. Includes full 12ml (1 Tola) flacons of Erba Pura, Gucci Flora, and Invictus Victory impressions. Individual 12ml Attar rate is Rs. 1,200 per article — save Rs. 600 by ordering all three together for Rs. 3,000!',
+    scentCharacter: 'Alcohol-Free, Concentrated Oil, Royal Gift Presentation',
+    bestFor: ['Daily Sunnah & Jummah', 'Luxury Velvet Gifting', 'Travel & Pocket Carry', 'All Seasons'],
+    longevity: '12+ Hours (Pure Concentrated Oil)',
+    projection: 'Intimate to Heavy Skin Sillage',
+    topNotes: ['Sicilian Citrus', 'Pink Peony', 'Fresh Lemon'],
+    heartNotes: ['Mediterranean Fruits', 'Osmanthus Rose', 'Lavender'],
+    baseNotes: ['White Musk', 'Sandalwood', 'Vanilla & Amber'],
+    defaultSize: '3 × 12ml Attar',
+    variants: [
+      { size: '3 × 12ml Attar', pricePKR: 3000, compareAtPKR: 3600, sku: 'BIF-ATT-TRIO3' }
+    ],
+    image: '/products/attar_trio_12ml.jpg',
+    gallery: ['/products/attar_trio_12ml.jpg', '/products/attar_erba_pura_12ml.jpg', '/products/attar_gucci_flora_12ml.jpg', '/products/attar_invictus_12ml.jpg'],
+    rating: 0,
+    reviewsCount: 0,
+    isBestSeller: true,
+    isFeatured: true,
+    isNew: true,
+    inStock: true,
+    accentColor: '#881337',
+    collectionId: 'bundles-collection',
+    gender: 'unisex',
+    category: 'bundle',
+    bundleItems: ['Erba Pura (12ml Attar)', 'Gucci Flora (12ml Attar)', 'Invictus Victory (12ml Attar)'],
+    savingsPercentage: 17,
+    badge: '3 Tolas • Rs. 3,000',
+    impressionNote: 'Concentrated non-alcoholic perfume oil impressions handcrafted by Bin Irfan Fragrances in 12ml (1 Tola) gift bottles.'
   },
 
   // WEEKLY ARTICLE 1: Invictus Victory
@@ -61,11 +101,12 @@ export const PRODUCTS: Product[] = [
     baseNotes: ['Vanilla Bean', 'Tonka Bean', 'Warm Amber'],
     defaultSize: '50ml',
     variants: [
+      { size: '12ml Attar', pricePKR: 1200, compareAtPKR: 1500, sku: 'BIF-IV-12A' },
       { size: '50ml', pricePKR: 1800, compareAtPKR: 2200, sku: 'BIF-IV-50' },
       { size: '100ml', pricePKR: 3600, compareAtPKR: 4200, sku: 'BIF-IV-100' }
     ],
     image: '/products/invictus_victory_bottle.jpg',
-    gallery: ['/products/invictus_victory_bottle.jpg', '/products/weekly_trio_bottles.jpg', '/products/box_packaging.jpg', '/products/invictus_victory.jpg'],
+    gallery: ['/products/invictus_victory_bottle.jpg', '/products/attar_invictus_12ml.jpg', '/products/weekly_trio_bottles.jpg', '/products/invictus_victory.jpg'],
     // New this week: no reviews yet, so no stars are shown or sent to Google.
     rating: 0,
     reviewsCount: 0,
@@ -100,11 +141,12 @@ export const PRODUCTS: Product[] = [
     baseNotes: ['Pure White Musk', 'Madagascar Vanilla', 'Golden Amber'],
     defaultSize: '50ml',
     variants: [
+      { size: '12ml Attar', pricePKR: 1200, compareAtPKR: 1500, sku: 'BIF-EP-12A' },
       { size: '50ml', pricePKR: 1800, compareAtPKR: 2200, sku: 'BIF-EP-50' },
       { size: '100ml', pricePKR: 3600, compareAtPKR: 4200, sku: 'BIF-EP-100' }
     ],
     image: '/products/erba_pura_bottle.jpg',
-    gallery: ['/products/erba_pura_bottle.jpg', '/products/weekly_trio_bottles.jpg', '/products/box_packaging.jpg', '/products/erba_pura.jpg'],
+    gallery: ['/products/erba_pura_bottle.jpg', '/products/attar_erba_pura_12ml.jpg', '/products/weekly_trio_bottles.jpg', '/products/erba_pura.jpg'],
     // New this week: no reviews yet, so no stars are shown or sent to Google.
     rating: 0,
     reviewsCount: 0,
@@ -174,11 +216,12 @@ export const PRODUCTS: Product[] = [
     baseNotes: ['Sandalwood', 'Patchouli', 'Pink Pepper'],
     defaultSize: '50ml',
     variants: [
+      { size: '12ml Attar', pricePKR: 1200, compareAtPKR: 1500, sku: 'BIF-GF-12A' },
       { size: '50ml', pricePKR: 1800, compareAtPKR: 2200, sku: 'BIF-GF-50' },
       { size: '100ml', pricePKR: 3600, compareAtPKR: 4200, sku: 'BIF-GF-100' }
     ],
     image: '/products/gucci_flora_bottle.jpg',
-    gallery: ['/products/gucci_flora_bottle.jpg', '/products/weekly_trio_bottles.jpg', '/products/box_packaging.jpg', '/products/gucci_flora.jpg'],
+    gallery: ['/products/gucci_flora_bottle.jpg', '/products/attar_gucci_flora_12ml.jpg', '/products/weekly_trio_bottles.jpg', '/products/gucci_flora.jpg'],
     // New this week: no reviews yet, so no stars are shown or sent to Google.
     rating: 0,
     reviewsCount: 0,
