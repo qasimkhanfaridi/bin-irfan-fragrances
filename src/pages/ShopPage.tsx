@@ -23,7 +23,7 @@ export const ShopPage: React.FC = () => {
       <ShopCatalogue
         showHeading={true}
         title="Artisanal Fragrance Collection"
-        subtitle="Explore our collection of pure 35% Extrait De Parfum formulations, weekly trio deals, physical atelier creations, and gift bundles."
+        subtitle="Explore our collection of pure 35% Extrait De Parfum formulations, monthly trio deals, physical atelier creations, and gift bundles."
         badgeText="The Complete Catalogue"
       />
     </div>

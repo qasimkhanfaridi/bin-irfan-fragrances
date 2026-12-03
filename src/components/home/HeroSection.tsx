@@ -8,7 +8,7 @@ import { useCart } from '../../context/CartContext';
  * Home hero: midnight-navy stage with champagne-gold accents.
  * Mobile: the bottle photograph comes first so the first screen is the product,
  * then headline, two actions and a three-figure proof row.
- * Laptop: split layout, text left, lit photograph right with the weekly deal card
+ * Laptop: split layout, text left, lit photograph right with the monthly deal card
  * floating over its edge.
  */
 export const HeroSection: React.FC = () => {
@@ -60,7 +60,7 @@ export const HeroSection: React.FC = () => {
               </div>
             </div>
 
-            {/* Weekly deal card floating over the photo edge (laptop) */}
+            {/* Monthly deal card floating over the photo edge (laptop) */}
             {trio && trio50 && (
               <Link
                 to={`/product/${trio.slug}`}
@@ -73,8 +73,8 @@ export const HeroSection: React.FC = () => {
                   className="w-16 h-16 rounded-xl object-cover object-[center_70%] bg-white"
                 />
                 <span className="flex flex-col">
-                  <span className="text-[10px] font-bold uppercase tracking-widest text-brand-gold-dark">This week only</span>
-                  <span className="font-serif text-sm font-bold leading-tight">Weekly Trio Deal</span>
+                  <span className="text-[10px] font-bold uppercase tracking-widest text-brand-gold-dark">This month only</span>
+                  <span className="font-serif text-sm font-bold leading-tight">Monthly Trio Deal</span>
                   <span className="text-xs text-slate-500">
                     3 × 50ml <span className="font-bold text-brand-blue-deep">{formatPrice(trio50.pricePKR)}</span>
                     {trio50.compareAtPKR && (
@@ -129,7 +129,7 @@ export const HeroSection: React.FC = () => {
                 to={`/product/${trio.slug}`}
                 className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/25 hover:border-brand-gold/70 hover:bg-white/5 whitespace-nowrap px-6 py-4 text-xs sm:text-[13px] font-bold uppercase tracking-[0.14em] text-white transition"
               >
-                Weekly Trio · {formatPrice(trio50.pricePKR)}
+                Monthly Trio · {formatPrice(trio50.pricePKR)}
                 <ArrowRight className="w-4 h-4 text-brand-gold" />
               </Link>
             )}

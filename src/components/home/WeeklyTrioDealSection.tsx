@@ -87,7 +87,7 @@ export const WeeklyTrioDealSection: React.FC = () => {
   // One WhatsApp message listing every option, so the customer just says which one.
   const handleOrderDealWhatsApp = () => {
     const options = tiers.map(t => `• ${t.label}: ${formatPrice(t.variant.pricePKR)}`).join('\n');
-    const msg = `Assalam-o-Alaikum Bin Irfan Fragrances, I want to order the Weekly Trio Deal (Invictus Victory, Erba Pura & Gucci Flora).\n\n${options}\n\nPlease confirm availability for:`;
+    const msg = `Assalam-o-Alaikum Bin Irfan Fragrances, I want to order the Monthly Trio Deal (Invictus Victory, Erba Pura & Gucci Flora).\n\n${options}\n\nPlease confirm availability for:`;
     window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
   };
 
@@ -103,7 +103,7 @@ export const WeeklyTrioDealSection: React.FC = () => {
             <div className="flex items-center gap-2">
               <Flame className="w-4 h-4 text-brand-gold shrink-0 animate-pulse" />
               <span className="text-xs sm:text-sm font-bold uppercase tracking-widest text-brand-gold">
-                This Week&apos;s Special Trio Deal
+                This Month&apos;s Special Trio Deal
               </span>
             </div>
             <span className="text-[11px] sm:text-xs font-medium text-brand-blue-light">
@@ -178,13 +178,13 @@ export const WeeklyTrioDealSection: React.FC = () => {
               <div>
                 <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-gold-light border border-brand-gold/40 text-brand-gold-dark text-[11px] font-bold uppercase tracking-wider mb-2.5">
                   <Sparkles className="w-3.5 h-3.5" />
-                  <span>Weekly Bundle Offer • Attars &amp; Sprays</span>
+                  <span>Monthly Bundle Offer • Attars &amp; Sprays</span>
                 </span>
                 <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-brand-blue-deep leading-tight">
                   Invictus Victory + Erba Pura + Gucci Flora
                 </h2>
                 <p className="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
-                  Choose any single fragrance or bundle all 3 scents together at special weekly deal rates:
+                  Choose any single fragrance or bundle all 3 scents together at special monthly deal rates:
                 </p>
               </div>
 
@@ -245,7 +245,7 @@ export const WeeklyTrioDealSection: React.FC = () => {
                 className="w-full py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 transition-colors shadow-xs"
               >
                 <MessageCircle className="w-4 h-4" />
-                <span>Order Weekly Deal via WhatsApp (0321-5186400)</span>
+                <span>Order Monthly Deal via WhatsApp (0321-5186400)</span>
               </button>
             </div>
 

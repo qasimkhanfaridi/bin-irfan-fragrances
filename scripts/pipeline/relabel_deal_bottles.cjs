@@ -1,5 +1,5 @@
 /**
- * Builds clean crystal-bottle packshots for the weekly-deal scents by reusing an
+ * Builds clean crystal-bottle packshots for the monthly-deal scents by reusing an
  * existing studio shot: the base image is mirrored (so it does not look like a
  * duplicate of the source product in the grid) and its label is repainted with
  * the new fragrance name.
@@ -97,7 +97,7 @@ async function buildTrio() {
     .toBuffer();
   const scaled = await sharp(strip).resize(1024).toBuffer(); // 1024 x 546
   const caption = Buffer.from(`<svg width="1024" height="140" xmlns="http://www.w3.org/2000/svg">
-    <text x="512" y="78" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="38" letter-spacing="8" fill="#1F3557">WEEKLY TRIO</text>
+    <text x="512" y="78" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="38" letter-spacing="8" fill="#1F3557">MONTHLY TRIO</text>
     <text x="512" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" letter-spacing="5" fill="#B08D4A">INVICTUS VICTORY · ERBA PURA · GUCCI FLORA</text>
   </svg>`);
   await sharp({ create: { width: 1024, height: 1024, channels: 3, background: '#ffffff' } })

@@ -1,18 +1,18 @@
 import { Product } from '../types/product';
 
 export const PRODUCTS: Product[] = [
-  // WEEKLY DEAL 0: Signature Trio Deal (Invictus Victory + Erba Pura + Gucci Flora)
+  // MONTHLY DEAL 0: Signature Trio Deal (Invictus Victory + Erba Pura + Gucci Flora)
   {
     id: 'weekly-signature-trio-deal',
-    name: 'Weekly Signature Trio Deal (Pack of 3)',
+    name: 'Monthly Signature Trio Deal (Pack of 3)',
     arabicName: 'عرض الثلاثي الفاخر',
     slug: 'weekly-signature-trio-deal',
     tagline: 'Invictus Victory + Erba Pura + Gucci Flora — 50ml & 100ml Trio Deals!',
     fragranceFamily: 'Oriental & Amber',
-    shortDescription: 'This week only: Get all 3 hit scents (Invictus Victory, Erba Pura & Gucci Flora) together! Rs. 4,500 for 3 × 50ml or Rs. 9,000 for 3 × 100ml. Prefer oils? The Royal 12ml Attar Trio gift box is Rs. 3,000.',
-    description: 'Take advantage of our Weekly Signature Trio Deal combining three of our most requested impressions: Invictus Victory (spicy lavender & vanilla power), Erba Pura (radiant citrus & white musk fruity radiance), and Gucci Flora (peony, osmanthus & sandalwood). Single 12ml Attar (1 Tola) is Rs. 1,200 (all 3 come in the separate Royal 12ml Attar Trio gift box for Rs. 3,000). Single 50ml Extrait de Parfum spray is Rs. 1,800 (all 3 for Rs. 4,500). Single 100ml is Rs. 3,600 (all 3 for Rs. 9,000).',
+    shortDescription: 'This month only: Get all 3 hit scents (Invictus Victory, Erba Pura & Gucci Flora) together! Rs. 4,500 for 3 × 50ml or Rs. 9,000 for 3 × 100ml. Prefer oils? The Royal 12ml Attar Trio gift box is Rs. 3,000.',
+    description: 'Take advantage of our Monthly Signature Trio Deal combining three of our most requested impressions: Invictus Victory (spicy lavender & vanilla power), Erba Pura (radiant citrus & white musk fruity radiance), and Gucci Flora (peony, osmanthus & sandalwood). Single 12ml Attar (1 Tola) is Rs. 1,200 (all 3 come in the separate Royal 12ml Attar Trio gift box for Rs. 3,000). Single 50ml Extrait de Parfum spray is Rs. 1,800 (all 3 for Rs. 4,500). Single 100ml is Rs. 3,600 (all 3 for Rs. 9,000).',
     scentCharacter: 'Versatile, Crowd-Pleasing, His & Hers Trio, High Value',
-    bestFor: ['Weekly Deal Lovers', 'His & Hers Combo', 'Gifting', 'Full Scent Wardrobe'],
+    bestFor: ['Monthly Deal Lovers', 'His & Hers Combo', 'Gifting', 'Full Scent Wardrobe'],
     longevity: '10 - 12 Hours (Extrait de Parfum)',
     projection: 'Strong & Radiating',
     topNotes: ['Calabrian Bergamot', 'Pink Peony', 'Lemon & Pink Pepper'],
@@ -24,8 +24,8 @@ export const PRODUCTS: Product[] = [
       { size: '3 × 100ml', pricePKR: 9000, compareAtPKR: 10800, sku: 'BIF-WTD-100' }
     ],
     image: '/products/weekly_trio_bottles.jpg',
-    gallery: ['/products/weekly_trio_bottles.jpg', '/products/attar_trio_12ml.jpg', '/products/invictus_victory_bottle.jpg', '/products/erba_pura_bottle.jpg', '/products/gucci_flora_bottle.jpg', '/products/weekly_trio_deal.jpg'],
-    // New this week: no reviews yet, so no stars are shown or sent to Google.
+    gallery: ['/products/weekly_trio_bottles.jpg', '/products/attar_trio_12ml.jpg', '/products/invictus_victory_bottle.jpg', '/products/erba_pura_bottle.jpg', '/products/gucci_flora_bottle.jpg'],
+    // New launch: no reviews yet, so no stars are shown or sent to Google.
     rating: 0,
     reviewsCount: 0,
     isBestSeller: true,
@@ -38,11 +38,11 @@ export const PRODUCTS: Product[] = [
     category: 'bundle',
     bundleItems: ['Invictus Victory', 'Erba Pura', 'Gucci Flora'],
     savingsPercentage: 17,
-    badge: 'Weekly Trio',
-    impressionNote: 'Weekly bundle deal of 3 independent artisanal impressions handcrafted by Bin Irfan Fragrances (Invictus Victory, Erba Pura, Gucci Flora styles).'
+    badge: 'Monthly Trio',
+    impressionNote: 'Monthly bundle deal of 3 independent artisanal impressions handcrafted by Bin Irfan Fragrances (Invictus Victory, Erba Pura, Gucci Flora styles).'
   },
 
-  // WEEKLY ATTAR DEAL 0B: Royal 12ml Attar Trio Velvet Box (Pack of 3 Tolas)
+  // MONTHLY ATTAR DEAL 0B: Royal 12ml Attar Trio Velvet Box (Pack of 3 Tolas)
   {
     id: 'royal-attar-trio-deal',
     name: 'Royal 12ml Attar Trio Gift Box (3 × 12ml)',
@@ -50,7 +50,7 @@ export const PRODUCTS: Product[] = [
     slug: 'royal-attar-trio-deal',
     tagline: 'Erba Pura + Gucci Flora + Invictus — 3 Full 12ml (1 Tola) Oil Bottles in Velvet Box!',
     fragranceFamily: 'Oriental & Amber',
-    shortDescription: 'Weekly Attar Deal: Three ornate 12ml (1 Tola) concentrated perfume oil bottles in a luxury crimson silk presentation box for Rs. 3,000 (Single 12ml: Rs. 1,200).',
+    shortDescription: 'Monthly Attar Deal: Three ornate 12ml (1 Tola) concentrated perfume oil bottles in a luxury crimson silk presentation box for Rs. 3,000 (Single 12ml: Rs. 1,200).',
     description: 'Handcrafted non-alcoholic Extrait De Parfum strength oil attars presented in a velvet silk presentation box. Includes full 12ml (1 Tola) flacons of Erba Pura, Gucci Flora, and Invictus Victory impressions. Individual 12ml Attar rate is Rs. 1,200 per article — save Rs. 600 by ordering all three together for Rs. 3,000!',
     scentCharacter: 'Alcohol-Free, Concentrated Oil, Royal Gift Presentation',
     bestFor: ['Daily Sunnah & Jummah', 'Luxury Velvet Gifting', 'Travel & Pocket Carry', 'All Seasons'],
@@ -81,7 +81,7 @@ export const PRODUCTS: Product[] = [
     impressionNote: 'Concentrated non-alcoholic perfume oil impressions handcrafted by Bin Irfan Fragrances in 12ml (1 Tola) gift bottles.'
   },
 
-  // WEEKLY ARTICLE 1: Invictus Victory
+  // MONTHLY ARTICLE 1: Invictus Victory
   {
     id: 'invictus-victory',
     name: 'Invictus Victory',
@@ -89,7 +89,7 @@ export const PRODUCTS: Product[] = [
     slug: 'invictus-victory',
     tagline: 'Fresh lemon sharpness meets smoky incense & rich vanilla power',
     fragranceFamily: 'Oriental & Amber',
-    shortDescription: 'A powerful contrast of crisp lemon and pink pepper over soothing lavender, smoked incense, vanilla, and tonka bean. Weekly Deal: Single 50ml Rs. 1,800 (3 for Rs. 4,500) | 100ml Rs. 3,600 (3 for Rs. 9,000).',
+    shortDescription: 'A powerful contrast of crisp lemon and pink pepper over soothing lavender, smoked incense, vanilla, and tonka bean. Monthly Deal: Single 50ml Rs. 1,800 (3 for Rs. 4,500) | 100ml Rs. 3,600 (3 for Rs. 9,000).',
     description: 'Invictus Victory delivers an intense showdown between crisp freshness and magnetic warmth. Opening with luminous lemon and spicy pink pepper, it builds into aromatic lavender and smoky incense before resting on a deep base of Madagascar vanilla, tonka bean, and warm amber.',
     scentCharacter: 'Bold, Spicy-Amber, Masculine, Athletic Luxury',
     bestFor: ['Night Out', 'Winter & Autumn', 'Gym to Dinner', 'Statement Confidence'],
@@ -106,7 +106,7 @@ export const PRODUCTS: Product[] = [
     ],
     image: '/products/invictus_victory_bottle.jpg',
     gallery: ['/products/invictus_victory_bottle.jpg', '/products/attar_invictus_12ml.jpg', '/products/weekly_trio_bottles.jpg', '/products/invictus_victory.jpg'],
-    // New this week: no reviews yet, so no stars are shown or sent to Google.
+    // New launch: no reviews yet, so no stars are shown or sent to Google.
     rating: 0,
     reviewsCount: 0,
     isBestSeller: true,
@@ -117,11 +117,11 @@ export const PRODUCTS: Product[] = [
     collectionId: 'signature-collection',
     gender: 'men',
     category: 'perfume',
-    badge: 'Weekly Deal',
+    badge: 'Monthly Deal',
     impressionNote: 'Independent artisanal impression handcrafted by Bin Irfan Fragrances. Inspired by the sweet-spicy ambery style of Invictus Victory. Bin Irfan Fragrances is not affiliated with, endorsed by, or associated with third-party trademark holders.'
   },
 
-  // WEEKLY ARTICLE 2: Erba Pura
+  // MONTHLY ARTICLE 2: Erba Pura
   {
     id: 'erba-pura',
     name: 'Erba Pura',
@@ -129,7 +129,7 @@ export const PRODUCTS: Product[] = [
     slug: 'erba-pura',
     tagline: 'Radiant Mediterranean citrus, velvety fruits & sunlit white musk',
     fragranceFamily: 'Fresh & Citrus',
-    shortDescription: 'A euphoric burst of Sicilian orange, Calabrian bergamot, and Mediterranean fruits layered over luminous white musk and vanilla. Weekly Deal: Single 50ml Rs. 1,800 (3 for Rs. 4,500) | 100ml Rs. 3,600 (3 for Rs. 9,000).',
+    shortDescription: 'A euphoric burst of Sicilian orange, Calabrian bergamot, and Mediterranean fruits layered over luminous white musk and vanilla. Monthly Deal: Single 50ml Rs. 1,800 (3 for Rs. 4,500) | 100ml Rs. 3,600 (3 for Rs. 9,000).',
     description: 'Erba Pura is pure joy in a bottle — bright, Mediterranean, and unmistakably room-filling. Crisp Sicilian citrus and lush basket fruits glow over clean velvety white musk, Madagascar vanilla, and warm amber for an uplifting unisex trail.',
     scentCharacter: 'Fruity, Vibrant, Long-Lasting, Head-Turning',
     bestFor: ['Sunny Days', 'Weddings & Events', 'Unisex Compliments', 'All Seasons'],
@@ -146,7 +146,7 @@ export const PRODUCTS: Product[] = [
     ],
     image: '/products/erba_pura_bottle.jpg',
     gallery: ['/products/erba_pura_bottle.jpg', '/products/attar_erba_pura_12ml.jpg', '/products/weekly_trio_bottles.jpg', '/products/erba_pura.jpg'],
-    // New this week: no reviews yet, so no stars are shown or sent to Google.
+    // New launch: no reviews yet, so no stars are shown or sent to Google.
     rating: 0,
     reviewsCount: 0,
     isBestSeller: true,
@@ -157,7 +157,7 @@ export const PRODUCTS: Product[] = [
     collectionId: 'fresh-collection',
     gender: 'unisex',
     category: 'perfume',
-    badge: 'Weekly Deal',
+    badge: 'Monthly Deal',
     impressionNote: 'Independent artisanal impression handcrafted by Bin Irfan Fragrances. Inspired by the bright fruity-musk character of Erba Pura. Bin Irfan Fragrances is not affiliated with, endorsed by, or associated with third-party trademark holders.'
   },
 
@@ -221,7 +221,7 @@ export const PRODUCTS: Product[] = [
     ],
     image: '/products/gucci_flora_bottle.jpg',
     gallery: ['/products/gucci_flora_bottle.jpg', '/products/attar_gucci_flora_12ml.jpg', '/products/weekly_trio_bottles.jpg', '/products/gucci_flora.jpg'],
-    // New this week: no reviews yet, so no stars are shown or sent to Google.
+    // New launch: no reviews yet, so no stars are shown or sent to Google.
     rating: 0,
     reviewsCount: 0,
     isBestSeller: true,
@@ -232,7 +232,7 @@ export const PRODUCTS: Product[] = [
     collectionId: 'luxury-collection',
     gender: 'women',
     category: 'perfume',
-    badge: 'Weekly Deal',
+    badge: 'Monthly Deal',
     impressionNote: 'Independent artisanal impression handcrafted by Bin Irfan Fragrances. Inspired by the classic floral character of Gucci Flora. Bin Irfan Fragrances is not affiliated with, endorsed by, or associated with third-party trademark holders.'
   },
 

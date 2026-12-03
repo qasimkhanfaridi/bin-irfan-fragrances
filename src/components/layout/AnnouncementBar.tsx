@@ -15,8 +15,8 @@ export const AnnouncementBar: React.FC = () => {
         <div className="flex items-center gap-2 overflow-hidden text-[10px] sm:text-xs truncate">
           <span className="flex items-center gap-1.5 font-medium tracking-wide truncate">
             <Sparkles className="w-3.5 h-3.5 text-brand-gold flex-shrink-0" />
-            <span className="hidden sm:inline truncate">🔥 Weekly Deal: 12ml Attar Rs. 1,200 (3 for Rs. 3,000) • 50ml Perfume Rs. 1,800 (3 for Rs. 4,500)</span>
-            <span className="sm:hidden truncate">🔥 Weekly Deal: 3×12ml Attar Rs. 3,000 | 3×50ml Rs. 4,500</span>
+            <span className="hidden sm:inline truncate">🔥 Monthly Deal: 12ml Attar Rs. 1,200 (3 for Rs. 3,000) • 50ml Perfume Rs. 1,800 (3 for Rs. 4,500)</span>
+            <span className="sm:hidden truncate">🔥 Monthly Deal: 3×12ml Attar Rs. 3,000 | 3×50ml Rs. 4,500</span>
           </span>
           <span className="hidden lg:inline-block text-white/40">•</span>
           <span className="hidden lg:flex items-center gap-1 text-brand-blue-light text-[11px]">

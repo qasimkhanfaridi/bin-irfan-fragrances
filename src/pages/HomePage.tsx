@@ -27,7 +27,7 @@ export const HomePage: React.FC = () => {
       {/* 1. Sleek Brand Hero Section with Direct Scroll to Catalogue */}
       <HeroSection />
 
-      {/* 2. Weekly Trio Bundle Deal (Invictus Victory + Erba Pura + Gucci Flora) */}
+      {/* 2. Monthly Trio Bundle Deal (Invictus Victory + Erba Pura + Gucci Flora) */}
       <WeeklyTrioDealSection />
 
       {/* 3. Direct E-Commerce Catalogue */}

@@ -508,7 +508,7 @@ const ProductDetailView: React.FC<{ product: Product }> = ({ product }) => {
               </div>
             ) : (
               <span className="text-sm text-brand-slate-500">
-                {userReviews.length > 0 ? `${userReviews.length} review${userReviews.length > 1 ? 's' : ''}` : 'New this week: be the first to review'}
+                {userReviews.length > 0 ? `${userReviews.length} review${userReviews.length > 1 ? 's' : ''}` : 'New arrival: be the first to review'}
               </span>
             )}
 
