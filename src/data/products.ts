@@ -7,10 +7,10 @@ export const PRODUCTS: Product[] = [
     name: 'Weekly Signature Trio Deal (Pack of 3)',
     arabicName: 'عرض الثلاثي الفاخر',
     slug: 'weekly-signature-trio-deal',
-    tagline: 'Invictus Victory + Erba Pura + Gucci Flora — 12ml Attar, 50ml & 100ml Deals!',
+    tagline: 'Invictus Victory + Erba Pura + Gucci Flora — 50ml & 100ml Trio Deals!',
     fragranceFamily: 'Oriental & Amber',
-    shortDescription: 'This week only: Get all 3 hit scents (Invictus Victory, Erba Pura & Gucci Flora) together! Rs. 3,000 for 3 × 12ml Attar, Rs. 4,500 for 3 × 50ml, or Rs. 9,000 for 3 × 100ml.',
-    description: 'Take advantage of our Weekly Signature Trio Deal combining three of our most requested impressions: Invictus Victory (spicy lavender & vanilla power), Erba Pura (radiant citrus & white musk fruity radiance), and Gucci Flora (peony, osmanthus & sandalwood). Single 12ml Attar (1 Tola) is Rs. 1,200 (get all 3 in a velvet gift box for Rs. 3,000!). Single 50ml Extrait de Parfum spray is Rs. 1,800 (all 3 for Rs. 4,500). Single 100ml is Rs. 3,600 (all 3 for Rs. 9,000).',
+    shortDescription: 'This week only: Get all 3 hit scents (Invictus Victory, Erba Pura & Gucci Flora) together! Rs. 4,500 for 3 × 50ml or Rs. 9,000 for 3 × 100ml. Prefer oils? The Royal 12ml Attar Trio gift box is Rs. 3,000.',
+    description: 'Take advantage of our Weekly Signature Trio Deal combining three of our most requested impressions: Invictus Victory (spicy lavender & vanilla power), Erba Pura (radiant citrus & white musk fruity radiance), and Gucci Flora (peony, osmanthus & sandalwood). Single 12ml Attar (1 Tola) is Rs. 1,200 (all 3 come in the separate Royal 12ml Attar Trio gift box for Rs. 3,000). Single 50ml Extrait de Parfum spray is Rs. 1,800 (all 3 for Rs. 4,500). Single 100ml is Rs. 3,600 (all 3 for Rs. 9,000).',
     scentCharacter: 'Versatile, Crowd-Pleasing, His & Hers Trio, High Value',
     bestFor: ['Weekly Deal Lovers', 'His & Hers Combo', 'Gifting', 'Full Scent Wardrobe'],
     longevity: '10 - 12 Hours (Extrait de Parfum)',
@@ -20,7 +20,6 @@ export const PRODUCTS: Product[] = [
     baseNotes: ['Madagascar Vanilla', 'White Musk', 'Sandalwood & Amber'],
     defaultSize: '3 × 50ml',
     variants: [
-      { size: '3 × 12ml Attar', pricePKR: 3000, compareAtPKR: 3600, sku: 'BIF-WTD-12A' },
       { size: '3 × 50ml', pricePKR: 4500, compareAtPKR: 5400, sku: 'BIF-WTD-50' },
       { size: '3 × 100ml', pricePKR: 9000, compareAtPKR: 10800, sku: 'BIF-WTD-100' }
     ],
