@@ -8,7 +8,7 @@ import { PackagingShowcaseSection } from '../components/home/PackagingShowcaseSe
 import { GuidesPreviewSection } from '../components/home/GuidesPreviewSection';
 import { InstagramSection } from '../components/home/InstagramSection';
 import { SEOHead } from '../components/common/SEOHead';
-import { getStoreSchema } from '../config/seo';
+import { getStoreSchema, DEFAULT_SEO } from '../config/seo';
 
 export const HomePage: React.FC = () => {
   useEffect(() => {
@@ -18,8 +18,8 @@ export const HomePage: React.FC = () => {
   return (
     <div className="space-y-0">
       <SEOHead
-        title="Bin Irfan Fragrances | Luxury Extrait De Parfum & Perfumes Rawalpindi, Pakistan"
-        description="Official Bin Irfan Fragrances store. Handcrafted 35% Extrait de Parfum flacons, luxury perfume bundles, Same-Day Express Delivery in Rawalpindi & Islamabad on 100% Advance Payment, and fast nationwide shipping."
+        title={DEFAULT_SEO.title}
+        description={DEFAULT_SEO.description}
         canonicalPath="/"
         schema={getStoreSchema()}
       />

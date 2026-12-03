@@ -3,10 +3,12 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
   SITE_URL,
+  NOT_FOUND_PATH,
   formatPageTitle,
   getPrerenderPages,
   type PrerenderPage
 } from '../src/config/prerenderMeta';
+import { clampDescription } from '../src/config/seo';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const distDir = path.join(__dirname, '..', 'dist');
@@ -17,6 +19,7 @@ const setTagContent = (html: string, pattern: RegExp, replacement: string): stri
 const applyPageToHtml = (template: string, page: PrerenderPage, siteUrl: string): string => {
   const canonicalUrl = page.path ? `${siteUrl}/${page.path}` : `${siteUrl}/`;
   const title = formatPageTitle(page.title);
+  page = { ...page, description: clampDescription(page.description) };
   const robots = page.robots ?? 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
   const imagePath = page.image ?? '/brand/logo.jpg';
   const fullImage = imagePath.startsWith('http') ? imagePath : `${siteUrl}${imagePath}`;
@@ -126,6 +129,10 @@ const main = () => {
     const html = applyPageToHtml(template, page, SITE_URL);
     if (!page.path) {
       fs.writeFileSync(indexPath, html, 'utf8');
+      continue;
+    }
+    if (page.path === NOT_FOUND_PATH) {
+      fs.writeFileSync(path.join(distDir, '404.html'), html, 'utf8');
       continue;
     }
     const outDir = path.join(distDir, ...page.path.split('/'));

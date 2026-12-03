@@ -62,7 +62,7 @@ export const CATEGORIES: CategoryData[] = [
   {
     slug: 'womens-perfumes',
     name: "Women's Perfumes",
-    metaTitle: "Best Women's Perfumes in Pakistan | Luxury Extrait De Parfum — Bin Irfan",
+    metaTitle: "Best Women's Perfumes in Pakistan | Extrait De Parfum — Bin Irfan",
     metaDescription: "Shop luxury women's perfumes in Pakistan. Handcrafted 35% Extrait de Parfum featuring Baccarat Rouge 540, Velvet Rose, and celestial florals with intoxicating sillage. Express delivery across Pakistan.",
     keywords: "womens perfumes Pakistan, ladies perfume Rawalpindi, best perfume for women Islamabad, long lasting female perfume Pakistan, buy ladies fragrance online",
     h1: "Opulent Women's Extrait De Parfum Collection",
@@ -126,7 +126,7 @@ export const CATEGORIES: CategoryData[] = [
   {
     slug: 'oud-perfumes',
     name: "Oud Perfumes",
-    metaTitle: "Best Oud Perfumes in Pakistan | Pure Assam & Cambodian Agarwood — Bin Irfan",
+    metaTitle: "Best Oud Perfumes in Pakistan | Assam & Cambodian Oud — Bin Irfan",
     metaDescription: "Experience authentic artisanal Oud perfumes in Pakistan. Formulated with pure Assam agarwood, aged amber, and smoky birch at 35% Extrait strength. Same-day delivery Rawalpindi & Islamabad.",
     keywords: "oud perfume Pakistan, best oud in Rawalpindi, authentic agarwood perfume Islamabad, Black Oud price Pakistan, buy oud fragrance online",
     h1: "Royal Artisanal Oud & Agarwood Collection",
@@ -158,7 +158,7 @@ export const CATEGORIES: CategoryData[] = [
   {
     slug: 'extrait-de-parfum',
     name: "Extrait De Parfum",
-    metaTitle: "35% Extrait De Parfum in Pakistan | Pure Perfume Oil Flacons — Bin Irfan",
+    metaTitle: "35% Extrait De Parfum in Pakistan | Long-Lasting — Bin Irfan",
     metaDescription: "Shop authentic 35% Extrait De Parfum in Pakistan. Handcrafted with maximum perfume oil concentration for 14-18 hour beast longevity and sillage. Discover our complete collection.",
     keywords: "extrait de parfum Pakistan, 35 percent perfume concentration Pakistan, pure perfume oil Rawalpindi, longest lasting perfume Pakistan, extrait de parfum price",
     h1: "Handcrafted 35% Extrait De Parfum Collection",
@@ -190,7 +190,7 @@ export const CATEGORIES: CategoryData[] = [
   {
     slug: 'luxury-perfumes',
     name: "Luxury Perfumes",
-    metaTitle: "Luxury Perfumes Online in Pakistan | Artisanal Fragrance Atelier — Bin Irfan",
+    metaTitle: "Luxury Perfumes Online in Pakistan | Artisanal Atelier — Bin Irfan",
     metaDescription: "Experience accessible luxury perfumery in Pakistan. Handcrafted crystal flacons, French and oriental master impressions, and premium presentation boxes. Fast courier delivery.",
     keywords: "luxury perfumes Pakistan, designer impressions Rawalpindi, best luxury perfume Islamabad, imported perfumes Pakistan, high end fragrance atelier",
     h1: "Artisanal Luxury Perfumes in Pakistan",
@@ -321,7 +321,7 @@ export const CATEGORIES: CategoryData[] = [
   {
     slug: 'woody-fragrances',
     name: "Woody & Amber Fragrances",
-    metaTitle: "Best Woody & Amber Perfumes in Pakistan | Teakwood & Smoked Birch — Bin Irfan",
+    metaTitle: "Best Woody & Amber Perfumes in Pakistan — Bin Irfan",
     metaDescription: "Shop sophisticated woody, smoky, and amber perfumes by Bin Irfan Fragrances. Handcrafted with aged cedarwood, smoked birch, teakwood, and warm spices for all-day elegance.",
     keywords: "woody perfume Pakistan, amber fragrance Rawalpindi, smoked birch perfume Islamabad, teakwood perfume men, winter fragrance Pakistan",
     h1: "Sophisticated Woody & Amber Extrait Collection",

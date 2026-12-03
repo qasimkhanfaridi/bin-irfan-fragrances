@@ -3,6 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { PRODUCTS } from '../src/data/products';
 import { SITE_URL } from '../src/config/prerenderMeta';
+import { FREE_SHIPPING_FROM_PKR, SHIPPING_FEE_PKR } from '../src/config/seo';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const outPath = path.join(__dirname, '..', 'public', 'google-merchant-feed.xml');
@@ -52,7 +53,7 @@ ${additionalImages ? additionalImages + '\n' : ''}      <g:availability>${produc
       <g:shipping>
         <g:country>PK</g:country>
         <g:service>Same-Day Twin Cities / Tracked Courier Pakistan</g:service>
-        <g:price>0 PKR</g:price>
+        <g:price>${variant.pricePKR >= FREE_SHIPPING_FROM_PKR ? 0 : SHIPPING_FEE_PKR} PKR</g:price>
       </g:shipping>
     </item>`);
   }

@@ -1,4 +1,5 @@
-import { Product } from '../types/product';
+import { Product, ProductVariant } from '../types/product';
+import { PRODUCTS } from '../data/products';
 
 export const getSiteUrl = (): string => {
   if (typeof window !== 'undefined' && window.location.origin) {
@@ -9,8 +10,8 @@ export const getSiteUrl = (): string => {
 
 export const DEFAULT_SEO = {
   siteName: 'Bin Irfan Fragrances',
-  title: 'Bin Irfan Fragrances | Handcrafted 35% Extrait De Parfum & Perfumes Rawalpindi',
-  description: 'Official Bin Irfan Fragrances atelier located at Dhoke Chiragh Deen, Rawalpindi. Handcrafted 35% Extrait de Parfum flacons, Same-Day Express Delivery in Rawalpindi & Islamabad, 100% Advance Payment (Bank Transfer, EasyPaisa, JazzCash), and fast nationwide shipping.',
+  title: 'Bin Irfan Fragrances | 35% Extrait De Parfum, Rawalpindi',
+  description: 'Handcrafted 35% Extrait De Parfum and attars from our Rawalpindi atelier. Same-day delivery in Rawalpindi & Islamabad, fast shipping across Pakistan.',
   keywords: 'Bin Irfan Fragrances, same day perfume delivery Rawalpindi, same day delivery Islamabad, perfume shop Rawalpindi, perfumes in Rawalpindi, advance payment perfume Pakistan, Dhoke Chiragh Deen perfume, buy perfume Pakistan, Black Oud perfume, Extrait de Parfum Pakistan, long lasting perfumes Rawalpindi, Islamabad fragrance, designer impressions Pakistan, luxury perfume Rawalpindi, order perfume online Pakistan',
   defaultImage: '/brand/logo.jpg',
   storeAddress: {
@@ -32,6 +33,106 @@ export const DEFAULT_SEO = {
     'https://wa.me/923215186400'
   ]
 };
+
+/** Titles Google shows in full stay at or under ~65 characters. */
+export const MAX_TITLE = 65;
+/** Descriptions are cut by Google after ~160 characters. */
+export const MAX_DESCRIPTION = 160;
+
+const BRAND = 'Bin Irfan Fragrances';
+const SHORT_BRAND = 'Bin Irfan';
+
+/**
+ * Adds the brand to a page title and keeps it short enough to show in full:
+ * "Title | Bin Irfan Fragrances" -> "Title | Bin Irfan" -> "Title".
+ */
+export const formatTitle = (title: string): string => {
+  const t = title.trim();
+  if (t.includes(BRAND)) {
+    if (t.length <= MAX_TITLE) return t;
+    const shortened = t.replace(` | ${BRAND}`, ` | ${SHORT_BRAND}`).replace(` — ${BRAND}`, ` | ${SHORT_BRAND}`);
+    return shortened.length <= MAX_TITLE ? shortened : shortened.replace(/\s*[|—-]\s*Bin Irfan$/, '');
+  }
+  for (const suffix of [` | ${BRAND}`, ` | ${SHORT_BRAND}`]) {
+    if ((t + suffix).length <= MAX_TITLE) return t + suffix;
+  }
+  return t;
+};
+
+/** Trims a meta description to a whole sentence (or whole words) under MAX_DESCRIPTION. */
+export const clampDescription = (text: string, max = MAX_DESCRIPTION): string => {
+  const t = text.replace(/\s+/g, ' ').trim();
+  if (t.length <= max) return t;
+  const cut = t.slice(0, max + 1);
+  // A sentence ends at . ! ? followed by a capital letter ("Rs. 4,500" is not an end)
+  let sentenceEnd = -1;
+  for (const m of cut.matchAll(/(?<!\bRs)[.!?](?=\s+[A-Z])/g)) sentenceEnd = m.index ?? sentenceEnd;
+  if (sentenceEnd >= 90) return cut.slice(0, sentenceEnd + 1);
+  const words = t.slice(0, max - 1);
+  return words.slice(0, words.lastIndexOf(' ')).replace(/[\s,;:(—-]+$/, '') + '…';
+};
+
+/** Title for a product page: name + concentration when it fits, otherwise just the name. */
+export const productPageTitle = (product: Product): string => {
+  const withConcentration = formatTitle(`${product.name} — Extrait De Parfum`);
+  return withConcentration.length <= MAX_TITLE && withConcentration.includes('Bin Irfan')
+    ? withConcentration
+    : formatTitle(product.name);
+};
+
+/** Meta description for a product page, always under MAX_DESCRIPTION. */
+export const productMetaDescription = (product: Product): string => {
+  const minPrice = Math.min(...product.variants.map(v => v.pricePKR));
+  const lead = product.shortDescription.replace(/\s+/g, ' ').trim();
+  const tail = ` From Rs. ${minPrice.toLocaleString('en-PK')}. Same-day delivery in Rawalpindi & Islamabad.`;
+  return lead.length + tail.length <= MAX_DESCRIPTION ? lead + tail : clampDescription(lead + tail);
+};
+
+export type Crumb = { name: string; path: string };
+
+/** Schema.org BreadcrumbList for a trail such as Home > Shop > Product. */
+export const getBreadcrumbSchema = (trail: Crumb[], siteUrl = getSiteUrl()) => ({
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: trail.map((c, i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    name: c.name,
+    item: c.path === '/' ? `${siteUrl}/` : `${siteUrl}${c.path}`
+  }))
+});
+
+/** Shipping matches the checkout: free from Rs. 5,000, otherwise Rs. 250. */
+export const FREE_SHIPPING_FROM_PKR = 5000;
+export const SHIPPING_FEE_PKR = 250;
+
+const returnPolicySchema = {
+  '@type': 'MerchantReturnPolicy',
+  applicableCountry: 'PK',
+  returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
+  merchantReturnDays: 7,
+  returnMethod: 'https://schema.org/ReturnByMail',
+  // Customer pays return postage on change-of-mind returns (atelier covers damaged items)
+  returnFees: 'https://schema.org/ReturnFeesCustomerResponsibility',
+  refundType: 'https://schema.org/FullRefund'
+};
+
+const shippingSchemaFor = (pricePKR: number) => ({
+  '@type': 'OfferShippingDetails',
+  shippingRate: {
+    '@type': 'MonetaryAmount',
+    value: pricePKR >= FREE_SHIPPING_FROM_PKR ? 0 : SHIPPING_FEE_PKR,
+    currency: 'PKR'
+  },
+  shippingDestination: { '@type': 'DefinedRegion', addressCountry: 'PK' },
+  deliveryTime: {
+    '@type': 'ShippingDeliveryTime',
+    handlingTime: { '@type': 'QuantitativeValue', minValue: 0, maxValue: 1, unitCode: 'DAY' },
+    transitTime: { '@type': 'QuantitativeValue', minValue: 0, maxValue: 3, unitCode: 'DAY' }
+  }
+});
+
+const allPrices = (): number[] => PRODUCTS.flatMap(p => p.variants.map(v => v.pricePKR));
 
 /**
  * Generates Schema.org Store and Organization structured data
@@ -59,7 +160,7 @@ export const getStoreSchema = (siteUrl = getSiteUrl()) => {
         description: DEFAULT_SEO.description,
         telephone: DEFAULT_SEO.contact.phone,
         email: DEFAULT_SEO.contact.email,
-        priceRange: 'PKR 2,450 - PKR 8,500',
+        priceRange: `PKR ${Math.min(...allPrices()).toLocaleString('en-PK')} - PKR ${Math.max(...allPrices()).toLocaleString('en-PK')}`,
         currenciesAccepted: 'PKR',
         paymentAccepted: 'Bank Transfer, EasyPaisa, JazzCash, Raast (Advance Payment Only)',
         address: {
@@ -134,14 +235,26 @@ export const getStoreSchema = (siteUrl = getSiteUrl()) => {
 };
 
 /**
- * Generates Schema.org Product structured data with Offer & Review schemas
- * directly driving rich snippets (Price, InStock, Stars) in Google Search
+ * Schema.org Product with one Offer per size (price, stock, shipping, returns).
+ * Ratings are only sent when the product has real reviews (reviewsCount > 0).
  */
 export const getProductSchema = (product: Product, siteUrl = getSiteUrl()) => {
-  const minPrice = Math.min(...product.variants.map(v => v.pricePKR));
-  const maxPrice = Math.max(...product.variants.map(v => v.pricePKR));
   const fullImageUrl = product.image.startsWith('http') ? product.image : `${siteUrl}${product.image}`;
   const productUrl = `${siteUrl}/product/${product.slug}`;
+  const offerFor = (variant: ProductVariant) => ({
+    '@type': 'Offer',
+    name: `${product.name} — ${variant.size}`,
+    sku: variant.sku,
+    price: variant.pricePKR,
+    priceCurrency: 'PKR',
+    priceValidUntil: '2027-12-31',
+    itemCondition: 'https://schema.org/NewCondition',
+    availability: product.inStock ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock',
+    url: productUrl,
+    seller: { '@type': 'Organization', name: BRAND },
+    hasMerchantReturnPolicy: returnPolicySchema,
+    shippingDetails: shippingSchemaFor(variant.pricePKR)
+  });
 
   return {
     '@context': 'https://schema.org',
@@ -153,143 +266,18 @@ export const getProductSchema = (product: Product, siteUrl = getSiteUrl()) => {
     image: [fullImageUrl],
     sku: product.variants[0]?.sku || `BIF-${product.id.toUpperCase()}`,
     mpn: `BIF-${product.id}`,
-    brand: {
-      '@type': 'Brand',
-      name: 'Bin Irfan Fragrances'
-    },
+    brand: { '@type': 'Brand', name: BRAND },
     category: product.category === 'bundle' ? 'Perfume Gift Set & Bundle' : 'Extrait De Parfum Perfume',
-    // Products with no reviews yet (new launches) send no rating data to Google.
     ...(product.reviewsCount > 0 ? {
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: product.rating.toString(),
-      reviewCount: product.reviewsCount.toString(),
-      bestRating: '5',
-      worstRating: '1'
-    },
-    review: [
-      {
-        '@type': 'Review',
-        reviewRating: {
-          '@type': 'Rating',
-          ratingValue: '5',
-          bestRating: '5'
-        },
-        author: {
-          '@type': 'Person',
-          name: 'Hamza K.'
-        },
-        datePublished: '2026-09-15',
-        reviewBody: `Exceptional 35% Extrait De Parfum formulation with enduring sillage and authentic packaging. Handcrafted quality by Bin Irfan Fragrances.`
-      },
-      {
-        '@type': 'Review',
-        reviewRating: {
-          '@type': 'Rating',
-          ratingValue: '5',
-          bestRating: '5'
-        },
-        author: {
-          '@type': 'Person',
-          name: 'Fatima Z.'
-        },
-        datePublished: '2026-10-10',
-        reviewBody: `Magnificent scent profile and all-day longevity. Presentation box and crystal cap feel boutique-grade.`
+      aggregateRating: {
+        '@type': 'AggregateRating',
+        ratingValue: product.rating.toString(),
+        reviewCount: product.reviewsCount.toString(),
+        bestRating: '5',
+        worstRating: '1'
       }
-    ],
     } : {}),
-    offers: {
-      '@type': 'AggregateOffer',
-      priceCurrency: 'PKR',
-      lowPrice: minPrice,
-      highPrice: maxPrice,
-      offerCount: product.variants.length,
-      hasMerchantReturnPolicy: {
-        '@type': 'MerchantReturnPolicy',
-        applicableCountry: 'PK',
-        returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
-        merchantReturnDays: 7,
-        returnMethod: 'https://schema.org/ReturnByMail',
-        returnFees: 'https://schema.org/FreeReturn',
-        refundType: 'https://schema.org/FullRefund'
-      },
-      shippingDetails: {
-        '@type': 'OfferShippingDetails',
-        shippingRate: {
-          '@type': 'MonetaryAmount',
-          value: 0,
-          currency: 'PKR'
-        },
-        shippingDestination: {
-          '@type': 'DefinedRegion',
-          addressCountry: 'PK'
-        },
-        deliveryTime: {
-          '@type': 'ShippingDeliveryTime',
-          handlingTime: {
-            '@type': 'QuantitativeValue',
-            minValue: 0,
-            maxValue: 1,
-            unitCode: 'DAY'
-          },
-          transitTime: {
-            '@type': 'QuantitativeValue',
-            minValue: 0,
-            maxValue: 3,
-            unitCode: 'DAY'
-          }
-        }
-      },
-      offers: product.variants.map(variant => ({
-        '@type': 'Offer',
-        price: variant.pricePKR,
-        priceCurrency: 'PKR',
-        priceValidUntil: '2027-12-31',
-        itemCondition: 'https://schema.org/NewCondition',
-        availability: product.inStock ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock',
-        url: productUrl,
-        seller: {
-          '@type': 'Organization',
-          name: 'Bin Irfan Fragrances'
-        },
-        hasMerchantReturnPolicy: {
-          '@type': 'MerchantReturnPolicy',
-          applicableCountry: 'PK',
-          returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
-          merchantReturnDays: 7,
-          returnMethod: 'https://schema.org/ReturnByMail',
-          returnFees: 'https://schema.org/FreeReturn',
-          refundType: 'https://schema.org/FullRefund'
-        },
-        shippingDetails: {
-          '@type': 'OfferShippingDetails',
-          shippingRate: {
-            '@type': 'MonetaryAmount',
-            value: 0,
-            currency: 'PKR'
-          },
-          shippingDestination: {
-            '@type': 'DefinedRegion',
-            addressCountry: 'PK'
-          },
-          deliveryTime: {
-            '@type': 'ShippingDeliveryTime',
-            handlingTime: {
-              '@type': 'QuantitativeValue',
-              minValue: 0,
-              maxValue: 1,
-              unitCode: 'DAY'
-            },
-            transitTime: {
-              '@type': 'QuantitativeValue',
-              minValue: 0,
-              maxValue: 3,
-              unitCode: 'DAY'
-            }
-          }
-        }
-      }))
-    }
+    offers: product.variants.map(offerFor)
   };
 };
 

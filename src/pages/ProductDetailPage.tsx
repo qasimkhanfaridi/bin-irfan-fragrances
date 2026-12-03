@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { useParams, Link, useNavigate, Navigate } from 'react-router-dom';
+import { useParams, Link, useNavigate } from 'react-router-dom';
 import { PRODUCTS } from '../data/products';
 import { useCart } from '../context/CartContext';
 import { useWishlist } from '../context/WishlistContext';
@@ -24,7 +24,8 @@ import {
   Edit3
 } from 'lucide-react';
 import { SEOHead } from '../components/common/SEOHead';
-import { getProductSchema } from '../config/seo';
+import { NotFoundPage } from './NotFoundPage';
+import { getProductSchema, productPageTitle, productMetaDescription } from '../config/seo';
 import { WriteReviewModal, UserSubmittedReview } from '../components/common/WriteReviewModal';
 import { Product } from '../types/product';
 
@@ -33,7 +34,7 @@ export const ProductDetailPage: React.FC = () => {
   const product = PRODUCTS.find(p => p.slug === slug);
 
   if (!product) {
-    return <Navigate to="/shop" replace />;
+    return <NotFoundPage />;
   }
 
   return <ProductDetailView product={product} />;
@@ -64,7 +65,6 @@ const ProductDetailView: React.FC<{ product: Product }> = ({ product }) => {
 
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = `${product.name} | Bin Irfan Fragrances`;
     setSelectedImage(product.image);
     setSelectedSize(product.defaultSize);
     try {
@@ -102,8 +102,8 @@ const ProductDetailView: React.FC<{ product: Product }> = ({ product }) => {
   return (
     <div className="min-h-screen bg-brand-light-bg pt-6 pb-24 sm:py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
       <SEOHead
-        title={`${product.name} — 35% Extrait De Parfum`}
-        description={`Buy ${product.name} by Bin Irfan Fragrances. ${product.shortDescription || product.tagline} Handcrafted 35% concentration Extrait with long-lasting sillage. Same-Day Delivery in Rawalpindi & Islamabad on Advance Payment.`}
+        title={productPageTitle(product)}
+        description={productMetaDescription(product)}
         keywords={`${product.name}, buy ${product.name} Pakistan, Bin Irfan ${product.name}, ${product.fragranceFamily}, same day perfume delivery Rawalpindi, perfume Islamabad, advance payment`}
         image={product.image}
         canonicalPath={`/product/${product.slug}`}
@@ -488,10 +488,10 @@ const ProductDetailView: React.FC<{ product: Product }> = ({ product }) => {
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
           <div>
             <h3 className="font-serif text-2xl sm:text-3xl font-bold text-brand-slate-900">
-              Verified Fragrance Reviews
+              Customer Reviews
             </h3>
             <p className="text-xs text-brand-slate-500 mt-1">
-              Real experiences from scent enthusiasts across Pakistan
+              Reviews from customers who bought this scent
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-4">
@@ -558,76 +558,11 @@ const ProductDetailView: React.FC<{ product: Product }> = ({ product }) => {
           </div>
         )}
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <div className="p-6 rounded-2xl bg-white border border-brand-slate-200/80 shadow-soft space-y-3">
-            <div className="flex items-center justify-between">
-              <div className="flex items-center gap-1 text-amber-400">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="w-3.5 h-3.5 fill-current" />
-                ))}
-              </div>
-              <span className="text-[11px] text-brand-slate-400">3 days ago</span>
-            </div>
-            <p className="text-xs font-semibold text-brand-slate-900">
-              "Unbelievable longevity in Karachi heat!"
-            </p>
-            <p className="text-xs text-brand-slate-600 leading-relaxed font-light">
-              Lasted easily 12+ hours on my shirt. The sillage is smooth and expensive without any harsh chemical after-smell.
-            </p>
-            <div className="pt-2 border-t border-brand-slate-100 flex items-center justify-between text-[11px]">
-              <span className="font-medium text-brand-slate-800">Hamza K. — Lahore</span>
-              <span className="text-emerald-600 font-semibold flex items-center gap-1">
-                <CheckCircle2 className="w-3 h-3" /> Verified Buyer
-              </span>
-            </div>
-          </div>
-
-          <div className="p-6 rounded-2xl bg-white border border-brand-slate-200/80 shadow-soft space-y-3">
-            <div className="flex items-center justify-between">
-              <div className="flex items-center gap-1 text-amber-400">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="w-3.5 h-3.5 fill-current" />
-                ))}
-              </div>
-              <span className="text-[11px] text-brand-slate-400">1 week ago</span>
-            </div>
-            <p className="text-xs font-semibold text-brand-slate-900">
-              "Packaging matches international luxury houses."
-            </p>
-            <p className="text-xs text-brand-slate-600 leading-relaxed font-light">
-              The presentation box with the Bin Irfan medallion looks stunning on my vanity dresser. Extremely fast same-day delivery in Islamabad.
-            </p>
-            <div className="pt-2 border-t border-brand-slate-100 flex items-center justify-between text-[11px]">
-              <span className="font-medium text-brand-slate-800">Fatima Z. — Islamabad</span>
-              <span className="text-emerald-600 font-semibold flex items-center gap-1">
-                <CheckCircle2 className="w-3 h-3" /> Verified Buyer
-              </span>
-            </div>
-          </div>
-
-          <div className="p-6 rounded-2xl bg-white border border-brand-slate-200/80 shadow-soft space-y-3">
-            <div className="flex items-center justify-between">
-              <div className="flex items-center gap-1 text-amber-400">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="w-3.5 h-3.5 fill-current" />
-                ))}
-              </div>
-              <span className="text-[11px] text-brand-slate-400">2 weeks ago</span>
-            </div>
-            <p className="text-xs font-semibold text-brand-slate-900">
-              "Instant compliments at evening events."
-            </p>
-            <p className="text-xs text-brand-slate-600 leading-relaxed font-light">
-              Everyone asked what perfume I was wearing. The dry-down is magnificent. Ordered a second bottle as a gift.
-            </p>
-            <div className="pt-2 border-t border-brand-slate-100 flex items-center justify-between text-[11px]">
-              <span className="font-medium text-brand-slate-800">Dr. Tariq M. — Rawalpindi</span>
-              <span className="text-emerald-600 font-semibold flex items-center gap-1">
-                <CheckCircle2 className="w-3 h-3" /> Verified Buyer
-              </span>
-            </div>
-          </div>
-        </div>
+        {userReviews.length === 0 && (
+          <p className="text-sm text-brand-slate-500 rounded-2xl border border-dashed border-brand-slate-200 bg-brand-slate-50/60 px-5 py-6 text-center">
+            No reviews yet for {product.name}. Bought it? Tap <strong>Write a Review</strong> and tell others how it wears.
+          </p>
+        )}
       </div>
 
       {/* Product Specific FAQ & Quality Guarantees */}

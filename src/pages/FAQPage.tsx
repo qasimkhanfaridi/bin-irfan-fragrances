@@ -8,7 +8,6 @@ export const FAQPage: React.FC = () => {
 
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = "Frequently Asked Questions | Bin Irfan Fragrances";
   }, []);
 
   const faqs = [

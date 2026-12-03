@@ -1,5 +1,6 @@
 import React, { useEffect } from 'react';
-import { Link, Navigate, useParams } from 'react-router-dom';
+import { Link, useParams } from 'react-router-dom';
+import { NotFoundPage } from './NotFoundPage';
 import { ChevronRight, Clock } from 'lucide-react';
 import { getGuideBySlug, GUIDES } from '../data/guides';
 import { PRODUCTS } from '../data/products';
@@ -16,7 +17,7 @@ export const GuideArticlePage: React.FC = () => {
   }, [slug]);
 
   if (!guide) {
-    return <Navigate to="/guides" replace />;
+    return <NotFoundPage />;
   }
 
   const relatedProducts = (guide.relatedProductSlugs ?? [])
@@ -31,7 +32,7 @@ export const GuideArticlePage: React.FC = () => {
   return (
     <article className="min-h-screen bg-brand-light-bg py-10 px-4 sm:px-6 lg:px-8 max-w-3xl mx-auto">
       <SEOHead
-        title={guide.title}
+        title={guide.metaTitle ?? guide.title}
         description={guide.description}
         keywords={guide.keywords}
         canonicalPath={`/guides/${guide.slug}`}

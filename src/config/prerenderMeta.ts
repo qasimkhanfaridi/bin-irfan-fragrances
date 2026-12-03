@@ -1,7 +1,15 @@
 import { PRODUCTS } from '../data/products';
 import { GUIDES } from '../data/guides';
 import { CATEGORIES } from '../data/categories';
-import { DEFAULT_SEO, getProductSchema, getStoreSchema } from './seo';
+import {
+  DEFAULT_SEO,
+  getProductSchema,
+  getStoreSchema,
+  getBreadcrumbSchema,
+  formatTitle,
+  productPageTitle,
+  productMetaDescription
+} from './seo';
 import { getArticleSchema } from './guideSchema';
 
 export const SITE_URL = 'https://www.binirfanfragrances.com';
@@ -26,8 +34,10 @@ const escapeHtml = (value: string): string =>
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;');
 
-export const formatPageTitle = (title: string): string =>
-  title.includes('Bin Irfan Fragrances') ? title : `${title} | Bin Irfan Fragrances`;
+export const formatPageTitle = formatTitle;
+
+/** Path written as dist/404.html (served by Vercel with a 404 status). */
+export const NOT_FOUND_PATH = '404.html';
 
 const shell = (heading: string, subheading: string, mainHtml: string): string => `
       <header style="padding: 24px; text-align: center; border-bottom: 1px solid #e2e8f0; background: #ffffff;">
@@ -94,7 +104,7 @@ export function getPrerenderPages(siteUrl = SITE_URL): PrerenderPage[] {
   // Homepage
   pages.push({
     path: '',
-    title: 'Bin Irfan Fragrances | Perfume Atelier Rawalpindi — Luxury Extrait De Parfum Pakistan',
+    title: DEFAULT_SEO.title,
     description: DEFAULT_SEO.description,
     keywords: DEFAULT_SEO.keywords,
     ogType: 'website',
@@ -116,9 +126,25 @@ export function getPrerenderPages(siteUrl = SITE_URL): PrerenderPage[] {
     path: 'shop',
     title: 'Shop All Luxury Fragrances & Extrait De Parfum',
     description:
-      'Browse the complete Bin Irfan Fragrances collection. Handcrafted 35% Extrait de Parfum with same-day delivery in Rawalpindi & Islamabad on 100% advance payment.',
+      'Browse the complete Bin Irfan Fragrances collection. Handcrafted 35% Extrait de Parfum with same-day delivery in Rawalpindi & Islamabad.',
     keywords:
       'shop perfumes online Pakistan, Bin Irfan Fragrances collection, buy Extrait de parfum Rawalpindi, fragrance catalogue Pakistan',
+    schema: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'ItemList',
+        name: 'All Bin Irfan Fragrances',
+        url: `${siteUrl}/shop`,
+        numberOfItems: PRODUCTS.length,
+        itemListElement: PRODUCTS.map((p, idx) => ({
+          '@type': 'ListItem',
+          position: idx + 1,
+          name: p.name,
+          url: `${siteUrl}/product/${p.slug}`
+        }))
+      },
+      getBreadcrumbSchema([{ name: 'Home', path: '/' }, { name: 'Shop', path: '/shop' }], siteUrl)
+    ],
     bodyHtml: shell(
       'Shop all fragrances',
       'Complete 35% Extrait De Parfum catalogue',
@@ -132,25 +158,59 @@ export function getPrerenderPages(siteUrl = SITE_URL): PrerenderPage[] {
 
   // Product Detail Pages
   for (const product of PRODUCTS) {
-    const minPrice = Math.min(...product.variants.map(v => v.pricePKR));
-    const imageUrl = product.image.startsWith('http') ? product.image : product.image;
+    const imageUrl = product.image;
     pages.push({
       path: `product/${product.slug}`,
-      title: `${product.name} — 35% Extrait De Parfum`,
-      description: `Buy ${product.name} by Bin Irfan Fragrances. ${product.shortDescription} Handcrafted 35% Extrait with long-lasting projection. Same-day delivery Rawalpindi & Islamabad on advance payment.`,
+      title: productPageTitle(product),
+      description: productMetaDescription(product),
       keywords: `${product.name}, buy ${product.name} Pakistan, ${product.fragranceFamily}, perfume Rawalpindi`,
       ogType: 'product',
       image: imageUrl,
-      schema: getProductSchema(product, siteUrl),
+      schema: [
+        getProductSchema(product, siteUrl),
+        getBreadcrumbSchema(
+          [
+            { name: 'Home', path: '/' },
+            { name: 'Shop', path: '/shop' },
+            { name: product.name, path: `/product/${product.slug}` }
+          ],
+          siteUrl
+        )
+      ],
       bodyHtml: shell(
         product.name,
         product.tagline,
-        `<section>
+        `<nav aria-label="Breadcrumb" style="font-size: 13px; margin-bottom: 16px;"><a href="/">Home</a> › <a href="/shop">Shop</a> › ${escapeHtml(product.name)}</nav>
+          <section>
             <p>${escapeHtml(product.description)}</p>
-            <p><strong>Fragrance family:</strong> ${escapeHtml(product.fragranceFamily)} · <strong>Rs. ${minPrice.toLocaleString('en-PK')} PKR</strong></p>
             <p><img src="${escapeHtml(product.image)}" alt="${escapeHtml(
               product.name
-            )} Extrait De Parfum by Bin Irfan Fragrances" width="480" loading="lazy" /></p>
+            )} Extrait De Parfum by Bin Irfan Fragrances" width="480" height="480" loading="lazy" /></p>
+            <h2>Sizes and prices</h2>
+            <ul>${product.variants
+              .map(
+                v =>
+                  `<li>${escapeHtml(v.size)}: <strong>Rs. ${v.pricePKR.toLocaleString('en-PK')}</strong>${
+                    v.compareAtPKR ? ` <s>Rs. ${v.compareAtPKR.toLocaleString('en-PK')}</s>` : ''
+                  }</li>`
+              )
+              .join('')}</ul>
+            <h2>Scent notes</h2>
+            <ul>
+              ${product.topNotes.length ? `<li><strong>Top:</strong> ${escapeHtml(product.topNotes.join(', '))}</li>` : ''}
+              ${product.heartNotes.length ? `<li><strong>Heart:</strong> ${escapeHtml(product.heartNotes.join(', '))}</li>` : ''}
+              ${product.baseNotes.length ? `<li><strong>Base:</strong> ${escapeHtml(product.baseNotes.join(', '))}</li>` : ''}
+            </ul>
+            <h2>How it wears</h2>
+            <ul>
+              <li><strong>Fragrance family:</strong> ${escapeHtml(product.fragranceFamily)}</li>
+              <li><strong>Character:</strong> ${escapeHtml(product.scentCharacter)}</li>
+              <li><strong>Longevity:</strong> ${escapeHtml(product.longevity)}</li>
+              <li><strong>Projection:</strong> ${escapeHtml(product.projection)}</li>
+              ${product.bestFor.length ? `<li><strong>Best for:</strong> ${escapeHtml(product.bestFor.join(', '))}</li>` : ''}
+            </ul>
+            ${product.impressionNote ? `<p><em>${escapeHtml(product.impressionNote)}</em></p>` : ''}
+            <p>Handcrafted 35% Extrait De Parfum. Same-day delivery in Rawalpindi &amp; Islamabad, 1–3 day courier across Pakistan. Free shipping from Rs. 5,000. Order on WhatsApp +92 321 5186400.</p>
             <p><a href="/shop">← Back to shop</a></p>
           </section>`
       )
@@ -201,7 +261,11 @@ export function getPrerenderPages(siteUrl = SITE_URL): PrerenderPage[] {
       description: category.metaDescription,
       keywords: category.keywords,
       ogType: 'website',
-      schema: [itemListSchema, faqSchema],
+      schema: [
+        itemListSchema,
+        faqSchema,
+        getBreadcrumbSchema([{ name: 'Home', path: '/' }, { name: category.name, path: `/${category.slug}` }], siteUrl)
+      ],
       bodyHtml: shell(
         category.h1,
         category.tagline,
@@ -439,14 +503,40 @@ export function getPrerenderPages(siteUrl = SITE_URL): PrerenderPage[] {
       .join('');
     pages.push({
       path: `guides/${guide.slug}`,
-      title: guide.title,
+      title: guide.metaTitle ?? guide.title,
       description: guide.description,
       keywords: guide.keywords,
       ogType: 'article',
-      schema: getArticleSchema(guide),
+      schema: [
+        getArticleSchema(guide),
+        getBreadcrumbSchema(
+          [
+            { name: 'Home', path: '/' },
+            { name: 'Guides', path: '/guides' },
+            { name: guide.title, path: `/guides/${guide.slug}` }
+          ],
+          siteUrl
+        )
+      ],
       bodyHtml: shell(guide.title, `${guide.readMinutes} min read`, `<section>${bodySections}</section>`)
     });
   }
+
+  // Not-found page: written to dist/404.html, never listed in the sitemap
+  pages.push({
+    path: NOT_FOUND_PATH,
+    title: 'Page not found',
+    description: 'This page does not exist. Browse the Bin Irfan Fragrances collection or contact us on WhatsApp.',
+    robots: 'noindex, follow',
+    bodyHtml: shell(
+      'Page not found',
+      'Error 404',
+      `<section>
+          <p>The page you are looking for has moved or never existed.</p>
+          <p><a href="/shop">Shop all fragrances</a> · <a href="/">Back to home</a> · <a href="https://wa.me/923215186400">WhatsApp +92 321 5186400</a></p>
+        </section>`
+    )
+  });
 
   return pages;
 }

@@ -3,62 +3,76 @@
     {
       "source": "/sitemap.xml",
       "headers": [
-        {
-          "key": "Content-Type",
-          "value": "application/xml; charset=utf-8"
-        },
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=86400, stale-while-revalidate=43200"
-        }
+        { "key": "Content-Type", "value": "application/xml; charset=utf-8" },
+        { "key": "Cache-Control", "value": "public, max-age=86400, stale-while-revalidate=43200" }
       ]
     },
     {
       "source": "/robots.txt",
       "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/plain; charset=utf-8"
-        },
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=86400"
-        }
+        { "key": "Content-Type", "value": "text/plain; charset=utf-8" },
+        { "key": "Cache-Control", "value": "public, max-age=86400" }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    },
+    {
+      "source": "/(products|banners|brand)/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=604800, stale-while-revalidate=86400" }
+      ]
+    },
+    {
+      "source": "/(favicon.*|apple-touch-icon.png|android-chrome-.*|site.webmanifest)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=604800" }
       ]
     },
     {
       "source": "/(.*)",
       "headers": [
-        {
-          "key": "X-Content-Type-Options",
-          "value": "nosniff"
-        },
-        {
-          "key": "X-Frame-Options",
-          "value": "SAMEORIGIN"
-        },
-        {
-          "key": "X-XSS-Protection",
-          "value": "1; mode=block"
-        },
-        {
-          "key": "Referrer-Policy",
-          "value": "strict-origin-when-cross-origin"
-        }
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+        { "key": "X-XSS-Protection", "value": "1; mode=block" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
       ]
     }
   ],
   "redirects": [
-    {
-      "source": "/shop/:slug",
-      "destination": "/product/:slug",
-      "permanent": true
-    }
+    { "source": "/shop/:slug", "destination": "/product/:slug", "permanent": true },
+    { "source": "/product/weekly-signature-trio-deal", "destination": "/product/monthly-signature-trio-deal", "permanent": true },
+
+    { "source": "/perfumes-in-rawalpindi", "destination": "/perfume-shop-rawalpindi", "permanent": true },
+    { "source": "/perfume-rawalpindi", "destination": "/perfume-shop-rawalpindi", "permanent": true },
+    { "source": "/rawalpindi", "destination": "/perfume-shop-rawalpindi", "permanent": true },
+    { "source": "/perfumes-in-islamabad", "destination": "/perfume-delivery-islamabad", "permanent": true },
+    { "source": "/perfume-islamabad", "destination": "/perfume-delivery-islamabad", "permanent": true },
+    { "source": "/islamabad", "destination": "/perfume-delivery-islamabad", "permanent": true },
+    { "source": "/buy-perfumes-online-pakistan", "destination": "/online-perfume-store-pakistan", "permanent": true },
+    { "source": "/perfumes-pakistan", "destination": "/online-perfume-store-pakistan", "permanent": true },
+    { "source": "/perfume-prices-pakistan", "destination": "/online-perfume-store-pakistan", "permanent": true },
+    { "source": "/men", "destination": "/mens-perfumes", "permanent": true },
+    { "source": "/women", "destination": "/womens-perfumes", "permanent": true },
+    { "source": "/unisex", "destination": "/unisex-perfumes", "permanent": true },
+    { "source": "/oud", "destination": "/oud-perfumes", "permanent": true },
+    { "source": "/gift-sets", "destination": "/perfume-gift-sets", "permanent": true },
+    { "source": "/best-sellers", "destination": "/shop?filter=bestsellers", "permanent": true },
+    { "source": "/delivery-information", "destination": "/policies/shipping", "permanent": true },
+    { "source": "/our-story", "destination": "/about", "permanent": true },
+    { "source": "/privacy-policy", "destination": "/policies/privacy", "permanent": true },
+    { "source": "/shipping-policy", "destination": "/policies/shipping", "permanent": true },
+    { "source": "/refund-policy", "destination": "/policies/returns", "permanent": true },
+    { "source": "/terms", "destination": "/policies/terms", "permanent": true },
+    { "source": "/returns", "destination": "/policies/returns", "permanent": true },
+    { "source": "/track", "destination": "/track-order", "permanent": true },
+    { "source": "/tracking", "destination": "/track-order", "permanent": true }
   ],
   "rewrites": [
-    {
-      "source": "/(.*)",
-      "destination": "/index.html"
-    }
+    { "source": "/admin", "destination": "/index.html" },
+    { "source": "/admin/(.*)", "destination": "/index.html" }
   ]
 }

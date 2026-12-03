@@ -9,7 +9,6 @@ export const PackagingPage: React.FC = () => {
 
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = "Packaging & Craftsmanship Blueprint | Bin Irfan Fragrances";
   }, []);
 
   const copyToClipboard = (text: string, id: string) => {

@@ -1,6 +1,8 @@
 export type GuideArticle = {
   slug: string;
   title: string;
+  /** Shorter title for search results when the on-page title is too long. */
+  metaTitle?: string;
   description: string;
   keywords: string;
   published: string;
@@ -115,6 +117,7 @@ export const GUIDES: GuideArticle[] = [
   },
   {
     slug: 'best-perfume-shops-in-rawalpindi',
+    metaTitle: 'Best Perfume Shops in Rawalpindi: Buying Guide',
     title: 'Best Perfume Shops in Rawalpindi: Top Fragrance Stores & Local Buying Guide',
     description:
       'Looking for the best perfume shops in Rawalpindi? Complete guide comparing Saddar markets, commercial outlets, and luxury ateliers like Bin Irfan Fragrances for 35% Extrait longevity.',
@@ -308,6 +311,7 @@ export const GUIDES: GuideArticle[] = [
   // 9. Best Office & Executive Perfumes for Men in Pakistan
   {
     slug: 'best-office-perfumes-pakistan-men',
+    metaTitle: 'Best Office Perfumes for Men in Pakistan',
     title: 'Best Office & Executive Perfumes for Men in Pakistan (Corporate Scent Guide)',
     description:
       'Top professional fragrance choices for corporate settings in Islamabad, Lahore, and Karachi. How to project authority without overpowering boardroom air-conditioning.',
@@ -343,6 +347,7 @@ export const GUIDES: GuideArticle[] = [
   // 10. Best Wedding and Bridal Perfumes in Pakistan (Barat & Walima Guide)
   {
     slug: 'best-wedding-perfumes-pakistan',
+    metaTitle: 'Best Wedding Perfumes in Pakistan: Barat, Mehndi, Walima',
     title: 'Best Wedding & Bridal Perfumes in Pakistan: Barat, Mehndi & Walima Guide',
     description:
       'Grand fragrances for Pakistani weddings. Royal ouds, intoxicating ambers, and Damask rose extraits designed to cut through banquet hall crowds and last through dawn.',

@@ -85,9 +85,9 @@ for (const pSlug of productDirs) {
   const reviewed = (PRODUCTS.find(p => p.slug === pSlug)?.reviewsCount ?? 0) > 0;
   const hasReview = html.includes('"@type": "Review"') || html.includes('"@type":"Review"');
   const hasRating = html.includes('aggregateRating') || html.includes('AggregateRating');
-  if (reviewed && !hasReview) throw new Error(`FAIL: Missing Review schema in product/${pSlug}`);
   if (reviewed && !hasRating) throw new Error(`FAIL: Missing aggregateRating in product/${pSlug}`);
-  if (!reviewed && (hasReview || hasRating)) {
+  if (hasReview) throw new Error(`FAIL: product/${pSlug} carries hand-written Review markup`);
+  if (!reviewed && hasRating) {
     throw new Error(`FAIL: product/${pSlug} has no reviews but carries rating markup`);
   }
   if (!html.includes(`<link rel="canonical" href="https://www.binirfanfragrances.com/product/${pSlug}"`)) {
@@ -124,4 +124,33 @@ if (!natHtml.includes('Lahore') || !natHtml.includes('Karachi') || !natHtml.incl
 }
 console.log('✅ PASS: National Pakistan Store page verified with courier logistics & provincial transit times');
 
-console.log('--- ALL 6 TEST SUITES PASSED WITH ZERO ERRORS ---');
+// 7. Real 404 page, short titles/descriptions, no invented reviews anywhere
+const notFoundPath = path.join(distDir, '404.html');
+if (!fs.existsSync(notFoundPath)) throw new Error('FAIL: dist/404.html missing (unknown URLs would not return 404)');
+if (!fs.readFileSync(notFoundPath, 'utf8').includes('noindex')) throw new Error('FAIL: 404.html must be noindex');
+if (sitemap.includes('404')) throw new Error('FAIL: sitemap lists the 404 page');
+const htmlFiles: string[] = [];
+(function walk(dir: string) {
+  for (const item of fs.readdirSync(dir)) {
+    const full = path.join(dir, item);
+    if (fs.statSync(full).isDirectory()) walk(full);
+    else if (item.endsWith('.html')) htmlFiles.push(full);
+  }
+})(distDir);
+const longTitles: string[] = [];
+const longDescriptions: string[] = [];
+for (const file of htmlFiles) {
+  const html = fs.readFileSync(file, 'utf8');
+  const rel = path.relative(distDir, file);
+  const title = (html.match(/<title>([^<]*)<\/title>/) || [])[1] || '';
+  const desc = (html.match(/<meta name="description" content="([^"]*)"/) || [])[1] || '';
+  const decode = (s: string) => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"');
+  if (decode(title).length > 70) longTitles.push(`${rel} (${decode(title).length})`);
+  if (decode(desc).length > 160) longDescriptions.push(`${rel} (${decode(desc).length})`);
+  if (/Hamza K\.|Fatima Z\./.test(html)) throw new Error(`FAIL: invented review names found in ${rel}`);
+}
+if (longDescriptions.length) throw new Error(`FAIL: descriptions over 160 chars: ${longDescriptions.join(', ')}`);
+if (longTitles.length) console.warn(`⚠️  Titles over 70 chars (shown cut off in Google): ${longTitles.join(', ')}`);
+console.log(`✅ PASS: 404.html is noindex, ${htmlFiles.length} pages have descriptions ≤160 chars, no invented reviews`);
+
+console.log('--- ALL 7 TEST SUITES PASSED WITH ZERO ERRORS ---');
