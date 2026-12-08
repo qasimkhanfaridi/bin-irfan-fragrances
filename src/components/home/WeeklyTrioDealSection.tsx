@@ -95,12 +95,12 @@ export const WeeklyTrioDealSection: React.FC = () => {
   const maxSaving = Math.max(0, ...tiers.map(t => (t.variant.compareAtPKR ?? t.variant.pricePKR) - t.variant.pricePKR));
 
   return (
-    <section className="py-10 sm:py-14 bg-gradient-to-b from-white via-brand-blue-soft/35 to-white border-b border-brand-blue-soft">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section className="py-6 sm:py-8 bg-gradient-to-b from-white via-brand-blue-soft/35 to-white border-b border-brand-blue-soft">
+      <div className="max-w-5xl mx-auto px-3 sm:px-5">
         <div className="bg-white rounded-3xl border-2 border-brand-gold/50 shadow-luxury-card overflow-hidden">
 
           {/* Top Deal Banner Strip */}
-          <div className="bg-brand-blue-deep text-white px-5 py-3.5 sm:px-8 flex flex-wrap items-center justify-between gap-2">
+          <div className="bg-brand-blue-deep text-white px-4 py-2.5 sm:px-6 flex flex-wrap items-center justify-between gap-2">
             <div className="flex items-center gap-2">
               <Flame className="w-4 h-4 text-brand-gold shrink-0 animate-pulse" />
               <span className="text-xs sm:text-sm font-bold uppercase tracking-widest text-brand-gold">
@@ -112,11 +112,11 @@ export const WeeklyTrioDealSection: React.FC = () => {
             </span>
           </div>
 
-          <div className="p-5 sm:p-8 lg:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div className="p-4 sm:p-6 lg:p-7 grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-6 items-start">
 
             {/* Left: the two trio photos side by side, then the three scents */}
-            <div className="lg:col-span-5 space-y-3">
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div className="lg:col-span-5 space-y-2.5">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                 <Link
                   to={`/product/${trioBundle.slug}`}
                   className="hidden sm:block rounded-2xl overflow-hidden border border-slate-200 bg-white hover:border-brand-gold transition-colors"
@@ -124,7 +124,7 @@ export const WeeklyTrioDealSection: React.FC = () => {
                   <img
                     src={trioBundle.image}
                     alt="Invictus Victory, Erba Pura and Gucci Flora 50ml bottles"
-                    className="w-full aspect-[4/3] object-cover object-bottom"
+                    className="w-full aspect-[16/10] object-cover object-bottom"
                   />
                 </Link>
                 {attarBundle && (
@@ -135,7 +135,7 @@ export const WeeklyTrioDealSection: React.FC = () => {
                     <img
                       src={attarBundle.image}
                       alt="Royal 12ml Attar Trio velvet gift box (Erba Pura, Gucci Flora, Invictus)"
-                      className="w-full aspect-[16/9] sm:aspect-[4/3] object-cover group-hover:scale-[1.03] transition-transform duration-500"
+                      className="w-full aspect-[2/1] sm:aspect-[16/10] object-cover group-hover:scale-[1.03] transition-transform duration-500"
                     />
                     <span className="absolute top-2 left-2 px-2.5 py-1 rounded-full bg-rose-900/90 text-white text-[10px] font-bold uppercase tracking-wider shadow-xs">
                       12ml attar box
@@ -144,7 +144,7 @@ export const WeeklyTrioDealSection: React.FC = () => {
                 )}
               </div>
 
-              <div className="grid grid-cols-3 gap-2 sm:gap-3">
+              <div className="grid grid-cols-3 gap-2">
                 {dealArticles.map((item) => {
                   const ml12 = item.variants.find(v => v.size === '12ml Attar');
                   const ml50 = item.variants.find(v => v.size === '50ml');
@@ -152,9 +152,9 @@ export const WeeklyTrioDealSection: React.FC = () => {
                     <Link
                       key={item.id}
                       to={`/product/${item.slug}`}
-                      className="group bg-[#FAFBFD] border border-slate-200 hover:border-brand-gold rounded-2xl p-2 transition-all flex flex-col items-center text-center shadow-xs hover:shadow-md"
+                      className="group bg-[#FAFBFD] border border-slate-200 hover:border-brand-gold rounded-2xl p-1.5 transition-all flex flex-col items-center text-center shadow-xs hover:shadow-md"
                     >
-                      <div className="w-full aspect-square rounded-xl overflow-hidden bg-white mb-1.5">
+                      <div className="w-full aspect-[4/3] rounded-xl overflow-hidden bg-white mb-1.5">
                         <img
                           src={item.image}
                           alt={item.name}
@@ -175,25 +175,25 @@ export const WeeklyTrioDealSection: React.FC = () => {
             </div>
 
             {/* Right: heading, one box per trio option, WhatsApp */}
-            <div className="lg:col-span-7 space-y-5">
+            <div className="lg:col-span-7 space-y-4">
               <div>
-                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-gold-light border border-brand-gold/40 text-brand-gold-dark text-[11px] font-bold uppercase tracking-wider mb-2.5">
+                <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-brand-gold-light border border-brand-gold/40 text-brand-gold-dark text-[11px] font-bold uppercase tracking-wider mb-2">
                   <Sparkles className="w-3.5 h-3.5" />
                   <span>Monthly Bundle Offer • Attars &amp; Sprays</span>
                 </span>
-                <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-brand-blue-deep leading-tight">
+                <h2 className="font-serif text-xl sm:text-2xl lg:text-3xl font-bold text-brand-blue-deep leading-tight">
                   Invictus Victory + Erba Pura + Gucci Flora
                 </h2>
-                <p className="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
+                <p className="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
                   Choose any single fragrance or bundle all 3 scents together at special monthly deal rates:
                 </p>
               </div>
 
-              <div className={`grid grid-cols-1 gap-3 ${tiers.length >= 3 ? 'sm:grid-cols-3' : 'sm:grid-cols-2'}`}>
+              <div className={`grid grid-cols-1 gap-2.5 ${tiers.length >= 3 ? 'sm:grid-cols-3' : 'sm:grid-cols-2'}`}>
                 {tiers.map(t => {
                   const saving = (t.variant.compareAtPKR ?? t.variant.pricePKR) - t.variant.pricePKR;
                   return (
-                    <div key={t.key} className={`rounded-2xl border-2 p-4 flex flex-col justify-between gap-3 ${t.box}`}>
+                    <div key={t.key} className={`rounded-2xl border-2 p-3 flex flex-col justify-between gap-2 ${t.box}`}>
                       <div>
                         <div className="flex flex-col items-start gap-1">
                           <span className={`text-[10px] font-bold uppercase tracking-wider whitespace-nowrap ${t.labelColor}`}>
@@ -205,8 +205,8 @@ export const WeeklyTrioDealSection: React.FC = () => {
                             </span>
                           )}
                         </div>
-                        <div className="mt-2 flex flex-wrap items-baseline gap-x-2">
-                          <span className="font-serif text-2xl font-bold text-brand-blue-deep whitespace-nowrap">
+                        <div className="mt-1.5 flex flex-wrap items-baseline gap-x-2">
+                          <span className="font-serif text-xl font-bold text-brand-blue-deep whitespace-nowrap">
                             {formatPrice(t.variant.pricePKR)}
                           </span>
                           {t.variant.compareAtPKR && (
@@ -215,7 +215,7 @@ export const WeeklyTrioDealSection: React.FC = () => {
                             </span>
                           )}
                         </div>
-                        <ul className="mt-2 space-y-1 text-[11px] text-slate-600">
+                        <ul className="mt-1.5 space-y-1 text-[11px] text-slate-600">
                           <li className="flex items-center gap-1.5">
                             <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
                             <span>{t.eachLabel}</span>
@@ -231,7 +231,7 @@ export const WeeklyTrioDealSection: React.FC = () => {
 
                       <button
                         onClick={() => addToCart(t.product, t.variant.size, 1)}
-                        className={`w-full py-2.5 px-2 rounded-xl text-white text-[11px] font-bold uppercase tracking-wide flex items-center justify-center gap-1.5 transition-all shadow-xs ${t.buttonClass}`}
+                        className={`w-full py-2 px-2 rounded-xl text-white text-[11px] font-bold uppercase tracking-wide flex items-center justify-center gap-1.5 transition-all shadow-xs ${t.buttonClass}`}
                       >
                         <ShoppingBag className="w-3.5 h-3.5 text-brand-gold shrink-0" />
                         <span className="whitespace-nowrap">{t.button}</span>
@@ -243,7 +243,7 @@ export const WeeklyTrioDealSection: React.FC = () => {
 
               <button
                 onClick={handleOrderDealWhatsApp}
-                className="w-full py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 transition-colors shadow-xs"
+                className="w-full py-2 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 transition-colors shadow-xs"
               >
                 <WhatsAppIcon className="w-4 h-4" />
                 <span>Order Monthly Deal via WhatsApp (0321-5186400)</span>

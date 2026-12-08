@@ -62,12 +62,12 @@ export const DecemberOfferDealSection: React.FC = () => {
   ];
 
   return (
-    <section className="py-10 sm:py-14 bg-gradient-to-b from-white via-brand-blue-soft/35 to-white border-b border-brand-blue-soft">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section className="py-6 sm:py-8 bg-gradient-to-b from-white via-brand-blue-soft/35 to-white border-b border-brand-blue-soft">
+      <div className="max-w-5xl mx-auto px-3 sm:px-5">
         <div className="bg-white rounded-3xl border-2 border-brand-gold/50 shadow-luxury-card overflow-hidden">
 
           {/* Top Deal Banner Strip — same style as the Monthly Trio Deal */}
-          <div className="bg-brand-blue-deep text-white px-5 py-3.5 sm:px-8 flex flex-wrap items-center justify-between gap-2">
+          <div className="bg-brand-blue-deep text-white px-4 py-2.5 sm:px-6 flex flex-wrap items-center justify-between gap-2">
             <div className="flex items-center gap-2">
               <Flame className="w-4 h-4 text-brand-gold shrink-0 animate-pulse" />
               <span className="text-xs sm:text-sm font-bold uppercase tracking-widest text-brand-gold">
@@ -79,20 +79,20 @@ export const DecemberOfferDealSection: React.FC = () => {
             </span>
           </div>
 
-          <div className="p-5 sm:p-8 lg:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div className="p-4 sm:p-6 lg:p-7 grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-6 items-start">
 
             {/* Left: new article photos */}
             <div className="lg:col-span-5">
-              <div className="grid grid-cols-3 gap-2 sm:gap-3">
+              <div className="grid grid-cols-3 gap-2">
                 {photos.map((item) => {
                   const ml50 = item.variants.find(v => v.size === '50ml');
                   return (
                     <Link
                       key={item.id}
                       to={`/product/${item.slug}`}
-                      className="group bg-[#FAFBFD] border border-slate-200 hover:border-brand-gold rounded-2xl p-2 transition-all flex flex-col items-center text-center shadow-xs hover:shadow-md"
+                      className="group bg-[#FAFBFD] border border-slate-200 hover:border-brand-gold rounded-2xl p-1.5 transition-all flex flex-col items-center text-center shadow-xs hover:shadow-md"
                     >
-                      <div className="w-full aspect-square rounded-xl overflow-hidden bg-white mb-1.5">
+                      <div className="w-full aspect-[4/3] rounded-xl overflow-hidden bg-white mb-1.5">
                         <img
                           src={item.image}
                           alt={`${item.name} 50ml by Bin Irfan Fragrances`}
@@ -114,27 +114,27 @@ export const DecemberOfferDealSection: React.FC = () => {
             </div>
 
             {/* Right: heading, price tiers, WhatsApp */}
-            <div className="lg:col-span-7 space-y-5">
+            <div className="lg:col-span-7 space-y-4">
               <div>
-                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-gold-light border border-brand-gold/40 text-brand-gold-dark text-[11px] font-bold uppercase tracking-wider mb-2.5">
+                <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-brand-gold-light border border-brand-gold/40 text-brand-gold-dark text-[11px] font-bold uppercase tracking-wider mb-2">
                   <Sparkles className="w-3.5 h-3.5" />
                   <span>December Offer • 11 New 50ml Articles</span>
                 </span>
-                <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-brand-blue-deep leading-tight">
+                <h2 className="font-serif text-xl sm:text-2xl lg:text-3xl font-bold text-brand-blue-deep leading-tight">
                   December Offer: Oud {formatPrice(oudPrice)} · Others {formatPrice(otherPrice)}
                 </h2>
-                <p className="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
+                <p className="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
                   Our 11 newest 50ml articles are here at December Offer prices. Choose your fragrance below or order on WhatsApp:
                 </p>
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                 {tiers.map(t => (
-                  <div key={t.key} className={`rounded-2xl border-2 p-4 flex flex-col gap-2 ${t.box}`}>
+                  <div key={t.key} className={`rounded-2xl border-2 p-3 flex flex-col gap-1.5 ${t.box}`}>
                     <span className={`text-[10px] font-bold uppercase tracking-wider ${t.labelColor}`}>
                       {t.label}
                     </span>
-                    <span className="font-serif text-2xl font-bold text-brand-blue-deep whitespace-nowrap">
+                    <span className="font-serif text-xl font-bold text-brand-blue-deep whitespace-nowrap">
                       {formatPrice(t.price)}
                     </span>
                     <ul className="space-y-1 text-[11px] text-slate-600">
@@ -153,7 +153,7 @@ export const DecemberOfferDealSection: React.FC = () => {
 
               <button
                 onClick={handleOrderWhatsApp}
-                className="w-full py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 transition-colors shadow-xs"
+                className="w-full py-2 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 transition-colors shadow-xs"
               >
                 <WhatsAppIcon className="w-4 h-4" />
                 <span>Order December Offer via WhatsApp (0321-5186400)</span>
