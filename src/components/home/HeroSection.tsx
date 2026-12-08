@@ -34,8 +34,8 @@ export const HeroSection: React.FC = () => {
     >
       {/* Ambient light: warm gold bloom behind the bottles, cool navy depth on the left */}
       <div aria-hidden className="pointer-events-none absolute inset-0">
-        <div className="absolute -top-40 right-[-10%] w-[620px] h-[620px] rounded-full bg-brand-gold/25 blur-[140px]" />
-        <div className="absolute bottom-[-30%] left-[-15%] w-[640px] h-[640px] rounded-full bg-brand-blue-500/25 blur-[150px]" />
+        <div className="hero-bloom-a absolute -top-40 right-[-10%] w-[620px] h-[620px] rounded-full bg-brand-gold/25 blur-[140px]" />
+        <div className="hero-bloom-b absolute bottom-[-30%] left-[-15%] w-[640px] h-[640px] rounded-full bg-brand-blue-500/25 blur-[150px]" />
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(255,255,255,0.06),transparent_60%)]" />
         <div className="absolute bottom-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-brand-gold/60 to-transparent" />
       </div>
@@ -44,11 +44,11 @@ export const HeroSection: React.FC = () => {
 
         {/* Visual (first on mobile) */}
         <div className="lg:col-span-6 lg:order-last relative">
-          <div className="relative mx-auto w-full max-w-[300px] sm:max-w-[430px] lg:max-w-[540px]">
+          <div className="hero-visual relative mx-auto w-full max-w-[300px] sm:max-w-[430px] lg:max-w-[540px]">
             {/* soft gold halo */}
-            <div aria-hidden className="absolute -inset-4 sm:-inset-6 rounded-[36px] bg-gradient-to-br from-brand-gold/35 via-brand-gold/5 to-transparent blur-2xl" />
-            <div className="relative rounded-[28px] p-[1.5px] bg-gradient-to-br from-brand-gold-metallic/80 via-brand-gold/25 to-brand-gold/60 shadow-[0_30px_80px_-20px_rgba(0,0,0,0.6)]">
-              <div className="rounded-[27px] overflow-hidden bg-white aspect-square">
+            <div aria-hidden className="hero-halo absolute -inset-4 sm:-inset-6 rounded-[36px] bg-gradient-to-br from-brand-gold/35 via-brand-gold/5 to-transparent blur-2xl" />
+            <div className="hero-card-float"><div className="hero-image-card relative rounded-[28px] p-[1.5px] bg-gradient-to-br from-brand-gold-metallic/80 via-brand-gold/25 to-brand-gold/60 shadow-[0_30px_80px_-20px_rgba(0,0,0,0.6)]">
+              <div className="relative rounded-[27px] overflow-hidden bg-white aspect-square">
                 <img
                   src="/banners/hero_banner.jpg"
                   alt="Black Oud and Green Oud crystal flacons by Bin Irfan Fragrances"
@@ -57,14 +57,15 @@ export const HeroSection: React.FC = () => {
                   width={1024}
                   height={1024}
                 />
+                <span aria-hidden className="hero-shine" />
               </div>
-            </div>
+            </div></div>
 
             {/* Monthly deal card floating over the photo edge (laptop) */}
             {trio && trio50 && (
               <Link
                 to={`/product/${trio.slug}`}
-                className="hidden lg:flex absolute -left-14 bottom-10 items-center gap-3.5 rounded-2xl bg-white/95 backdrop-blur-md text-brand-blue-deep pl-2 pr-5 py-2 shadow-[0_20px_45px_-15px_rgba(0,0,0,0.55)] ring-1 ring-brand-gold/40 hover:-translate-y-0.5 transition-transform hero-rise"
+                className="hidden lg:flex absolute -left-14 bottom-10 items-center gap-3.5 rounded-2xl bg-white/95 backdrop-blur-md text-brand-blue-deep pl-2 pr-5 py-2 shadow-[0_20px_45px_-15px_rgba(0,0,0,0.55)] ring-1 ring-brand-gold/40 hero-deal-badge"
                 style={{ animationDelay: '420ms' }}
               >
                 <img
@@ -119,7 +120,7 @@ export const HeroSection: React.FC = () => {
             <a
               href="#shop-catalogue"
               onClick={scrollToCatalogue}
-              className="group inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-brand-gold-metallic to-brand-gold whitespace-nowrap px-6 py-4 text-xs sm:text-[13px] font-bold uppercase tracking-[0.14em] text-brand-blue-deep shadow-[0_12px_30px_-10px_rgba(212,175,55,0.65)] hover:brightness-105 transition"
+              className="group inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-brand-gold-metallic to-brand-gold whitespace-nowrap px-6 py-4 text-xs sm:text-[13px] font-bold uppercase tracking-[0.14em] text-brand-blue-deep shadow-[0_12px_30px_-10px_rgba(212,175,55,0.65)] hover:brightness-105 hero-btn-primary"
             >
               Shop the collection
               <ArrowDown className="w-4 h-4 group-hover:translate-y-0.5 transition-transform" />
@@ -127,10 +128,10 @@ export const HeroSection: React.FC = () => {
             {trio && trio50 && (
               <Link
                 to={`/product/${trio.slug}`}
-                className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/25 hover:border-brand-gold/70 hover:bg-white/5 whitespace-nowrap px-6 py-4 text-xs sm:text-[13px] font-bold uppercase tracking-[0.14em] text-white transition"
+                className="group inline-flex items-center justify-center gap-2 rounded-xl border border-white/25 hover:border-brand-gold/70 hover:bg-white/5 whitespace-nowrap px-6 py-4 text-xs sm:text-[13px] font-bold uppercase tracking-[0.14em] text-white hero-btn-secondary"
               >
                 Monthly Trio · {formatPrice(trio50.pricePKR)}
-                <ArrowRight className="w-4 h-4 text-brand-gold" />
+                <ArrowRight className="w-4 h-4 text-brand-gold group-hover:translate-x-1 transition-transform" />
               </Link>
             )}
           </div>
@@ -139,8 +140,8 @@ export const HeroSection: React.FC = () => {
             className="hero-rise mt-8 sm:mt-10 grid grid-cols-3 max-w-md mx-auto lg:mx-0 divide-x divide-white/15 border-t border-white/15 pt-5"
             style={{ animationDelay: '360ms' }}
           >
-            {stats.map(s => (
-              <div key={s.label} className="px-2 first:pl-0 last:pr-0 text-center lg:text-left lg:px-5 lg:first:pl-0">
+            {stats.map((s, i) => (
+              <div key={s.label} className="hero-rise px-2 first:pl-0 last:pr-0 text-center lg:text-left lg:px-5 lg:first:pl-0" style={{ animationDelay: `${440 + i * 90}ms` }}>
                 <dt className="sr-only">{s.label}</dt>
                 <dd className="font-serif text-lg sm:text-2xl font-bold text-white whitespace-nowrap">{s.value}</dd>
                 <dd className="mt-0.5 text-[10px] sm:text-[11px] uppercase tracking-wider text-white/55">{s.label}</dd>

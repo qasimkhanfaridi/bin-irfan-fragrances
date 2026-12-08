@@ -15,16 +15,16 @@ export const Footer: React.FC = () => {
   };
 
   return (
-    <footer className="bg-brand-blue-deep border-t border-brand-blue-medium/20 pt-7 pb-5 sm:pt-8 sm:pb-6 text-slate-300">
-      <div className="max-w-5xl mx-auto px-4 sm:px-6">
+    <footer className="bg-brand-blue-deep border-t border-brand-blue-medium/20 pt-5 pb-3.5 sm:pt-6 sm:pb-4 text-slate-300">
+      <div className="max-w-4xl mx-auto px-3.5 sm:px-5">
         
         {/* Top Grid */}
-        <div className="grid grid-cols-2 lg:grid-cols-5 gap-5 sm:gap-6 lg:gap-7 pb-6 sm:pb-7 border-b border-white/10">
+        <div className="grid grid-cols-2 lg:grid-cols-5 gap-4 sm:gap-5 lg:gap-6 pb-4 sm:pb-5 border-b border-white/10">
           
           {/* Col 1: Brand & Logo */}
-          <div className="col-span-2 sm:col-span-1 lg:col-span-2 space-y-3">
-            <div className="flex items-center gap-3">
-              <div className="w-11 h-11 rounded-xl overflow-hidden border-2 border-brand-gold shadow-md flex-shrink-0 bg-[#0F2035]">
+          <div className="col-span-2 sm:col-span-1 lg:col-span-2 space-y-2">
+            <div className="flex items-center gap-2.5">
+              <div className="w-9 h-9 rounded-lg overflow-hidden border-2 border-brand-gold shadow-md flex-shrink-0 bg-[#0F2035]">
                 <img
                   src="/brand/logo.jpg"
                   alt="Official Bin Irfan Fragrances Logo"
@@ -32,43 +32,43 @@ export const Footer: React.FC = () => {
                 />
               </div>
               <div>
-                <span className="font-serif text-base font-bold tracking-widest text-white block">
+                <span className="font-serif text-sm font-bold tracking-widest text-white block">
                   BIN IRFAN
                 </span>
-                <span className="text-[10px] uppercase tracking-[0.22em] text-brand-blue-light block">
+                <span className="text-[9px] uppercase tracking-[0.2em] text-brand-blue-light block">
                   FRAGRANCE • RAWALPINDI
                 </span>
               </div>
             </div>
 
-            <p className="text-[13px] text-slate-300/85 leading-snug max-w-sm">
+            <p className="text-xs text-slate-300/85 leading-snug max-w-sm">
               Artisanal perfumery rooted in timeless heritage. Handcrafted impressions, French-Arabic luxury blends, and pure 35% Extrait de Parfum formulations crafted to leave an unforgettable aura.
             </p>
 
-            <div className="flex items-center gap-2 pt-0.5">
+            <div className="flex items-center gap-1.5">
               <a
                 href="https://www.instagram.com/binirfanfragrances/reels/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-8 h-8 rounded-full border border-white/20 flex items-center justify-center text-white hover:text-brand-blue-dark hover:bg-white transition-all shadow-xs"
+                className="w-7 h-7 rounded-full border border-white/20 flex items-center justify-center text-white hover:text-brand-blue-dark hover:bg-white transition-all shadow-xs"
                 title="Instagram"
               >
-                <Instagram className="w-4 h-4" />
+                <Instagram className="w-3.5 h-3.5" />
               </a>
               <a
                 href="https://wa.me/923215186400"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-8 h-8 rounded-full border border-emerald-400/40 bg-emerald-950/40 flex items-center justify-center text-emerald-400 hover:text-white hover:bg-emerald-600 transition-all shadow-xs"
+                className="w-7 h-7 rounded-full border border-emerald-400/40 bg-emerald-950/40 flex items-center justify-center text-emerald-400 hover:text-white hover:bg-emerald-600 transition-all shadow-xs"
                 title="WhatsApp Direct (+92 321 5186400)"
               >
-                <MessageCircle className="w-4 h-4" />
+                <MessageCircle className="w-3.5 h-3.5" />
               </a>
               <a
                 href="https://tiktok.com/@binirfanfragrances"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-8 h-8 rounded-full border border-white/20 flex items-center justify-center text-white hover:text-brand-blue-dark hover:bg-white transition-all font-bold text-xs shadow-xs"
+                className="w-7 h-7 rounded-full border border-white/20 flex items-center justify-center text-white hover:text-brand-blue-dark hover:bg-white transition-all font-bold text-xs shadow-xs"
                 title="TikTok"
               >
                 TK
@@ -77,11 +77,11 @@ export const Footer: React.FC = () => {
           </div>
 
           {/* Col 2: Explore Collections */}
-          <div className="space-y-2.5">
-            <h3 className="font-serif text-xs uppercase tracking-widest text-white font-bold">
+          <div className="space-y-1.5">
+            <h3 className="font-serif text-[11px] uppercase tracking-widest text-white font-bold">
               Collections
             </h3>
-            <ul className="space-y-1.5 text-[13px] leading-snug">
+            <ul className="space-y-1 text-xs leading-snug">
               <li>
                 <Link to="/shop" className="hover:text-white transition-colors">
                   Shop All Fragrances
@@ -117,11 +117,11 @@ export const Footer: React.FC = () => {
           </div>
 
           {/* Col 3: Customer Care & Policies */}
-          <div className="space-y-2.5">
-            <h3 className="font-serif text-xs uppercase tracking-widest text-white font-bold">
+          <div className="space-y-1.5">
+            <h3 className="font-serif text-[11px] uppercase tracking-widest text-white font-bold">
               Client Care &amp; Hubs
             </h3>
-            <ul className="space-y-1.5 text-[13px] leading-snug">
+            <ul className="space-y-1 text-xs leading-snug">
               <li>
                 <Link to="/track-order" className="text-brand-gold hover:text-white transition-colors font-semibold flex items-center gap-1.5">
                   <span>Track Order / Courier Status</span>
@@ -169,15 +169,15 @@ export const Footer: React.FC = () => {
           </div>
 
           {/* Col 4: Newsletter & Boutique */}
-          <div className="col-span-2 sm:col-span-1 lg:col-span-1 space-y-2.5">
-            <h3 className="font-serif text-xs uppercase tracking-widest text-white font-bold">
+          <div className="col-span-2 sm:col-span-1 lg:col-span-1 space-y-1.5">
+            <h3 className="font-serif text-[11px] uppercase tracking-widest text-white font-bold">
               VIP Scent Club
             </h3>
-            <p className="text-xs text-slate-300/80 leading-snug">
+            <p className="text-[11px] text-slate-300/80 leading-snug">
               Subscribe to receive exclusive access to private reserve batches, new arrivals, and special promotions.
             </p>
 
-            <form onSubmit={handleSubscribe} className="space-y-2">
+            <form onSubmit={handleSubscribe} className="space-y-1.5">
               <div className="relative">
                 <input
                   type="email"
@@ -185,7 +185,7 @@ export const Footer: React.FC = () => {
                   placeholder="Your email address..."
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  className="w-full bg-slate-900 border border-white/20 rounded-lg py-2 pl-3 pr-10 text-xs text-white placeholder-slate-400 focus:border-brand-blue-light outline-none"
+                  className="w-full bg-slate-900 border border-white/20 rounded-lg py-1.5 pl-2.5 pr-9 text-xs text-white placeholder-slate-400 focus:border-brand-blue-light outline-none"
                 />
                 <button
                   type="submit"
@@ -202,7 +202,7 @@ export const Footer: React.FC = () => {
               )}
             </form>
 
-            <div className="pt-1 text-xs space-y-1 text-slate-300/80">
+            <div className="pt-0.5 text-[11px] space-y-0.5 text-slate-300/80">
               <div className="flex items-start gap-1.5">
                 <MapPin className="w-3.5 h-3.5 text-brand-gold flex-shrink-0 mt-0.5" />
                 <Link
@@ -224,11 +224,11 @@ export const Footer: React.FC = () => {
         </div>
 
         {/* Bottom Copyright & Legal Disclaimer */}
-        <div className="pt-4 flex flex-col md:flex-row justify-between items-center gap-2 text-[11px] text-slate-400">
+        <div className="pt-2.5 flex flex-col md:flex-row justify-between items-center gap-1 text-[10px] text-slate-400">
           <p>
             &copy; {new Date().getFullYear()} Bin Irfan Fragrances. All rights reserved. Rawalpindi, Pakistan.
           </p>
-          <p className="text-center md:text-right text-[10px] leading-snug text-slate-400/80 max-w-lg">
+          <p className="text-center md:text-right text-[9px] leading-snug text-slate-400/80 max-w-md">
             Disclaimer: Product names and olfactory impression references are intended strictly to provide consumers with an understanding of fragrance character and style. Bin Irfan Fragrances has no affiliation with third-party trademark owners.
           </p>
         </div>
