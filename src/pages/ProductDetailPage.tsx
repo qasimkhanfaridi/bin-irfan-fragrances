@@ -349,23 +349,25 @@ const ProductDetailView: React.FC<{ product: Product }> = ({ product }) => {
             </div>
           </div>
 
-          {/* Quantity + Add to Bag Controls */}
+          {/* Quantity + Add to Bag + Buy Now + WhatsApp — all four in one row */}
           <div className="space-y-3 pt-3">
-            <div className="flex items-center gap-3">
+            <div className="flex items-stretch gap-1 sm:gap-2 -mx-2 sm:mx-0">
               {/* Stepper */}
-              <div className="flex items-center border border-brand-slate-200 rounded-xl overflow-hidden bg-white h-12 shadow-sm">
+              <div className="flex items-center flex-shrink-0 border border-brand-slate-200 rounded-xl overflow-hidden bg-white h-11 shadow-sm">
                 <button
                   type="button"
+                  aria-label="Decrease quantity"
                   onClick={() => setQuantity(Math.max(1, quantity - 1))}
-                  className="px-4 text-brand-slate-500 hover:text-brand-slate-900 hover:bg-slate-50 h-full text-base font-bold transition-colors"
+                  className="w-7 sm:w-9 text-brand-slate-500 hover:text-brand-slate-900 hover:bg-slate-50 h-full text-base font-bold transition-colors"
                 >
                   -
                 </button>
-                <span className="px-3 text-sm font-bold text-brand-slate-900">{quantity}</span>
+                <span className="w-4 sm:w-6 text-center text-[13px] sm:text-sm font-bold text-brand-slate-900">{quantity}</span>
                 <button
                   type="button"
+                  aria-label="Increase quantity"
                   onClick={() => setQuantity(quantity + 1)}
-                  className="px-4 text-brand-slate-500 hover:text-brand-slate-900 hover:bg-slate-50 h-full text-base font-bold transition-colors"
+                  className="w-7 sm:w-9 text-brand-slate-500 hover:text-brand-slate-900 hover:bg-slate-50 h-full text-base font-bold transition-colors"
                 >
                   +
                 </button>
@@ -374,30 +376,29 @@ const ProductDetailView: React.FC<{ product: Product }> = ({ product }) => {
               {/* Add to Cart */}
               <button
                 onClick={handleAddToCart}
-                className="flex-1 h-12 rounded-xl bg-brand-blue-600 hover:bg-brand-blue-700 text-white text-xs font-bold uppercase tracking-widest transition-all shadow-md hover:shadow-lg flex items-center justify-center gap-2"
+                className="flex-[1] min-w-0 h-11 px-1 sm:px-3 rounded-xl bg-brand-blue-600 hover:bg-brand-blue-700 text-white text-[clamp(8px,2.4vw,11px)] font-bold uppercase tracking-[-0.01em] sm:tracking-wide whitespace-nowrap transition-all shadow-md hover:shadow-lg flex items-center justify-center gap-1.5"
               >
-                <ShoppingBag className="w-4 h-4" />
+                <ShoppingBag className="hidden sm:block w-4 h-4 flex-shrink-0" />
                 <span>Add to Bag</span>
               </button>
-            </div>
 
-            {/* Buy Now & WhatsApp Actions */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              {/* Instant Checkout */}
               <button
                 onClick={handleBuyNow}
-                className="h-12 rounded-xl bg-brand-slate-900 hover:bg-brand-slate-800 text-white text-xs font-bold uppercase tracking-widest transition-all shadow-sm flex items-center justify-center gap-2"
+                className="flex-[1.45] min-w-0 h-11 px-1 sm:px-3 rounded-xl bg-brand-slate-900 hover:bg-brand-slate-800 text-white text-[clamp(8px,2.4vw,11px)] font-bold uppercase tracking-[-0.01em] sm:tracking-wide whitespace-nowrap transition-all shadow-sm flex items-center justify-center gap-1.5"
               >
-                <Zap className="w-4 h-4 text-brand-gold" />
+                <Zap className="hidden sm:block w-4 h-4 text-brand-gold flex-shrink-0" />
                 <span>Instant Checkout</span>
               </button>
 
+              {/* Order via WhatsApp */}
               <a
                 href={generateWhatsAppLink(product, selectedSize, quantity)}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="h-12 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold uppercase tracking-widest transition-all flex items-center justify-center gap-2 shadow-sm"
+                className="flex-[1.65] min-w-0 h-11 px-1 sm:px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-[clamp(8px,2.4vw,11px)] font-bold uppercase tracking-[-0.01em] sm:tracking-wide whitespace-nowrap transition-all flex items-center justify-center gap-1.5 shadow-sm"
               >
-                <MessageCircle className="w-4 h-4" />
+                <MessageCircle className="hidden sm:block w-4 h-4 flex-shrink-0" />
                 <span>Order via WhatsApp</span>
               </a>
             </div>
