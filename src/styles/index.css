@@ -146,3 +146,81 @@
     box-shadow: 0 15px 35px -8px rgba(30, 58, 95, 0.1), 0 0 1px 1px rgba(91, 143, 185, 0.2);
   }
 }
+
+/* ---- Site-wide box/card transitions (footer compress round, 9 Dec 2026) ----
+   Every card-like box on the web, inner or outer: rounded containers that also
+   carry a border, shadow or white surface (product cards, deal cards,
+   collection tiles, review/info/FAQ boxes, form boxes, footer boxes).
+   Transform/shadow/border only — never layout properties, so nothing shifts.
+   Fixed/sticky bars and anything inside them (navbar, announcement bar, cart
+   drawer, modals, mobile menu, search) are excluded so positioning and
+   fixed children can never break. */
+@layer utilities {
+  :is(div, article, section, li, a, form)[class*="rounded-xl"]:is([class*="border"], [class*="shadow"], [class*="bg-white"]),
+  :is(div, article, section, li, a, form)[class*="rounded-2xl"]:is([class*="border"], [class*="shadow"], [class*="bg-white"]),
+  :is(div, article, section, li, a, form)[class*="rounded-3xl"]:is([class*="border"], [class*="shadow"], [class*="bg-white"]) {
+    transition:
+      transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+      box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+      border-color 0.3s ease,
+      background-color 0.3s ease;
+  }
+
+  /* Gentle image zoom inside cards/boxes */
+  :is(div, article, a)[class*="rounded-xl"] img,
+  :is(div, article, a)[class*="rounded-2xl"] img,
+  :is(div, article, a)[class*="rounded-3xl"] img {
+    transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  /* Buttons, links and form fields: smooth state changes everywhere */
+  a, button {
+    transition:
+      color 0.25s ease,
+      background-color 0.25s ease,
+      border-color 0.25s ease,
+      box-shadow 0.3s ease,
+      transform 0.2s ease,
+      opacity 0.25s ease;
+  }
+  input, select, textarea {
+    transition:
+      border-color 0.25s ease,
+      box-shadow 0.3s ease,
+      background-color 0.25s ease;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    :is(div, article, section, li, a, form)[class*="rounded-xl"]:is([class*="border"], [class*="shadow"], [class*="bg-white"]):not([class*="fixed"]):not([class*="sticky"]):not(header *):not(nav *):not([class*="fixed"] *):hover,
+    :is(div, article, section, li, a, form)[class*="rounded-2xl"]:is([class*="border"], [class*="shadow"], [class*="bg-white"]):not([class*="fixed"]):not([class*="sticky"]):not(header *):not(nav *):not([class*="fixed"] *):hover,
+    :is(div, article, section, li, a, form)[class*="rounded-3xl"]:is([class*="border"], [class*="shadow"], [class*="bg-white"]):not([class*="fixed"]):not([class*="sticky"]):not(header *):not(nav *):not([class*="fixed"] *):hover {
+      transform: translateY(-3px);
+      border-color: rgba(197, 160, 89, 0.45);
+      box-shadow: 0 14px 30px -12px rgba(15, 32, 53, 0.22), 0 4px 10px -4px rgba(15, 32, 53, 0.10);
+    }
+    :is(div, article, a)[class*="rounded-xl"]:not(header *):not(nav *):not([class*="fixed"] *):hover img,
+    :is(div, article, a)[class*="rounded-2xl"]:not(header *):not(nav *):not([class*="fixed"] *):hover img,
+    :is(div, article, a)[class*="rounded-3xl"]:not(header *):not(nav *):not([class*="fixed"] *):hover img {
+      transform: scale(1.04);
+    }
+  }
+
+  /* Phone tap feedback */
+  button:active,
+  a[class*="rounded"]:active {
+    transform: scale(0.97);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    :is(div, article, section, li, a, form)[class*="rounded-xl"],
+    :is(div, article, section, li, a, form)[class*="rounded-2xl"],
+    :is(div, article, section, li, a, form)[class*="rounded-3xl"],
+    a, button, input, select, textarea,
+    :is(div, article, a)[class*="rounded-xl"] img,
+    :is(div, article, a)[class*="rounded-2xl"] img,
+    :is(div, article, a)[class*="rounded-3xl"] img {
+      transition: none;
+    }
+    button:active, a[class*="rounded"]:active { transform: none; }
+  }
+}
