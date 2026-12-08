@@ -20,7 +20,7 @@ interface Tier {
   buttonClass: string;
 }
 
-export const WeeklyTrioDealSection: React.FC = () => {
+export const WeeklyTrioDealSection: React.FC<{ embedded?: boolean }> = ({ embedded = false }) => {
   const { addToCart, whatsappNumber, formatPrice } = useCart();
 
   const trioBundle = PRODUCTS.find(p => p.id === 'weekly-signature-trio-deal');
@@ -94,10 +94,8 @@ export const WeeklyTrioDealSection: React.FC = () => {
 
   const maxSaving = Math.max(0, ...tiers.map(t => (t.variant.compareAtPKR ?? t.variant.pricePKR) - t.variant.pricePKR));
 
-  return (
-    <section className="py-6 sm:py-8 bg-gradient-to-b from-white via-brand-blue-soft/35 to-white border-b border-brand-blue-soft">
-      <div className="max-w-5xl mx-auto px-3 sm:px-5">
-        <div className="bg-white rounded-3xl border-2 border-brand-gold/50 shadow-luxury-card overflow-hidden">
+  const card = (
+        <div className="bg-white rounded-3xl border-2 border-brand-gold/50 shadow-luxury-card overflow-hidden h-full flex flex-col">
 
           {/* Top Deal Banner Strip */}
           <div className="bg-brand-blue-deep text-white px-4 py-2.5 sm:px-6 flex flex-wrap items-center justify-between gap-2">
@@ -112,7 +110,7 @@ export const WeeklyTrioDealSection: React.FC = () => {
             </span>
           </div>
 
-          <div className="p-4 sm:p-6 lg:p-7 grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-6 items-start">
+          <div className="p-4 sm:p-6 lg:p-7 grid flex-1 w-full grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-6 items-start">
 
             {/* Left: the two trio photos side by side, then the three scents */}
             <div className="lg:col-span-5 space-y-2.5">
@@ -252,7 +250,13 @@ export const WeeklyTrioDealSection: React.FC = () => {
 
           </div>
         </div>
-      </div>
+  );
+
+  if (embedded) return card;
+
+  return (
+    <section className="py-6 sm:py-8 bg-gradient-to-b from-white via-brand-blue-soft/35 to-white border-b border-brand-blue-soft">
+      <div className="max-w-5xl mx-auto px-3 sm:px-5">{card}</div>
     </section>
   );
 };

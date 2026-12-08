@@ -370,3 +370,30 @@
 @media (prefers-reduced-motion: reduce) {
   .wa-float, .wa-float-ring { animation: none; }
 }
+
+/* Deals carousel (9 Dec 2026): gold shine sweep, floating sparkles, progress */
+@keyframes deals-shine-sweep {
+  0% { transform: translateX(-130%) skewX(-18deg); opacity: 0; }
+  15% { opacity: 1; }
+  100% { transform: translateX(240%) skewX(-18deg); opacity: 0; }
+}
+.deals-shine {
+  position: absolute; top: 0; bottom: 0; left: 0; width: 45%;
+  background: linear-gradient(90deg, transparent, rgba(227,192,120,0.28), rgba(255,255,255,0.45), transparent);
+  pointer-events: none; z-index: 10;
+  animation: deals-shine-sweep 0.9s ease-out 0.08s both;
+}
+@keyframes deals-sparkle-float {
+  0%, 100% { transform: translateY(0) rotate(0deg) scale(1); opacity: 0.75; }
+  50% { transform: translateY(-5px) rotate(18deg) scale(1.15); opacity: 1; }
+}
+.deals-sparkle { animation: deals-sparkle-float 3.2s ease-in-out infinite; }
+.deals-sparkle-delay { animation-delay: 1.6s; }
+@keyframes deals-progress-fill {
+  from { width: 0%; }
+  to { width: 100%; }
+}
+.deals-progress { animation-name: deals-progress-fill; animation-timing-function: linear; animation-fill-mode: forwards; }
+@media (prefers-reduced-motion: reduce) {
+  .deals-shine, .deals-sparkle, .deals-progress { animation: none; }
+}

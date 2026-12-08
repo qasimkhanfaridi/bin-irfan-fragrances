@@ -19,7 +19,7 @@ const OTHER_IDS = [
 ];
 const PHOTO_IDS = ['night-oud', 'sapphire', 'alpha-sweet'];
 
-export const DecemberOfferDealSection: React.FC = () => {
+export const DecemberOfferDealSection: React.FC<{ embedded?: boolean }> = ({ embedded = false }) => {
   const { whatsappNumber, formatPrice } = useCart();
 
   const oudArticles = OUD_IDS
@@ -61,10 +61,8 @@ export const DecemberOfferDealSection: React.FC = () => {
     },
   ];
 
-  return (
-    <section className="py-6 sm:py-8 bg-gradient-to-b from-white via-brand-blue-soft/35 to-white border-b border-brand-blue-soft">
-      <div className="max-w-5xl mx-auto px-3 sm:px-5">
-        <div className="bg-white rounded-3xl border-2 border-brand-gold/50 shadow-luxury-card overflow-hidden">
+  const card = (
+        <div className="bg-white rounded-3xl border-2 border-brand-gold/50 shadow-luxury-card overflow-hidden h-full flex flex-col">
 
           {/* Top Deal Banner Strip — same style as the Monthly Trio Deal */}
           <div className="bg-brand-blue-deep text-white px-4 py-2.5 sm:px-6 flex flex-wrap items-center justify-between gap-2">
@@ -79,7 +77,7 @@ export const DecemberOfferDealSection: React.FC = () => {
             </span>
           </div>
 
-          <div className="p-4 sm:p-6 lg:p-7 grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-6 items-start">
+          <div className="p-4 sm:p-6 lg:p-7 grid flex-1 w-full grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-6 items-start">
 
             {/* Left: new article photos */}
             <div className="lg:col-span-5">
@@ -162,7 +160,13 @@ export const DecemberOfferDealSection: React.FC = () => {
 
           </div>
         </div>
-      </div>
+  );
+
+  if (embedded) return card;
+
+  return (
+    <section className="py-6 sm:py-8 bg-gradient-to-b from-white via-brand-blue-soft/35 to-white border-b border-brand-blue-soft">
+      <div className="max-w-5xl mx-auto px-3 sm:px-5">{card}</div>
     </section>
   );
 };
