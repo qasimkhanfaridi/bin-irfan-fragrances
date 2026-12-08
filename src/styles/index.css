@@ -397,3 +397,15 @@
 @media (prefers-reduced-motion: reduce) {
   .deals-shine, .deals-sparkle, .deals-progress { animation: none; }
 }
+
+/* Smart Load More (9 Dec 2026): staggered reveal + animated progress */
+@keyframes loadmore-in {
+  from { opacity: 0; transform: translateY(20px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.loadmore-new { animation: loadmore-in 0.7s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.loadmore-progress { transition: width 0.65s cubic-bezier(0.22, 1, 0.36, 1); }
+@media (prefers-reduced-motion: reduce) {
+  .loadmore-new { animation: none; }
+  .loadmore-progress { transition: none; }
+}

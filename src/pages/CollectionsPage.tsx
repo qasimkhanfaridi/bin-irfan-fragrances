@@ -2,7 +2,7 @@ import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { COLLECTIONS } from '../data/collections';
 import { PRODUCTS } from '../data/products';
-import { ProductCard } from '../components/common/ProductCard';
+import { ProductGridWithLoadMore } from '../components/common/LoadMoreBox';
 import { Sparkles, ArrowRight } from 'lucide-react';
 import { SEOHead } from '../components/common/SEOHead';
 
@@ -68,11 +68,11 @@ export const CollectionsPage: React.FC = () => {
               </div>
 
               {/* Products in this Collection */}
-              <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6">
-                {collectionProducts.map(product => (
-                  <ProductCard key={product.id} product={product} />
-                ))}
-              </div>
+              <ProductGridWithLoadMore
+                products={collectionProducts}
+                gridClassName="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6"
+                resetKey={col.id}
+              />
             </div>
           );
         })}

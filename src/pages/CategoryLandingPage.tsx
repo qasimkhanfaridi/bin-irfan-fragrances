@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { useParams, Link, Navigate } from 'react-router-dom';
 import { CATEGORIES } from '../data/categories';
 import { PRODUCTS } from '../data/products';
-import { ProductCard } from '../components/common/ProductCard';
+import { ProductGridWithLoadMore } from '../components/common/LoadMoreBox';
 import { SEOHead } from '../components/common/SEOHead';
 import { ChevronRight, ChevronDown, Sparkles, ShieldCheck, Truck, Clock, ArrowRight, BookOpen, MapPin } from 'lucide-react';
 import { getSiteUrl } from '../config/seo';
@@ -167,11 +167,11 @@ export const CategoryLandingPage: React.FC<CategoryLandingPageProps> = ({ slugOv
           </div>
 
           {categoryProducts.length > 0 ? (
-            <div className="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-6">
-              {categoryProducts.map(product => (
-                <ProductCard key={product.id} product={product} />
-              ))}
-            </div>
+            <ProductGridWithLoadMore
+              products={categoryProducts}
+              gridClassName="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-6"
+              resetKey={category.slug}
+            />
           ) : (
             <div className="bg-white rounded-2xl p-12 text-center border border-slate-200">
               <p className="text-slate-600 text-sm">No products found in this category at this moment.</p>

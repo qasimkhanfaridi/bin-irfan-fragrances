@@ -6,7 +6,7 @@ import { getGuideBySlug, GUIDES } from '../data/guides';
 import { PRODUCTS } from '../data/products';
 import { SEOHead } from '../components/common/SEOHead';
 import { getArticleSchema } from '../config/guideSchema';
-import { ProductCard } from '../components/common/ProductCard';
+import { ProductGridWithLoadMore } from '../components/common/LoadMoreBox';
 
 export const GuideArticlePage: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();
@@ -22,7 +22,7 @@ export const GuideArticlePage: React.FC = () => {
 
   const relatedProducts = (guide.relatedProductSlugs ?? [])
     .map(id => PRODUCTS.find(p => p.id === id || p.slug === id))
-    .filter(Boolean)
+    .filter((p): p is NonNullable<typeof p> => Boolean(p))
     .slice(0, 3);
 
   const relatedGuides = (guide.relatedGuideSlugs ?? [])
@@ -73,9 +73,11 @@ export const GuideArticlePage: React.FC = () => {
       {relatedProducts.length > 0 && (
         <section className="mt-14 pt-10 border-t border-brand-slate-200">
           <h2 className="font-serif text-xl font-bold text-brand-slate-900 mb-6">Recommended fragrances</h2>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-            {relatedProducts.map(p => p && <ProductCard key={p.id} product={p} />)}
-          </div>
+          <ProductGridWithLoadMore
+            products={relatedProducts}
+            gridClassName="grid grid-cols-1 sm:grid-cols-3 gap-4"
+            resetKey={guide.slug}
+          />
         </section>
       )}
       {relatedGuides.length > 0 && (

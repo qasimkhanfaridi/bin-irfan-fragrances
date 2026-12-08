@@ -4,7 +4,7 @@ import { PRODUCTS } from '../data/products';
 import { useCart } from '../context/CartContext';
 import { useWishlist } from '../context/WishlistContext';
 import { NotePyramid } from '../components/common/NotePyramid';
-import { ProductCard } from '../components/common/ProductCard';
+import { ProductGridWithLoadMore } from '../components/common/LoadMoreBox';
 import {
   Heart,
   ShoppingBag,
@@ -631,11 +631,11 @@ const ProductDetailView: React.FC<{ product: Product }> = ({ product }) => {
           </Link>
         </div>
 
-        <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6">
-          {relatedProducts.map(p => (
-            <ProductCard key={p.id} product={p} />
-          ))}
-        </div>
+        <ProductGridWithLoadMore
+          products={relatedProducts}
+          gridClassName="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6"
+          resetKey={product.id}
+        />
       </div>
 
       {/* Sticky Mobile Action Bar (< sm) */}

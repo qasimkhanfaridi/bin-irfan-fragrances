@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { MapPin, Phone, Clock, ShieldCheck, Truck, Sparkles, Navigation, CheckCircle2, ChevronRight } from 'lucide-react';
 import { WhatsAppIcon } from '../components/common/WhatsAppIcon';
 import { PRODUCTS } from '../data/products';
-import { ProductCard } from '../components/common/ProductCard';
+import { ProductGridWithLoadMore } from '../components/common/LoadMoreBox';
 import { SEOHead } from '../components/common/SEOHead';
 import { getSiteUrl } from '../config/seo';
 import { GoogleReviewCTA } from '../components/common/GoogleReviewCTA';
@@ -356,11 +356,11 @@ export const LocalStoreRawalpindiPage: React.FC = () => {
           </Link>
         </div>
 
-        <div className="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3 xl:grid-cols-6 gap-3 sm:gap-5">
-          {rawalpindiFavorites.map(product => (
-            <ProductCard key={product.id} product={product} />
-          ))}
-        </div>
+        <ProductGridWithLoadMore
+          products={rawalpindiFavorites}
+          gridClassName="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3 xl:grid-cols-6 gap-3 sm:gap-5"
+          resetKey="rawalpindi-favorites"
+        />
       </section>
 
       {/* Editorial Guide: Best Perfume Shops in Rawalpindi */}

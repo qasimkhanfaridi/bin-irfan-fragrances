@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { SEOHead } from '../components/common/SEOHead';
 import { PRODUCTS } from '../data/products';
-import { ProductCard } from '../components/common/ProductCard';
+import { ProductGridWithLoadMore } from '../components/common/LoadMoreBox';
 import { 
   Truck, 
   Clock, 
@@ -263,11 +263,11 @@ export const IslamabadDeliveryPage: React.FC = () => {
               </Link>
             </div>
 
-            <div className="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-4 gap-3 sm:gap-6">
-              {featuredPerfumes.map(product => (
-                <ProductCard key={product.id} product={product} />
-              ))}
-            </div>
+            <ProductGridWithLoadMore
+              products={featuredPerfumes}
+              gridClassName="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-4 gap-3 sm:gap-6"
+              resetKey="islamabad-featured"
+            />
           </div>
         </section>
 

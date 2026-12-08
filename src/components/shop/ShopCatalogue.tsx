@@ -1,7 +1,7 @@
 import React, { useState, useMemo, useEffect } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { PRODUCTS } from '../../data/products';
-import { ProductCard } from '../common/ProductCard';
+import { ProductGridWithLoadMore } from '../common/LoadMoreBox';
 import { FragranceFamily } from '../../types/product';
 import { useWishlist } from '../../context/WishlistContext';
 import { Filter, SlidersHorizontal, Sparkles, X, Gift, Flame, Heart, Crown, Tag } from 'lucide-react';
@@ -316,11 +316,11 @@ export const ShopCatalogue: React.FC<ShopCatalogueProps> = ({
           </button>
         </div>
       ) : (
-        <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6">
-          {filteredProducts.map(product => (
-            <ProductCard key={product.id} product={product} />
-          ))}
-        </div>
+        <ProductGridWithLoadMore
+          products={filteredProducts}
+          gridClassName="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6"
+          resetKey={[selectedGender, selectedCategory, selectedFamily, selectedCollection, maxPrice ?? '', sortBy, searchQuery, searchParams.toString(), wishlist.join(',')].join('|')}
+        />
       )}
 
       {/* Mobile Filter Drawer */}
