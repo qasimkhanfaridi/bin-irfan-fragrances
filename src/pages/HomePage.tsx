@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
 import { HeroSection } from '../components/home/HeroSection';
 import { WeeklyTrioDealSection } from '../components/home/WeeklyTrioDealSection';
+import { DecemberOfferDealSection } from '../components/home/DecemberOfferDealSection';
 import { ShopCatalogue } from '../components/shop/ShopCatalogue';
 import { CustomerReviews } from '../components/home/CustomerReviews';
 import { WhyBinIrfan } from '../components/home/WhyBinIrfan';
@@ -27,7 +28,10 @@ export const HomePage: React.FC = () => {
       {/* 1. Sleek Brand Hero Section with Direct Scroll to Catalogue */}
       <HeroSection />
 
-      {/* 2. Monthly Trio Bundle Deal (Invictus Victory + Erba Pura + Gucci Flora) */}
+      {/* 2. December Offer Deal (11 new 50ml articles) — top deal position */}
+      <DecemberOfferDealSection />
+
+      {/* 3. Monthly Trio Bundle Deal (Invictus Victory + Erba Pura + Gucci Flora) */}
       <WeeklyTrioDealSection />
 
       {/* 3. Direct E-Commerce Catalogue */}
