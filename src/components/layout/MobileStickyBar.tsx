@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { ShoppingBag, MessageCircle, Compass, MapPin } from 'lucide-react';
+import { ShoppingBag, Compass, MapPin } from 'lucide-react';
+import { WhatsAppIcon } from '../common/WhatsAppIcon';
 import { useCart } from '../../context/CartContext';
 
 export const MobileStickyBar: React.FC = () => {
@@ -40,7 +41,7 @@ export const MobileStickyBar: React.FC = () => {
           rel="noopener noreferrer"
           className="flex-1 min-w-0 flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-emerald-600 active:bg-emerald-700 text-white shadow-md text-xs font-bold uppercase tracking-wider transition-all"
         >
-          <MessageCircle className="w-4 h-4 flex-shrink-0 fill-current" />
+          <WhatsAppIcon className="w-4 h-4 flex-shrink-0 fill-current" />
           <span className="truncate">WhatsApp Order</span>
         </a>
 

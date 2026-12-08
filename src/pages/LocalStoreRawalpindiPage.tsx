@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { MapPin, Phone, MessageCircle, Clock, ShieldCheck, Truck, Sparkles, Navigation, CheckCircle2, ChevronRight } from 'lucide-react';
+import { MapPin, Phone, Clock, ShieldCheck, Truck, Sparkles, Navigation, CheckCircle2, ChevronRight } from 'lucide-react';
+import { WhatsAppIcon } from '../components/common/WhatsAppIcon';
 import { PRODUCTS } from '../data/products';
 import { ProductCard } from '../components/common/ProductCard';
 import { SEOHead } from '../components/common/SEOHead';
@@ -139,7 +140,7 @@ export const LocalStoreRawalpindiPage: React.FC = () => {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs sm:text-sm uppercase tracking-wider transition-all shadow-md hover:shadow-lg"
             >
-              <MessageCircle className="w-4 h-4" />
+              <WhatsAppIcon className="w-4 h-4" />
               <span>WhatsApp Concierge (+92 321 5186400)</span>
             </a>
 

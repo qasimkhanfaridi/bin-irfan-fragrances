@@ -8,7 +8,6 @@ import { ProductCard } from '../components/common/ProductCard';
 import {
   Heart,
   ShoppingBag,
-  MessageCircle,
   Star,
   ShieldCheck,
   Truck,
@@ -23,6 +22,7 @@ import {
   Sparkles,
   Edit3
 } from 'lucide-react';
+import { WhatsAppIcon } from '../components/common/WhatsAppIcon';
 import { SEOHead } from '../components/common/SEOHead';
 import { NotFoundPage } from './NotFoundPage';
 import { getProductSchema, productPageTitle, productMetaDescription } from '../config/seo';
@@ -398,7 +398,7 @@ const ProductDetailView: React.FC<{ product: Product }> = ({ product }) => {
                 rel="noopener noreferrer"
                 className="flex-[1.65] min-w-0 h-11 px-1 sm:px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-[clamp(8px,2.4vw,11px)] font-bold uppercase tracking-[-0.01em] sm:tracking-wide whitespace-nowrap transition-all flex items-center justify-center gap-1.5 shadow-sm"
               >
-                <MessageCircle className="hidden sm:block w-4 h-4 flex-shrink-0" />
+                <WhatsAppIcon className="hidden sm:block w-4 h-4 flex-shrink-0" />
                 <span>Order via WhatsApp</span>
               </a>
             </div>
@@ -663,7 +663,7 @@ const ProductDetailView: React.FC<{ product: Product }> = ({ product }) => {
             rel="noopener noreferrer"
             className="flex-1 py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-1.5 shadow-md whitespace-nowrap"
           >
-            <MessageCircle className="w-4 h-4" />
+            <WhatsAppIcon className="w-4 h-4" />
             <span>Order WhatsApp</span>
           </a>
         </div>

@@ -1,7 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useCart } from '../context/CartContext';
-import { Trash2, ShoppingBag, ArrowRight, MessageCircle, Truck, ShieldCheck, Tag } from 'lucide-react';
+import { Trash2, ShoppingBag, ArrowRight, Truck, ShieldCheck, Tag } from 'lucide-react';
+import { WhatsAppIcon } from '../components/common/WhatsAppIcon';
 import { SEOHead } from '../components/common/SEOHead';
 
 export const CartPage: React.FC = () => {
@@ -241,7 +242,7 @@ export const CartPage: React.FC = () => {
                   rel="noopener noreferrer"
                   className="w-full py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold uppercase tracking-widest transition-all flex items-center justify-center gap-2 shadow-sm"
                 >
-                  <MessageCircle className="w-4 h-4" />
+                  <WhatsAppIcon className="w-4 h-4" />
                   <span>Order via WhatsApp (1-Click)</span>
                 </a>
               </div>

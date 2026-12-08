@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
-import { Star, X, CheckCircle2, MessageCircle, Navigation, Sparkles } from 'lucide-react';
+import { Star, X, CheckCircle2, Navigation, Sparkles } from 'lucide-react';
+import { WhatsAppIcon } from './WhatsAppIcon';
 
 export interface UserSubmittedReview {
   id: string;
@@ -262,7 +263,7 @@ export const WriteReviewModal: React.FC<WriteReviewModalProps> = ({
                   rel="noopener noreferrer"
                   className="w-full py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs flex items-center justify-center gap-2 transition-all shadow-sm"
                 >
-                  <MessageCircle className="w-4 h-4" />
+                  <WhatsAppIcon className="w-4 h-4" />
                   <span>Send Review to WhatsApp Concierge</span>
                 </a>
 

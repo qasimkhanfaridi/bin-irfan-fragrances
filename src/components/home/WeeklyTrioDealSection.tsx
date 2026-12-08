@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Sparkles, ShoppingBag, MessageCircle, Check, Flame } from 'lucide-react';
+import { Sparkles, ShoppingBag, Check, Flame } from 'lucide-react';
+import { WhatsAppIcon } from '../common/WhatsAppIcon';
 import { PRODUCTS } from '../../data/products';
 import { useCart } from '../../context/CartContext';
 import { Product, ProductVariant } from '../../types/product';
@@ -244,7 +245,7 @@ export const WeeklyTrioDealSection: React.FC = () => {
                 onClick={handleOrderDealWhatsApp}
                 className="w-full py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 transition-colors shadow-xs"
               >
-                <MessageCircle className="w-4 h-4" />
+                <WhatsAppIcon className="w-4 h-4" />
                 <span>Order Monthly Deal via WhatsApp (0321-5186400)</span>
               </button>
             </div>

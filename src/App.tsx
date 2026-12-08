@@ -28,6 +28,7 @@ import { CategoryLandingPage } from './pages/CategoryLandingPage';
 import { GuidesIndexPage } from './pages/GuidesIndexPage';
 import { GuideArticlePage } from './pages/GuideArticlePage';
 import { MobileStickyBar } from './components/layout/MobileStickyBar';
+import { FloatingWhatsAppButton } from './components/common/FloatingWhatsAppButton';
 import { AnalyticsRouteTracker } from './components/common/AnalyticsRouteTracker';
 
 const ShopSlugRedirect: React.FC = () => {
@@ -119,6 +120,7 @@ export const App: React.FC = () => {
 
             <Footer />
             <MobileStickyBar />
+            <FloatingWhatsAppButton />
           </div>
         </Router>
       </WishlistProvider>

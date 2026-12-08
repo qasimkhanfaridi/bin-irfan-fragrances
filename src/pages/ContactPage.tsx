@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { MapPin, Phone, Mail, Clock, MessageCircle, Send, CheckCircle2, ExternalLink } from 'lucide-react';
+import { WhatsAppIcon } from '../components/common/WhatsAppIcon';
 import { SEOHead } from '../components/common/SEOHead';
 import { getStoreSchema } from '../config/seo';
 import { GoogleReviewCTA } from '../components/common/GoogleReviewCTA';
@@ -122,7 +123,7 @@ export const ContactPage: React.FC = () => {
               rel="noopener noreferrer"
               className="w-full py-3.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold uppercase tracking-widest transition-all flex items-center justify-center gap-2 shadow-md"
             >
-              <MessageCircle className="w-4 h-4" />
+              <WhatsAppIcon className="w-4 h-4" />
               <span>Chat Directly on WhatsApp (+92 321 5186400)</span>
             </a>
           </div>

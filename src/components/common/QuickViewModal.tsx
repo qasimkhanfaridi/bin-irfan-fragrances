@@ -2,7 +2,8 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Product } from '../../types/product';
 import { useCart } from '../../context/CartContext';
-import { X, ShoppingBag, MessageCircle, Star, ShieldCheck, ArrowRight } from 'lucide-react';
+import { X, ShoppingBag, Star, ShieldCheck, ArrowRight } from 'lucide-react';
+import { WhatsAppIcon } from './WhatsAppIcon';
 
 interface QuickViewModalProps {
   product: Product;
@@ -162,7 +163,7 @@ export const QuickViewModal: React.FC<QuickViewModalProps> = ({ product, isOpen,
                 rel="noopener noreferrer"
                 className="flex-1 py-3 px-4 rounded-xl bg-emerald-50 border border-emerald-300 hover:bg-emerald-100 text-emerald-800 text-xs font-bold uppercase tracking-wider transition-all flex items-center justify-center gap-2 shadow-xs"
               >
-                <MessageCircle className="w-4 h-4 text-emerald-600" />
+                <WhatsAppIcon className="w-4 h-4 text-emerald-600" />
                 <span>Order on WhatsApp</span>
               </a>
             </div>

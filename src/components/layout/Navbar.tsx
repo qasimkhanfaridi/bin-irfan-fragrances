@@ -2,7 +2,8 @@ import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { useCart } from '../../context/CartContext';
 import { useWishlist } from '../../context/WishlistContext';
-import { Search, ShoppingBag, Heart, Menu, MessageCircle } from 'lucide-react';
+import { Search, ShoppingBag, Heart, Menu } from 'lucide-react';
+import { WhatsAppIcon } from '../common/WhatsAppIcon';
 import { SearchModal } from './SearchModal';
 import { MobileMenu } from './MobileMenu';
 
@@ -139,7 +140,7 @@ export const Navbar: React.FC = () => {
                 title="Direct WhatsApp Order (+92 321 5186400)"
               >
                 <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse flex-shrink-0" />
-                <MessageCircle className="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" />
+                <WhatsAppIcon className="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" />
                 <span>WhatsApp Order</span>
               </a>
 

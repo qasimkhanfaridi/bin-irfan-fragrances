@@ -2,7 +2,8 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { PRODUCTS } from '../../data/products';
 import { useCart } from '../../context/CartContext';
-import { Gift, CheckCircle2, ShoppingBag, MessageCircle, ArrowRight, Sparkles } from 'lucide-react';
+import { Gift, CheckCircle2, ShoppingBag, ArrowRight, Sparkles } from 'lucide-react';
+import { WhatsAppIcon } from '../common/WhatsAppIcon';
 
 export const BundlesShowcaseSection: React.FC = () => {
   const { addToCart, formatPrice, generateWhatsAppLink } = useCart();
@@ -133,7 +134,7 @@ export const BundlesShowcaseSection: React.FC = () => {
                         rel="noopener noreferrer"
                         className="py-2.5 px-3 rounded-xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-300 text-emerald-800 text-xs font-bold uppercase tracking-wider transition-all flex items-center justify-center gap-1 shadow-xs"
                       >
-                        <MessageCircle className="w-3.5 h-3.5 text-emerald-600" />
+                        <WhatsAppIcon className="w-3.5 h-3.5 text-emerald-600" />
                         <span>WhatsApp</span>
                       </a>
                     </div>

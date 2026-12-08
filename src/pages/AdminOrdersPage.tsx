@@ -6,7 +6,6 @@ import {
   Package,
   Search,
   Eye,
-  MessageCircle,
   Printer,
   Trash2,
   CheckCircle2,
@@ -16,6 +15,7 @@ import {
   Lock,
   KeyRound
 } from 'lucide-react';
+import { WhatsAppIcon } from '../components/common/WhatsAppIcon';
 
 export const AdminOrdersPage: React.FC = () => {
   const [isAuthenticated, setIsAuthenticated] = useState<boolean>(() => {
@@ -337,7 +337,7 @@ export const AdminOrdersPage: React.FC = () => {
                         className="p-1.5 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-600 hover:bg-emerald-100 transition-colors inline-flex"
                         title="Chat with Customer on WhatsApp"
                       >
-                        <MessageCircle className="w-3.5 h-3.5" />
+                        <WhatsAppIcon className="w-3.5 h-3.5" />
                       </a>
                       <button
                         onClick={() => handleDelete(order.id)}
@@ -440,7 +440,7 @@ export const AdminOrdersPage: React.FC = () => {
                   rel="noopener noreferrer"
                   className="flex-1 sm:flex-none px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold flex items-center justify-center gap-2 shadow-sm"
                 >
-                  <MessageCircle className="w-4 h-4" />
+                  <WhatsAppIcon className="w-4 h-4" />
                   <span>Message Customer</span>
                 </a>
 

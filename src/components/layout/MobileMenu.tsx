@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { X, Phone, MapPin, MessageCircle, Heart, ChevronRight, Sparkles, Truck } from 'lucide-react';
+import { X, Phone, MapPin, Heart, ChevronRight, Sparkles, Truck } from 'lucide-react';
+import { WhatsAppIcon } from '../common/WhatsAppIcon';
 import { useWishlist } from '../../context/WishlistContext';
 import { useCart } from '../../context/CartContext';
 
@@ -97,7 +98,7 @@ export const MobileMenu: React.FC<MobileMenuProps> = ({ isOpen, onClose, links }
             rel="noopener noreferrer"
             className="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-emerald-50 border border-emerald-300 text-emerald-800 font-semibold text-xs tracking-wider uppercase hover:bg-emerald-100 transition-colors shadow-xs"
           >
-            <MessageCircle className="w-4 h-4 text-emerald-600" />
+            <WhatsAppIcon className="w-4 h-4 text-emerald-600" />
             <span>WhatsApp (+92 321 5186400)</span>
           </a>
 

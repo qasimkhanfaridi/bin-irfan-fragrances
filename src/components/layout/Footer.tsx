@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Phone, MapPin, Instagram, ArrowRight, CheckCircle2, MessageCircle } from 'lucide-react';
+import { Phone, MapPin, Instagram, ArrowRight, CheckCircle2 } from 'lucide-react';
+import { WhatsAppIcon } from '../common/WhatsAppIcon';
 
 export const Footer: React.FC = () => {
   const [email, setEmail] = useState('');
@@ -62,7 +63,7 @@ export const Footer: React.FC = () => {
                 className="w-7 h-7 rounded-full border border-emerald-400/40 bg-emerald-950/40 flex items-center justify-center text-emerald-400 hover:text-white hover:bg-emerald-600 transition-all shadow-xs"
                 title="WhatsApp Direct (+92 321 5186400)"
               >
-                <MessageCircle className="w-3.5 h-3.5" />
+                <WhatsAppIcon className="w-3.5 h-3.5" />
               </a>
               <a
                 href="https://tiktok.com/@binirfanfragrances"

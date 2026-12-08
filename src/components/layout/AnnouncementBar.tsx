@@ -2,7 +2,8 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { useCart } from '../../context/CartContext';
 import { CurrencyCode } from '../../types/product';
-import { Sparkles, Phone, ShieldCheck, Truck } from 'lucide-react';
+import { Sparkles, ShieldCheck, Truck } from 'lucide-react';
+import { WhatsAppIcon } from '../common/WhatsAppIcon';
 
 export const AnnouncementBar: React.FC = () => {
   const { currency, setCurrency, whatsappNumber } = useCart();
@@ -43,7 +44,7 @@ export const AnnouncementBar: React.FC = () => {
             rel="noopener noreferrer"
             className="flex items-center gap-1 text-brand-blue-light hover:text-white transition-colors"
           >
-            <Phone className="w-3 h-3 text-emerald-400 flex-shrink-0" />
+            <WhatsAppIcon className="w-3.5 h-3.5 text-emerald-400 flex-shrink-0" />
             <span className="hidden md:inline">WhatsApp:</span>
             <span className="font-semibold tracking-wide whitespace-nowrap">+92 321 5186400</span>
           </a>

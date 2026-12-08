@@ -11,12 +11,12 @@ import {
   Clock,
   Package,
   ShieldCheck,
-  MessageCircle,
   Phone,
   HelpCircle,
   ExternalLink,
   ArrowRight
 } from 'lucide-react';
+import { WhatsAppIcon } from '../components/common/WhatsAppIcon';
 
 export const TrackOrderPage: React.FC = () => {
   const [searchParams] = useSearchParams();
@@ -124,7 +124,7 @@ export const TrackOrderPage: React.FC = () => {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 font-bold text-emerald-600 hover:text-emerald-700 transition-colors"
           >
-            <MessageCircle className="w-4 h-4" />
+            <WhatsAppIcon className="w-4 h-4" />
             <span>Chat with Dispatch (+92 321 5186400)</span>
           </a>
         </div>
@@ -171,7 +171,7 @@ export const TrackOrderPage: React.FC = () => {
               rel="noopener noreferrer"
               className="w-full py-3.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold uppercase tracking-wider transition-all flex items-center justify-center gap-2 shadow-md"
             >
-              <MessageCircle className="w-4 h-4" />
+              <WhatsAppIcon className="w-4 h-4" />
               <span>Get Live Courier Tracking via WhatsApp Concierge</span>
             </a>
           </div>

@@ -2,7 +2,6 @@ import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { useCart } from '../context/CartContext';
 import {
-  MessageCircle,
   Truck,
   CheckCircle2,
   ArrowRight,
@@ -11,6 +10,7 @@ import {
   MapPin,
   Sparkles
 } from 'lucide-react';
+import { WhatsAppIcon } from '../components/common/WhatsAppIcon';
 import { SEOHead } from '../components/common/SEOHead';
 
 export const CheckoutPage: React.FC = () => {
@@ -182,7 +182,7 @@ export const CheckoutPage: React.FC = () => {
             rel="noopener noreferrer"
             className="w-full py-4 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold uppercase tracking-widest transition-all flex items-center justify-center gap-2 shadow-md"
           >
-            <MessageCircle className="w-5 h-5" />
+            <WhatsAppIcon className="w-5 h-5" />
             <span>Open WhatsApp &amp; Send Payment Receipt</span>
           </a>
 
@@ -423,7 +423,7 @@ export const CheckoutPage: React.FC = () => {
               type="submit"
               className="w-full py-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold uppercase tracking-widest transition-all shadow-md flex items-center justify-center gap-2 group"
             >
-              <MessageCircle className="w-5 h-5 group-hover:scale-110 transition-transform" />
+              <WhatsAppIcon className="w-5 h-5 group-hover:scale-110 transition-transform" />
               <span>Place Order via WhatsApp</span>
             </button>
 
