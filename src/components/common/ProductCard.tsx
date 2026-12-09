@@ -85,7 +85,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
         </div>
 
         {/* Card Body */}
-        <div className="p-3 sm:p-3.5 flex flex-col flex-grow justify-between bg-white min-w-0">
+        <div className="p-2.5 sm:p-3.5 flex flex-col flex-grow justify-between bg-white min-w-0">
           <div>
             {/* Fragrance Family & Rating */}
             <div className="flex items-center justify-between gap-1 mb-1 text-xs">
@@ -116,32 +116,35 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
 
           {/* Size Selector & Price */}
           <div className="mt-3 pt-2.5 border-t border-slate-100">
-            <div className="mb-2.5">
-              {/* Size Pills — own row so they can never squeeze the price */}
-              <div className="flex flex-wrap items-center gap-1">
+            {/* Size pills + price in ONE row (sumair 9 Dec): pills left,
+                price right, compare-at stacked small under the main price.
+                Fluid small sizes on phone so nothing ever clips; the row
+                only wraps as a last resort on very small phones with long
+                bundle pills, instead of tearing the price. */}
+            <div className="mb-2.5 flex flex-wrap items-center gap-x-0.5 gap-y-1 sm:gap-x-2 min-w-0">
+              <div className="flex items-center gap-1 shrink-0">
                 {product.variants.map(v => (
                   <button
                     key={v.size}
                     type="button"
                     onClick={() => setSelectedSize(v.size)}
-                    className={`px-2 py-0.5 sm:px-2.5 sm:py-1 text-[9px] sm:text-[10px] font-bold rounded-lg border transition-all ${
+                    className={`px-[2px] min-[460px]:px-1.5 sm:px-2.5 py-0.5 sm:py-1 text-[7.5px] min-[460px]:text-[8.5px] sm:text-[10px] font-bold rounded-lg border whitespace-nowrap transition-all ${
                       selectedSize === v.size
                         ? 'bg-brand-blue-dark text-white border-brand-blue-dark shadow-xs'
                         : 'bg-slate-50 text-slate-700 border-slate-200 hover:border-brand-blue-light'
                     }`}
                   >
-                    {v.size}
+                    {v.size.replace(/\s*[×x]\s*/, '×')}
                   </button>
                 ))}
               </div>
 
-              {/* Price — own row below the pills, always fully visible */}
-              <div className="mt-2 flex flex-wrap items-baseline gap-x-2 gap-y-0.5 min-w-0">
-                <span className="font-serif text-[15px] sm:text-base font-bold text-brand-blue-deep whitespace-nowrap shrink-0">
+              <div className="ml-auto flex flex-col items-end shrink-0 leading-none">
+                <span className="font-serif text-[11px] min-[460px]:text-[13px] sm:text-base font-bold text-brand-blue-deep whitespace-nowrap">
                   {formatPrice(selectedVariant.pricePKR)}
                 </span>
                 {selectedVariant.compareAtPKR && (
-                  <span className="text-[10px] sm:text-[11px] text-slate-400 line-through whitespace-nowrap shrink-0">
+                  <span className="mt-0.5 text-[9px] sm:text-[11px] text-slate-400 line-through whitespace-nowrap">
                     {formatPrice(selectedVariant.compareAtPKR)}
                   </span>
                 )}
