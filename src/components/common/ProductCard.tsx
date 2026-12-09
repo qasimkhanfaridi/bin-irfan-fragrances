@@ -85,7 +85,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
         </div>
 
         {/* Card Body */}
-        <div className="p-2.5 sm:p-3.5 flex flex-col flex-grow justify-between bg-white min-w-0">
+        <div className="p-2.5 sm:p-3.5 xl:p-3 2xl:p-3.5 flex flex-col flex-grow justify-between bg-white min-w-0">
           <div>
             {/* Fragrance Family & Rating */}
             <div className="flex items-center justify-between gap-1 mb-1 text-xs">
@@ -103,7 +103,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
 
             {/* Product Title */}
             <Link to={`/product/${product.slug}`} className="block group-hover:text-brand-blue transition-colors">
-              <h3 className="font-serif text-sm sm:text-base font-bold text-brand-blue-deep leading-snug line-clamp-2 min-h-[2.6em]">
+              <h3 className="font-serif text-sm sm:text-base xl:text-[15px] 2xl:text-base font-bold text-brand-blue-deep leading-snug line-clamp-2 min-h-[2.6em]">
                 {product.name}
               </h3>
             </Link>
@@ -128,7 +128,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
                     key={v.size}
                     type="button"
                     onClick={() => setSelectedSize(v.size)}
-                    className={`px-[2px] min-[460px]:px-1.5 sm:px-2.5 py-0.5 sm:py-1 text-[7.5px] min-[460px]:text-[8.5px] sm:text-[10px] font-bold rounded-lg border whitespace-nowrap transition-all ${
+                    className={`px-[2px] min-[460px]:px-1.5 sm:px-2.5 xl:px-2 2xl:px-2.5 py-0.5 sm:py-1 text-[7.5px] min-[460px]:text-[8.5px] sm:text-[10px] xl:text-[9px] 2xl:text-[10px] font-bold rounded-lg border whitespace-nowrap transition-all ${
                       selectedSize === v.size
                         ? 'bg-brand-blue-dark text-white border-brand-blue-dark shadow-xs'
                         : 'bg-slate-50 text-slate-700 border-slate-200 hover:border-brand-blue-light'
@@ -140,11 +140,11 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
               </div>
 
               <div className="ml-auto flex flex-col items-end shrink-0 leading-none">
-                <span className="font-serif text-[11px] min-[460px]:text-[13px] sm:text-base font-bold text-brand-blue-deep whitespace-nowrap">
+                <span className="font-serif text-[11px] min-[460px]:text-[13px] sm:text-base xl:text-[15px] 2xl:text-base font-bold text-brand-blue-deep whitespace-nowrap">
                   {formatPrice(selectedVariant.pricePKR)}
                 </span>
                 {selectedVariant.compareAtPKR && (
-                  <span className="mt-0.5 text-[9px] sm:text-[11px] text-slate-400 line-through whitespace-nowrap">
+                  <span className="mt-0.5 text-[9px] sm:text-[11px] xl:text-[10px] 2xl:text-[11px] text-slate-400 line-through whitespace-nowrap">
                     {formatPrice(selectedVariant.compareAtPKR)}
                   </span>
                 )}

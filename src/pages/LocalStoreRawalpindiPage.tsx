@@ -339,7 +339,7 @@ export const LocalStoreRawalpindiPage: React.FC = () => {
       </section>
 
       {/* Featured Perfumes in Rawalpindi */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-8">
+      <section className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-6 py-16 space-y-8">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
           <div>
             <span className="text-xs font-bold uppercase tracking-widest text-brand-blue-600">Local Bestsellers</span>
@@ -358,7 +358,7 @@ export const LocalStoreRawalpindiPage: React.FC = () => {
 
         <ProductGridWithLoadMore
           products={rawalpindiFavorites}
-          gridClassName="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3 xl:grid-cols-5 gap-3 sm:gap-5"
+          gridClassName="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3 xl:grid-cols-6 gap-3 sm:gap-5 xl:gap-3"
           resetKey="rawalpindi-favorites"
         />
       </section>
