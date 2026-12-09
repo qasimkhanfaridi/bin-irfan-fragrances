@@ -38,7 +38,7 @@ export const CartDrawer: React.FC = () => {
           
           {/* Drawer Header */}
           <div className="p-6 border-b border-brand-slate-100 bg-brand-light-bg/80">
-            <div className="flex items-center justify-between">
+            <div className="flex items-center justify-between gap-3">
               <div className="flex items-center gap-2.5">
                 <ShoppingBag className="w-5 h-5 text-brand-blue-600" />
                 <h3 className="font-serif text-lg font-bold text-brand-slate-900">
@@ -122,7 +122,7 @@ export const CartDrawer: React.FC = () => {
                         <Link
                           to={`/product/${item.product.slug}`}
                           onClick={closeDrawer}
-                          className="font-serif text-sm font-bold text-brand-slate-900 hover:text-brand-blue-600 truncate block transition-colors"
+                          className="font-serif text-sm font-bold text-brand-slate-900 hover:text-brand-blue-600 line-clamp-2 min-w-0 transition-colors"
                         >
                           {item.product.name}
                         </Link>
@@ -158,7 +158,7 @@ export const CartDrawer: React.FC = () => {
                         </button>
                       </div>
 
-                      <span className="font-serif text-sm font-bold text-brand-slate-900">
+                      <span className="font-serif text-sm font-bold text-brand-slate-900 whitespace-nowrap shrink-0">
                         {formatPrice(item.pricePKR * item.quantity)}
                       </span>
                     </div>
@@ -172,21 +172,21 @@ export const CartDrawer: React.FC = () => {
           {cart.length > 0 && (
             <div className="p-6 border-t border-brand-slate-200 bg-white space-y-4">
               <div className="space-y-1.5 text-xs text-brand-slate-600">
-                <div className="flex items-center justify-between">
+                <div className="flex items-center justify-between gap-3">
                   <span>Subtotal</span>
-                  <span className="font-serif font-bold text-brand-slate-900">
+                  <span className="font-serif font-bold text-brand-slate-900 whitespace-nowrap shrink-0">
                     {formatPrice(cartTotalPKR)}
                   </span>
                 </div>
-                <div className="flex items-center justify-between">
+                <div className="flex items-center justify-between gap-3">
                   <span>Nationwide Express Delivery</span>
-                  <span className="font-bold text-brand-blue-700">
+                  <span className="font-bold text-brand-blue-700 whitespace-nowrap shrink-0">
                     {remainingForFreeShipping === 0 ? 'FREE' : formatPrice(250)}
                   </span>
                 </div>
                 <div className="flex items-center justify-between pt-2 border-t border-brand-slate-100 text-sm font-bold text-brand-slate-900">
                   <span>Total</span>
-                  <span className="font-serif text-xl text-brand-blue-900">
+                  <span className="font-serif text-xl text-brand-blue-900 whitespace-nowrap shrink-0">
                     {formatPrice(cartTotalPKR + (remainingForFreeShipping === 0 ? 0 : 250))}
                   </span>
                 </div>

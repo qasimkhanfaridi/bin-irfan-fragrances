@@ -143,7 +143,7 @@ export const CartPage: React.FC = () => {
                       </button>
                     </div>
 
-                    <span className="font-serif text-base font-bold text-brand-slate-900 w-24 text-right">
+                    <span className="font-serif text-base font-bold text-brand-slate-900 min-w-24 text-right whitespace-nowrap shrink-0">
                       {formatPrice(item.pricePKR * item.quantity)}
                     </span>
 
@@ -175,7 +175,7 @@ export const CartPage: React.FC = () => {
 
               {/* Coupon Form */}
               <form onSubmit={handleApplyCoupon} className="flex gap-2">
-                <div className="relative flex-1">
+                <div className="relative flex-1 min-w-0">
                   <Tag className="w-3.5 h-3.5 absolute left-3 top-3 text-brand-slate-400" />
                   <input
                     type="text"
@@ -202,11 +202,11 @@ export const CartPage: React.FC = () => {
 
               {/* Calculation Rows */}
               <div className="space-y-3 text-xs sm:text-sm text-brand-slate-600 pt-2 border-t border-brand-slate-100">
-                <div className="flex justify-between">
+                <div className="flex justify-between gap-3">
                   <span>Subtotal:</span>
-                  <span className="font-bold text-brand-slate-900">{formatPrice(cartTotalPKR)}</span>
+                  <span className="font-bold text-brand-slate-900 whitespace-nowrap shrink-0">{formatPrice(cartTotalPKR)}</span>
                 </div>
-                <div className="flex justify-between">
+                <div className="flex justify-between gap-3">
                   <span>Nationwide Express Delivery:</span>
                   <span className="font-bold text-brand-blue-700">
                     {shippingFee === 0 ? 'FREE' : formatPrice(shippingFee)}
@@ -220,7 +220,7 @@ export const CartPage: React.FC = () => {
                 )}
                 <div className="flex justify-between text-base font-bold pt-3 border-t border-brand-slate-200 text-brand-slate-900">
                   <span>Grand Total:</span>
-                  <span className="font-serif text-2xl text-brand-blue-900">
+                  <span className="font-serif text-2xl text-brand-blue-900 whitespace-nowrap shrink-0">
                     {formatPrice(grandTotal)}
                   </span>
                 </div>

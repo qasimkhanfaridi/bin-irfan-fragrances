@@ -120,7 +120,7 @@ export const HeroSection: React.FC = () => {
             <a
               href="#shop-catalogue"
               onClick={scrollToCatalogue}
-              className="group inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-brand-gold-metallic to-brand-gold whitespace-nowrap px-6 py-4 text-xs sm:text-[13px] font-bold uppercase tracking-[0.14em] text-brand-blue-deep shadow-[0_12px_30px_-10px_rgba(212,175,55,0.65)] hover:brightness-105 hero-btn-primary"
+              className="group inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-brand-gold-metallic to-brand-gold px-4 sm:px-6 py-4 text-center leading-snug text-xs sm:text-[13px] font-bold uppercase tracking-[0.14em] text-brand-blue-deep shadow-[0_12px_30px_-10px_rgba(212,175,55,0.65)] hover:brightness-105 hero-btn-primary"
             >
               Shop the collection
               <ArrowDown className="w-4 h-4 group-hover:translate-y-0.5 transition-transform" />
@@ -128,7 +128,7 @@ export const HeroSection: React.FC = () => {
             {trio && trio50 && (
               <Link
                 to={`/product/${trio.slug}`}
-                className="group inline-flex items-center justify-center gap-2 rounded-xl border border-white/25 hover:border-brand-gold/70 hover:bg-white/5 whitespace-nowrap px-6 py-4 text-xs sm:text-[13px] font-bold uppercase tracking-[0.14em] text-white hero-btn-secondary"
+                className="group inline-flex items-center justify-center gap-2 rounded-xl border border-white/25 hover:border-brand-gold/70 hover:bg-white/5 px-4 sm:px-6 py-4 text-center leading-snug text-xs sm:text-[13px] font-bold uppercase tracking-[0.14em] text-white hero-btn-secondary"
               >
                 Monthly Trio · {formatPrice(trio50.pricePKR)}
                 <ArrowRight className="w-4 h-4 text-brand-gold group-hover:translate-x-1 transition-transform" />

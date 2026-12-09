@@ -350,15 +350,15 @@ export const CheckoutPage: React.FC = () => {
                   To guarantee fast express routing and same-day rider dispatch in Rawalpindi &amp; Islamabad, all orders require advance payment.
                 </p>
                 <div className="p-3 bg-white rounded-xl border border-brand-blue-100 space-y-1.5 text-[11px] text-brand-slate-800">
-                  <div className="flex justify-between items-center">
+                  <div className="flex flex-wrap justify-between items-center gap-x-3 gap-y-0.5">
                     <span className="font-semibold text-brand-slate-500">EasyPaisa / JazzCash:</span>
                     <span className="font-mono font-bold text-brand-blue-900">0321 5186400</span>
                   </div>
-                  <div className="flex justify-between items-center">
+                  <div className="flex flex-wrap justify-between items-center gap-x-3 gap-y-0.5">
                     <span className="font-semibold text-brand-slate-500">Account Title:</span>
                     <span className="font-bold text-brand-blue-900">Bin Irfan Fragrances</span>
                   </div>
-                  <div className="flex justify-between items-center">
+                  <div className="flex flex-wrap justify-between items-center gap-x-3 gap-y-0.5">
                     <span className="font-semibold text-brand-slate-500">Bank Transfer / Raast:</span>
                     <span className="text-brand-slate-700 font-medium">Provided on WhatsApp concierge</span>
                   </div>
@@ -381,8 +381,8 @@ export const CheckoutPage: React.FC = () => {
             {/* Items */}
             <div className="space-y-3 max-h-56 overflow-y-auto pr-1 divide-y divide-brand-slate-100">
               {cart.map(item => (
-                <div key={item.id} className="pt-2 flex items-center justify-between text-xs">
-                  <div className="flex items-center gap-3">
+                <div key={item.id} className="pt-2 flex items-center justify-between gap-3 text-xs">
+                  <div className="flex items-center gap-3 min-w-0">
                     <img
                       src={item.product.image}
                       alt={item.product.name}
@@ -393,7 +393,7 @@ export const CheckoutPage: React.FC = () => {
                       <p className="text-brand-blue-700 text-[11px] font-medium">{item.size} × {item.quantity}</p>
                     </div>
                   </div>
-                  <span className="font-serif font-bold text-brand-slate-900">
+                  <span className="font-serif font-bold text-brand-slate-900 whitespace-nowrap shrink-0">
                     {formatPrice(item.pricePKR * item.quantity)}
                   </span>
                 </div>
@@ -402,11 +402,11 @@ export const CheckoutPage: React.FC = () => {
 
             {/* Calculations */}
             <div className="space-y-2 text-xs text-brand-slate-600 pt-4 border-t border-brand-slate-100">
-              <div className="flex justify-between">
+              <div className="flex justify-between gap-3">
                 <span>Subtotal:</span>
                 <span className="font-bold text-brand-slate-900">{formatPrice(cartTotalPKR)}</span>
               </div>
-              <div className="flex justify-between">
+              <div className="flex justify-between gap-3">
                 <span>{isTwinCities ? 'Same-Day Express Rider:' : 'Nationwide Courier:'}</span>
                 <span className="font-bold text-brand-blue-700">
                   {shippingFee === 0 ? 'FREE' : formatPrice(shippingFee)}
@@ -414,7 +414,7 @@ export const CheckoutPage: React.FC = () => {
               </div>
               <div className="flex justify-between text-base font-bold pt-3 border-t border-brand-slate-200 text-brand-slate-900">
                 <span>Total Payable (Advance):</span>
-                <span className="font-serif text-2xl text-brand-blue-900">{formatPrice(grandTotal)}</span>
+                <span className="font-serif text-2xl text-brand-blue-900 whitespace-nowrap shrink-0">{formatPrice(grandTotal)}</span>
               </div>
             </div>
 

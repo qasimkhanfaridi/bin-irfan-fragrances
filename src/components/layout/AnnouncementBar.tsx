@@ -46,7 +46,7 @@ export const AnnouncementBar: React.FC = () => {
           >
             <WhatsAppIcon className="w-3.5 h-3.5 text-emerald-400 flex-shrink-0" />
             <span className="hidden md:inline">WhatsApp:</span>
-            <span className="font-semibold tracking-wide whitespace-nowrap">+92 321 5186400</span>
+            <span className="hidden xs:inline font-semibold tracking-wide whitespace-nowrap">+92 321 5186400</span>
           </a>
 
           <div className="flex items-center border-l border-white/20 pl-2.5">

@@ -263,11 +263,11 @@ const ProductDetailView: React.FC<{ product: Product }> = ({ product }) => {
           {/* Pricing Bar */}
           <div className="flex flex-wrap items-baseline gap-4 py-3 px-4 rounded-2xl bg-white border border-brand-slate-200 shadow-soft">
             <div className="flex items-baseline gap-3">
-              <span className="font-serif text-3xl sm:text-4xl font-bold text-brand-blue-900">
+              <span className="font-serif text-3xl sm:text-4xl font-bold text-brand-blue-900 whitespace-nowrap">
                 {formatPrice(selectedVariant.pricePKR)}
               </span>
               {selectedVariant.compareAtPKR && (
-                <span className="text-base text-brand-slate-400 line-through">
+                <span className="text-base text-brand-slate-400 line-through whitespace-nowrap">
                   {formatPrice(selectedVariant.compareAtPKR)}
                 </span>
               )}
@@ -331,9 +331,9 @@ const ProductDetailView: React.FC<{ product: Product }> = ({ product }) => {
                       : 'bg-white border-brand-slate-200 text-brand-slate-600 hover:border-brand-slate-300'
                   }`}
                 >
-                  <div className="flex justify-between items-center mb-1">
+                  <div className="flex flex-wrap justify-between items-center gap-x-2 gap-y-0.5 mb-1">
                     <span className="font-serif font-bold text-base text-brand-slate-900">{v.size}</span>
-                    <span className="text-xs font-bold text-brand-blue-700">
+                    <span className="text-xs font-bold text-brand-blue-700 whitespace-nowrap shrink-0">
                       {formatPrice(v.pricePKR)}
                     </span>
                   </div>

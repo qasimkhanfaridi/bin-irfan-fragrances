@@ -232,7 +232,7 @@ export const WeeklyTrioDealSection: React.FC<{ embedded?: boolean }> = ({ embedd
                         className={`w-full py-2 px-2 rounded-xl text-white text-[11px] font-bold uppercase tracking-wide flex items-center justify-center gap-1.5 transition-all shadow-xs ${t.buttonClass}`}
                       >
                         <ShoppingBag className="w-3.5 h-3.5 text-brand-gold shrink-0" />
-                        <span className="whitespace-nowrap">{t.button}</span>
+                        <span className="text-center leading-tight">{t.button}</span>
                       </button>
                     </div>
                   );
@@ -241,9 +241,9 @@ export const WeeklyTrioDealSection: React.FC<{ embedded?: boolean }> = ({ embedd
 
               <button
                 onClick={handleOrderDealWhatsApp}
-                className="w-full py-2 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 transition-colors shadow-xs"
+                className="w-full py-2 px-3 sm:px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 transition-colors shadow-xs"
               >
-                <WhatsAppIcon className="w-4 h-4" />
+                <WhatsAppIcon className="w-4 h-4 shrink-0" />
                 <span>Order Monthly Deal via WhatsApp (0321-5186400)</span>
               </button>
             </div>

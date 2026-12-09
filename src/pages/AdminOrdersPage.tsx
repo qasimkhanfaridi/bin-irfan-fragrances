@@ -247,7 +247,7 @@ export const AdminOrdersPage: React.FC = () => {
       {/* Orders Table */}
       <div className="bg-white rounded-3xl border border-brand-slate-200/80 shadow-soft overflow-hidden">
         <div className="overflow-x-auto">
-          <table className="w-full text-left text-xs text-brand-slate-700">
+          <table className="w-full min-w-[780px] text-left text-xs text-brand-slate-700">
             <thead className="bg-brand-light-bg/80 border-b border-brand-slate-200 text-[11px] uppercase tracking-wider text-brand-slate-600 font-bold">
               <tr>
                 <th className="py-3.5 px-4">Order ID</th>
@@ -293,7 +293,7 @@ export const AdminOrdersPage: React.FC = () => {
                         </div>
                       )}
                     </td>
-                    <td className="py-3.5 px-4 font-serif font-bold text-brand-slate-900">
+                    <td className="py-3.5 px-4 font-serif font-bold text-brand-slate-900 whitespace-nowrap">
                       Rs. {order.total.toLocaleString()}
                     </td>
                     <td className="py-3.5 px-4 uppercase text-[10px] font-semibold text-brand-slate-500">
@@ -322,7 +322,7 @@ export const AdminOrdersPage: React.FC = () => {
                         <option value="Cancelled">Cancelled</option>
                       </select>
                     </td>
-                    <td className="py-3.5 px-4 text-right space-x-2">
+                    <td className="py-3.5 px-4 text-right space-x-2 whitespace-nowrap">
                       <button
                         onClick={() => setSelectedOrder(order)}
                         className="p-1.5 rounded-lg bg-brand-light-bg border border-brand-slate-200 hover:border-brand-blue-400 text-brand-blue-700 transition-colors inline-flex"

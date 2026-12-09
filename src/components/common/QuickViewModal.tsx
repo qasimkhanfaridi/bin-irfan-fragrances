@@ -60,7 +60,7 @@ export const QuickViewModal: React.FC<QuickViewModalProps> = ({ product, isOpen,
         <div className="w-full md:w-1/2 p-6 sm:p-8 flex flex-col justify-between overflow-y-auto max-h-[85vh] bg-white">
           <div className="space-y-4">
             {/* Family & Rating */}
-            <div className="flex items-center justify-between">
+            <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 pr-8 md:pr-0">
               <span className="text-xs uppercase tracking-widest text-brand-blue font-bold">
                 {product.fragranceFamily}
               </span>
@@ -111,7 +111,7 @@ export const QuickViewModal: React.FC<QuickViewModalProps> = ({ product, isOpen,
                     key={v.size}
                     type="button"
                     onClick={() => setSelectedSize(v.size)}
-                    className={`flex-1 py-2 px-3 rounded-xl border text-xs font-bold transition-all ${
+                    className={`flex-1 min-w-[9.5rem] py-2 px-3 rounded-xl border text-xs font-bold text-center leading-snug transition-all ${
                       selectedSize === v.size
                         ? 'bg-brand-blue-dark text-white border-brand-blue-dark shadow-xs'
                         : 'bg-brand-blue-soft text-slate-700 border-brand-blue-soft hover:border-brand-blue-light'

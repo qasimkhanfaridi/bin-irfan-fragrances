@@ -94,7 +94,7 @@ export const BundlesShowcaseSection: React.FC = () => {
                         {bundle.bundleItems.map((item, idx) => (
                           <div key={idx} className="flex items-center gap-1.5 text-[11px] text-brand-slate/85">
                             <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" />
-                            <span className="truncate">{item}</span>
+                            <span className="min-w-0">{item}</span>
                           </div>
                         ))}
                       </div>
@@ -103,7 +103,7 @@ export const BundlesShowcaseSection: React.FC = () => {
 
                   {/* Price & Actions */}
                   <div className="pt-3 border-t border-brand-blue-soft space-y-3">
-                    <div className="flex items-baseline justify-between">
+                    <div className="flex flex-wrap items-baseline justify-between gap-x-2 gap-y-1.5">
                       <div>
                         <span className="font-serif text-2xl font-bold text-brand-blue-deep">
                           {formatPrice(variant.pricePKR)}
@@ -114,7 +114,7 @@ export const BundlesShowcaseSection: React.FC = () => {
                           </span>
                         )}
                       </div>
-                      <span className="text-[10px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200">
+                      <span className="text-[10px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200 whitespace-nowrap shrink-0">
                         {bundle.savingsPercentage}% OFF
                       </span>
                     </div>

@@ -202,11 +202,11 @@ export const CategoryLandingPage: React.FC<CategoryLandingPageProps> = ({ slugOv
 
                   {/* Floating category badge */}
                   <div
-                    className="hero-deal-badge absolute -top-3 left-4 inline-flex items-center gap-2 rounded-full bg-brand-blue-deep/95 backdrop-blur-md text-white pl-3 pr-4 py-1.5 shadow-[0_16px_35px_-12px_rgba(0,0,0,0.55)] ring-1 ring-brand-gold/50"
+                    className="hero-deal-badge absolute -top-3 left-4 max-w-[calc(100%-2rem)] inline-flex items-center gap-2 rounded-full bg-brand-blue-deep/95 backdrop-blur-md text-white pl-3 pr-4 py-1.5 shadow-[0_16px_35px_-12px_rgba(0,0,0,0.55)] ring-1 ring-brand-gold/50"
                     style={{ animationDelay: '420ms' }}
                   >
                     <Sparkles className="w-3.5 h-3.5 text-brand-gold shrink-0" />
-                    <span className="text-[11px] font-bold uppercase tracking-wider whitespace-nowrap">
+                    <span className="text-[11px] font-bold uppercase tracking-wider truncate">
                       {category.name} · {categoryProducts.length} {categoryProducts.length === 1 ? 'product' : 'products'}
                     </span>
                   </div>

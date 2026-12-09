@@ -42,9 +42,9 @@ export const CollectionsPage: React.FC = () => {
           return (
             <div key={col.id} id={col.id} className="space-y-10 scroll-mt-28">
               {/* Collection Hero Banner */}
-              <div className="relative rounded-3xl overflow-hidden border border-brand-slate-200/80 bg-white p-8 sm:p-12 shadow-soft flex flex-col md:flex-row items-center justify-between gap-8">
+              <div className="relative rounded-3xl overflow-hidden border border-brand-slate-200/80 bg-white p-6 sm:p-12 shadow-soft flex flex-col md:flex-row items-center justify-between gap-8">
                 <div className="relative z-10 max-w-xl space-y-4">
-                  <span className="px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest bg-brand-blue-50 border border-brand-blue-200/60 text-brand-blue-700 inline-block">
+                  <span className="px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest bg-brand-blue-50 border border-brand-blue-200/60 text-brand-blue-700 inline-block max-w-full break-words">
                     {col.badge}
                   </span>
                   <h2 className="font-serif text-3xl sm:text-4xl font-bold text-brand-slate-900">

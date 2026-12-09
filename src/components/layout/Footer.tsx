@@ -106,7 +106,7 @@ export const Footer: React.FC = () => {
               <li>
                 <Link to="/perfume-gift-sets" className="hover:text-white transition-colors flex items-center gap-1.5 text-brand-blue-light font-semibold">
                   <span>Bundles &amp; Gift Sets</span>
-                  <span className="text-[10px] bg-brand-blue-dark px-1.5 py-0.5 rounded text-white">Save 25%</span>
+                  <span className="text-[10px] bg-brand-blue-dark px-1.5 py-0.5 rounded text-white whitespace-nowrap shrink-0">Save 25%</span>
                 </Link>
               </li>
               <li>
@@ -126,19 +126,19 @@ export const Footer: React.FC = () => {
               <li>
                 <Link to="/track-order" className="text-brand-gold hover:text-white transition-colors font-semibold flex items-center gap-1.5">
                   <span>Track Order / Courier Status</span>
-                  <span className="text-[10px] bg-brand-gold/20 text-brand-gold px-1.5 py-0.5 rounded border border-brand-gold/30">Live</span>
+                  <span className="text-[10px] bg-brand-gold/20 text-brand-gold px-1.5 py-0.5 rounded border border-brand-gold/30 whitespace-nowrap shrink-0">Live</span>
                 </Link>
               </li>
               <li>
                 <Link to="/perfume-shop-rawalpindi" className="hover:text-white transition-colors flex items-center gap-1.5" title="Best Perfume Shop in Rawalpindi">
-                  <MapPin className="w-3.5 h-3.5 text-brand-gold" />
-                  <span>Rawalpindi Studio (Dhoke Chiragh Deen)</span>
+                  <MapPin className="w-3.5 h-3.5 text-brand-gold shrink-0" />
+                  <span className="min-w-0">Rawalpindi Studio (Dhoke Chiragh Deen)</span>
                 </Link>
               </li>
               <li>
                 <Link to="/perfume-delivery-islamabad" className="hover:text-white transition-colors flex items-center gap-1.5" title="Same-Day Perfume Delivery Islamabad">
-                  <MapPin className="w-3.5 h-3.5 text-emerald-400" />
-                  <span>Same-Day Islamabad Delivery</span>
+                  <MapPin className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
+                  <span className="min-w-0">Same-Day Islamabad Delivery</span>
                 </Link>
               </li>
               <li>

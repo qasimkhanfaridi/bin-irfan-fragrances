@@ -151,9 +151,9 @@ export const DecemberOfferDealSection: React.FC<{ embedded?: boolean }> = ({ emb
 
               <button
                 onClick={handleOrderWhatsApp}
-                className="w-full py-2 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 transition-colors shadow-xs"
+                className="w-full py-2 px-3 sm:px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 transition-colors shadow-xs"
               >
-                <WhatsAppIcon className="w-4 h-4" />
+                <WhatsAppIcon className="w-4 h-4 shrink-0" />
                 <span>Order December Offer via WhatsApp (0321-5186400)</span>
               </button>
             </div>

@@ -21,8 +21,10 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
   const isBundle = product.category === 'bundle' && !!product.bundleItems?.length;
 
   // Show at most one clean primary badge to keep the bottle presentation uncluttered
+  // Long marketing badges ("Save Rs. 3,000 • Best Value") are shortened to
+  // their first segment on the card so they never clip against the heart.
   const primaryBadge = product.badge
-    ? product.badge
+    ? product.badge.split('•')[0].trim()
     : product.isBestSeller
     ? 'Best Seller'
     : product.isNew
@@ -36,7 +38,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
         {/* Single Clean Top-Left Badge */}
         {primaryBadge && (
           <div className="absolute top-2.5 left-2.5 z-10 pointer-events-none max-w-[calc(100%-52px)]">
-            <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[9px] sm:text-[10px] font-bold uppercase tracking-wider bg-brand-blue-deep/90 backdrop-blur-sm text-white shadow-xs truncate">
+            <span title={product.badge ?? primaryBadge} className="inline-flex max-w-full items-center gap-1 px-1.5 sm:px-2.5 py-1 rounded-full text-[9px] sm:text-[10px] font-bold uppercase tracking-normal sm:tracking-wider bg-brand-blue-deep/90 backdrop-blur-sm text-white shadow-xs">
               <Sparkles className="w-2.5 h-2.5 text-brand-gold shrink-0" />
               <span className="truncate">{primaryBadge}</span>
             </span>
@@ -83,11 +85,11 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
         </div>
 
         {/* Card Body */}
-        <div className="p-3 sm:p-4 flex flex-col flex-grow justify-between bg-white">
+        <div className="p-3 sm:p-3.5 flex flex-col flex-grow justify-between bg-white min-w-0">
           <div>
             {/* Fragrance Family & Rating */}
             <div className="flex items-center justify-between gap-1 mb-1 text-xs">
-              <span className="text-brand-gold-dark font-bold tracking-wider uppercase text-[9px] sm:text-[10px] truncate max-w-[105px] xs:max-w-none">
+              <span className="text-brand-gold-dark font-bold tracking-wider uppercase text-[9px] sm:text-[10px] truncate min-w-0 flex-1">
                 {isBundle ? `Bundle · ${product.bundleItems!.length} scents` : product.fragranceFamily}
               </span>
               {product.reviewsCount > 0 && (
@@ -101,7 +103,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
 
             {/* Product Title */}
             <Link to={`/product/${product.slug}`} className="block group-hover:text-brand-blue transition-colors">
-              <h3 className="font-serif text-sm sm:text-base font-bold text-brand-blue-deep leading-snug line-clamp-1">
+              <h3 className="font-serif text-sm sm:text-base font-bold text-brand-blue-deep leading-snug line-clamp-2 min-h-[2.6em]">
                 {product.name}
               </h3>
             </Link>
@@ -114,9 +116,9 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
 
           {/* Size Selector & Price */}
           <div className="mt-3 pt-2.5 border-t border-slate-100">
-            <div className="flex flex-col xs:flex-row xs:items-center justify-between gap-1.5 mb-2.5">
-              {/* Size Pills */}
-              <div className="flex items-center gap-1">
+            <div className="mb-2.5">
+              {/* Size Pills — own row so they can never squeeze the price */}
+              <div className="flex flex-wrap items-center gap-1">
                 {product.variants.map(v => (
                   <button
                     key={v.size}
@@ -133,13 +135,13 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
                 ))}
               </div>
 
-              {/* Price */}
-              <div className="xs:text-right flex xs:flex-col items-baseline xs:items-end gap-1.5 xs:gap-0">
-                <span className="font-serif text-sm sm:text-base font-bold text-brand-blue-deep whitespace-nowrap">
+              {/* Price — own row below the pills, always fully visible */}
+              <div className="mt-2 flex flex-wrap items-baseline gap-x-2 gap-y-0.5 min-w-0">
+                <span className="font-serif text-[15px] sm:text-base font-bold text-brand-blue-deep whitespace-nowrap shrink-0">
                   {formatPrice(selectedVariant.pricePKR)}
                 </span>
                 {selectedVariant.compareAtPKR && (
-                  <span className="text-[10px] sm:text-[11px] text-slate-400 line-through">
+                  <span className="text-[10px] sm:text-[11px] text-slate-400 line-through whitespace-nowrap shrink-0">
                     {formatPrice(selectedVariant.compareAtPKR)}
                   </span>
                 )}

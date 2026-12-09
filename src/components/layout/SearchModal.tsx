@@ -100,9 +100,9 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => 
                   key={product.id}
                   to={`/product/${product.slug}`}
                   onClick={onClose}
-                  className="flex items-center justify-between p-3.5 rounded-2xl bg-brand-light-bg/50 border border-brand-slate-200/80 hover:border-brand-blue-300 hover:bg-brand-blue-50/50 transition-all group"
+                  className="flex items-center justify-between gap-3 p-3.5 rounded-2xl bg-brand-light-bg/50 border border-brand-slate-200/80 hover:border-brand-blue-300 hover:bg-brand-blue-50/50 transition-all group"
                 >
-                  <div className="flex items-center gap-4">
+                  <div className="flex items-center gap-4 min-w-0">
                     <img
                       src={product.image}
                       alt={product.name}
@@ -115,8 +115,8 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => 
                       <p className="text-xs text-brand-slate-500">{product.fragranceFamily}</p>
                     </div>
                   </div>
-                  <div className="flex items-center gap-4">
-                    <span className="text-sm font-bold text-brand-blue-900">
+                  <div className="flex items-center gap-4 shrink-0">
+                    <span className="text-sm font-bold text-brand-blue-900 whitespace-nowrap">
                       {formatPrice(product.variants[0].pricePKR)}
                     </span>
                     <ArrowRight className="w-4 h-4 text-brand-slate-400 group-hover:text-brand-blue-600 group-hover:translate-x-1 transition-all" />

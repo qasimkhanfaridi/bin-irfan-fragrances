@@ -272,7 +272,7 @@ export const ShopCatalogue: React.FC<ShopCatalogueProps> = ({
             id="catalogue-sort-select"
             value={sortBy}
             onChange={(e) => setSortBy(e.target.value as any)}
-            className="bg-white border border-brand-blue-soft text-brand-blue-dark font-bold text-xs rounded-xl px-3 py-2 outline-none cursor-pointer focus:border-brand-blue shadow-xs"
+            className="min-w-0 max-w-full bg-white border border-brand-blue-soft text-brand-blue-dark font-bold text-xs rounded-xl px-3 py-2 outline-none cursor-pointer focus:border-brand-blue shadow-xs"
           >
             <option value="featured">Featured Picks</option>
             <option value="price-low">Price: Low to High</option>
@@ -284,7 +284,7 @@ export const ShopCatalogue: React.FC<ShopCatalogueProps> = ({
 
       {/* Active Filter Clear Bar */}
       {isFiltered && (
-        <div className="mb-6 flex items-center justify-between bg-brand-blue-soft border border-brand-blue-light rounded-xl px-4 py-2.5 text-xs">
+        <div className="mb-6 flex flex-wrap items-center justify-between gap-x-3 gap-y-1.5 bg-brand-blue-soft border border-brand-blue-light rounded-xl px-4 py-2.5 text-xs">
           <span className="text-brand-blue-dark font-medium">
             Showing filtered results ({filteredProducts.length} item{filteredProducts.length === 1 ? '' : 's'})
           </span>
